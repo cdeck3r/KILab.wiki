@@ -8,7 +8,8 @@ Die Rollenverteilung basiert auf Kenntnissen und Fähigkeiten. Sämtliche Aufgab
 * Lead - Konzeption & Dokumentation (Git-Wiki): Lea Oettel
 * Lead: Umsetzung & Implementierung: Ibrahim Sevic 
 * Lead: Lektorat & Video (Simple-Show): Nicolai Berger 
-####Alle einverstanden?
+
+#### Alle einverstanden?
 
 # Kollaboration und Tools
 Die zentrale, übersichtliche und strukturierte Organisation von Projektaufgaben ist ein wichtiger Aspekt für die erfolgreiche Durchführung von Projekten. Um dies zu gewährleisten kommen verschiedene Tools zum Einsatz.
