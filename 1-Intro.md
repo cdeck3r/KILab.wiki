@@ -1,5 +1,5 @@
 Das Jahresprojekt des Projekts KI Lab für Smart Office Spaces des Master-Studiengangs Digital Business Engineering am Herman Hollerith Zentrum in Böblingen stellt sich vor. 
-Link zum Projektsteckbrief
+[Projektsteckbrief](https://github.com/cdeck3r/KILab/blob/master/KILab_Kickoff.pdf)
 
 ## Betreuer
 Prof. Dr. Christian Decker, Christian.Decker@Reutlingen-University.DE
