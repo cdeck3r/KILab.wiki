@@ -4,7 +4,7 @@ Das Jahresprojekt des Projekts KI Lab für Smart Office Spaces des Master-Studie
 # Betreuer
 Prof. Dr. Christian Decker, Christian.Decker@Reutlingen-University.DE
 
-# Das Projektteam 
+# Projektteam 
 * Nicolai Berger, Nicolai.Berger@Student.Reutlingen-University.DE
 * Alessio Dal Cero, Alessio.Dal_cero@Student.Reutlingen-University.DE
 * Evelyn Hettmann, Evelyn.Hettmann@Student.Reutlingen-University.DE
@@ -26,5 +26,5 @@ Gegebenenfalls unterteilen in Projektabschnitt 1 & Projektabschnitt 2???
 
 ***
 
-QUELLEN:
+QUELLEN:   
 Wirtschaft digital Baden-Württemberg (2020):Regionale Labore für Künstliche Intelligenz in Baden-Württemberg, [online] https://www.wirtschaft-digital-bw.de/service/ki-made-in-bw/regionale-ki-labs/ [13.07.2020].
