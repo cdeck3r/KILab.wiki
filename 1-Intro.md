@@ -27,4 +27,4 @@ Gegebenenfalls unterteilen in Projektabschnitt 1 & Projektabschnitt 2???
 ***
 
 QUELLEN:   
-Wirtschaft digital Baden-Württemberg (2020):Regionale Labore für Künstliche Intelligenz in Baden-Württemberg, [online] https://www.wirtschaft-digital-bw.de/service/ki-made-in-bw/regionale-ki-labs/ [13.07.2020].
+Wirtschaft digital Baden-Württemberg (2020): Regionale Labore für Künstliche Intelligenz in Baden-Württemberg, [online] https://www.wirtschaft-digital-bw.de/service/ki-made-in-bw/regionale-ki-labs/ [13.07.2020].
