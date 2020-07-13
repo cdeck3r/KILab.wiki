@@ -22,3 +22,9 @@ Das KI Lab für Smart Office Spaces ist ein Forschungsprojekt welches in Zusamme
 Gegebenenfalls unterteilen in Projektabschnitt 1 & Projektabschnitt 2???
 
 [Projektsteckbrief](https://github.com/cdeck3r/KILab/blob/master/KILab_Kickoff.pdf)
+
+
+***
+
+QUELLEN:
+https://www.wirtschaft-digital-bw.de/service/ki-made-in-bw/regionale-ki-labs/
