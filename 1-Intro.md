@@ -9,8 +9,9 @@ Prof. Dr. Christian Decker, Christian.Decker@Reutlingen-University.DE
 * Nicolai Berger, Nicolai.Berger@Student.Reutlingen-University.DE
 * Alessio Dal Cero, Alessio.Dal_cero@Student.Reutlingen-University.DE
 * Evelyn Hettmann, Evelyn.Hettmann@Student.Reutlingen-University.DE
+* Serkan Ketil, Serkan.Ketil@Student.Reutlingen-University.DE
 * Lea Oettel, Lea_Corinna.Oettel@Student.Reutlingen-Unversity.DE
-* Ibrahim Sevik, Ibrahim.Sevik@Student.Reutlingen-University.DE
+
 
 # Hintergrund 
 Das KI Lab für Smart Office Spaces ist ein Forschungsprojekt welches in Zusammenarbeit mit dem Deutschen Forschungszentrums für Künstliche Intelligenz (DFKI) durchgeführt wird. Es handelt sich somit um ein Forschungsprojekt des Landes Baden-Württemberg. KI Labs sind Anlaufstellen für kleine und mittlere Unternehmen welche dazu dienen das Potenzial von KI erkennen, konkrete Einsatzmöglichkeiten im Betriebs-Umfeld identifizieren sowie erste Schritte in Richtung KI-Anwendungen zu machen. Darüber hinaus sollen sie als Informations-, Vernetzungs-, Erprobungs- und Experimentierräume für eben jene Unternehmen dienen.
