@@ -33,16 +33,17 @@ ToDo's für alle:
 
 * UseCase auf Eignung prüfen
 
-**Präsentation: **
+*Präsentation: 
 * Teamvorstellung (Visitenkartenidee)
 * Projektvorstellung:
 * Themenaufteilung (Vorschlag):
-*Einleitung (Projektvorstellung, Einordnung(DFKI,HHZ), Ziele, Grundlagen)
-*Projektmanagement (systematische Arbeitsweise und Tools im Team vorstellen)
-*3D Modell (Virtuelle Führung, Video)
-*Ergebnisse (UseCases, Existierende Anwendungen/Beispiele)
-*Ausblick (Stellenwert, Prognosen)
-*Fragerunde
+
+* -Einleitung (Projektvorstellung, Einordnung(DFKI,HHZ), Ziele, Grundlagen)
+* -Projektmanagement (systematische Arbeitsweise und Tools im Team vorstellen)
+* -3D Modell (Virtuelle Führung, Video)
+* -Ergebnisse (UseCases, Existierende Anwendungen/Beispiele)
+* -Ausblick (Stellenwert, Prognosen)
+* -Fragerunde
 
 
 
