@@ -68,3 +68,6 @@ In der obigen Abbildung ist die Entwicklung der KI unter der Berücksichtigung v
 
 Eine einheitlich klar voneinander abgegrenzte Klassifizierung der KI gestaltet sich aufgrund der hohen Komplexität, Interdisziplin und der Überlappung der verschiedenen Teilgebiete sehr schwierig. 
 
+
+
+![](https://github.com/AlessioDalCero/-new/blob/master/Bildschirmfoto%202020-07-19%20um%2017.05.03.png?raw=true)
