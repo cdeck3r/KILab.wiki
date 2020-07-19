@@ -96,6 +96,28 @@ zugeschrieben werden.
 
 Auch wenn heutzutage die strenge Unterscheidung von Symbolischer und Subsymbolischer KI durch Verschmelzung verschiedener Methoden beider Lager obsolet ist, ist es aus geschichtlicher Sicht sinnvoll, um die Entwicklung und Fortschritt zu verstehen.
 
+_Symbolische KI:_
+
+Unter Symbolische KI werden Systeme verstanden, die mit Algorithmen und Methoden arbeiten, die auf einer für den Menschen verständlichen Symbolsprache basieren, sprich für dessen Vorgänge für den Menschen nachvollziehbar sind. Grundlage hierfür ist lediglich die Simulation von be- obachtetem intelligentem Verhalten. Eigene Denkprozesse sind nicht an- gestrebt.
+
+Beispiel:
+* Regelbasierte Expertensysteme
+
+_Subsymbolische KI:_
+
+Im Gegensatz zur Symbolischen KI versucht man in der Subsymbolischen KI, unter die die neuronale KI fällt, mithilfe von artifiziellen neuronalen Netzwerken Strukturen zu erschaffen, die intelligentes Verhalten mit biologieinspirierten Informationsverarbeitungsmechanismen lernen. Deren Vorgänge für den Menschen nicht gänzlich nachvollziehbar sind.
+
+Beispiele:
+* Künstliche Neuronale Netze
+
+**Methodische Unterteilung der KI**
+
+![](https://github.com/AlessioDalCero/-new/blob/master/Bildschirmfoto%202020-07-19%20um%2017.33.30.png?raw=true)
+
+Wie in der obigen Abbildung dargestellt, lässt sich KI in zwei Dimensionen einteilen. Zum einen die erklärten Symbolischen und Neuronalen Systeme und zum anderen in Simulationsmethoden und phänomenologische Methoden, deren Relation in der Abblidung veranschaulicht wird.
+
+Die Simulationsmethode orientiert sich so nah wie möglich an den tat- sächlichen kognitiven Prozessen des Menschen. Dagegen kommt es dem phänomenologischen Ansatz nur auf das Ergebnis an.
+
 ![](https://github.com/AlessioDalCero/-new/blob/master/Bildschirmfoto%202020-07-19%20um%2017.05.03.png?raw=true)
 
 Abschließend zur Klassifizierung der KI ist in der obigen Abblidung, ein anschauliches Beispiel, dass die Künstliche Intelligenz als Bezugspunkt für die verschiedensten Wissenschaften ist und eine Aufteilung in Methoden und Anwendungen, sowie dessen Beziehungen untereinander zeigt. Auch kann man deutlich sehen, dass eine allgemeine Künstliche Intelligenz nicht existiert.
