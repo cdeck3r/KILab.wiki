@@ -33,7 +33,7 @@ ToDo's für alle:
 
 * UseCase auf Eignung prüfen
 
-*Präsentation: 
+Präsentation: 
 * Teamvorstellung (Visitenkartenidee)
 * Projektvorstellung:
 * Themenaufteilung (Vorschlag):
