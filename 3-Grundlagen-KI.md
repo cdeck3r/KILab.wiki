@@ -123,3 +123,26 @@ Die Simulationsmethode orientiert sich so nah wie möglich an den tatsächlichen
 ![](https://github.com/AlessioDalCero/-new/blob/master/Bildschirmfoto%202020-07-19%20um%2017.05.03.png?raw=true)
 
 Abschließend zur Klassifizierung der KI ist in der obigen Abblidung, ein anschauliches Beispiel, dass die Künstliche Intelligenz als Bezugspunkt für die verschiedensten Wissenschaften ist und eine Aufteilung in Methoden und Anwendungen, sowie dessen Beziehungen untereinander zeigt. Auch kann man deutlich sehen, dass eine allgemeine Künstliche Intelligenz nicht existiert.
+
+
+# Anwendung der KI
+
+
+Betrachten wir die Künstliche Intelligenz unter der Definition dieses Projektes, werden heutzutage eine Vielzahl an Anwendungsbereichen geboten, beispielweise:
+
+* Spracherkennung
+* Bilderkennung
+* Analyse
+* Autonom agierende Maschinen (Roboter, selbstfahrende Autos)
+* Selbstlernende Systeme
+
+Dessen aktueller Erfolg und Fortschritt im Bereich KI grundlegend auf folgende 3 Faktoren zurückzuführen ist:
+
+* Technischer Fortschritt (Moore’s Law)
+* Ausreichend verfügbare digitale Daten (Big Data, Clouds)
+* Entwicklung und Verbesserung von Algorithmen
+
+![](https://github.com/AlessioDalCero/-new/blob/master/Bildschirmfoto%202020-07-19%20um%2017.46.57.png?raw=true)
+
+***
+QUELLEN: 
