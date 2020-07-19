@@ -79,6 +79,8 @@ Konkrete Beispiele für Schwache Intelligenz sind:
 * Korrekturvorschläge
 * Spracherkennung, wie Natural Language processing (NLP)
 
+
+
 * _Starke KI:_
 
 Ein konkretes Beispiel für eine Starke Intelligenz existiert nach den obigen Anforderungen heutzutage noch nicht.
