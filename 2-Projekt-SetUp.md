@@ -6,7 +6,7 @@ Die Rollenverteilung basiert auf Kenntnissen und Fähigkeiten. Sämtliche Aufgab
 * Projektleitung: Evelyn Hettmann
 * Lead - Kreativität & Innovation: Alessio Dal Cero 
 * Lead - Konzeption & Dokumentation (Git-Wiki): Lea Oettel
-* Lead - Umsetzung & Implementierung: Ibrahim Sevic 
+* Lead - Umsetzung & Implementierung: Serkan Ketil
 * Lead - Lektorat & Video (Simple-Show): Nicolai Berger 
 
 #### Alle einverstanden?
