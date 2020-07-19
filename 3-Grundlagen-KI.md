@@ -68,6 +68,34 @@ In der obigen Abbildung ist die Entwicklung der KI unter der Berücksichtigung v
 
 Eine einheitlich klar voneinander abgegrenzte Klassifizierung der KI gestaltet sich aufgrund der hohen Komplexität, Interdisziplin und der Überlappung der verschiedenen Teilgebiete sehr schwierig. 
 
+**Unterscheidung Schwache und Starke KI**
 
+Um eine Unterscheidung der Künstlichen Intelligenz in Schwache und Starke Intelligenz vorzunehmen, eignet sich der in Unterteilung Menschlicher Intelligenz gewählte Ansatz gut. So beschäftigt sich die Schwache Intelligenz in der Regel mit konkreten Anwendungsproblemen, die sich meist auf die Unterstützung einer „Kategorie“ von Intelligenz beschränkt. Also eine Imitation von intelligentem Verhalten ohne bewusstseinsähnliches Verhalten. Wobei die Starke KI sich mit der Anwendung aller einzeln beschriebenen Intelligenzen und dem daraus resultierenden Verhalten in Form von nachdenken und Problemlösung, sprich der „Generellen Intelligenz“ inklusive eines Bewusstseins beschäftigt. 
+
+* _Schwache KI:_
+
+Konkrete Beispiele für Schwache Intelligenz sind: 
+* Expertensysteme
+* Korrekturvorschläge
+* Spracherkennung, wie Natural Language processing (NLP)
+
+* _Starke KI:_
+
+Ein konkretes Beispiel für eine Starke Intelligenz existiert nach den obigen Anforderungen heutzutage noch nicht.
+
+Ein Kriterium für Starke Intelligenz wäre die Vereinigung und Erweiterung aller Fähigkeiten, die der:
+
+* Kognitive Intelligenz
+* Sensomotorischen Intelligenz
+* Emotionalen Intelligenz
+* Soziale Intelligenz
+
+zugeschrieben werden.
+
+**Gruppierung in Symbolische und Subsymbolischer KI**
+
+Auch wenn heutzutage die strenge Unterscheidung von Symbolischer und Subsymbolischer KI durch Verschmelzung verschiedener Methoden beider Lager obsolet ist, ist es aus geschichtlicher Sicht sinnvoll, um die Entwicklung und Fortschritt zu verstehen.
 
 ![](https://github.com/AlessioDalCero/-new/blob/master/Bildschirmfoto%202020-07-19%20um%2017.05.03.png?raw=true)
+
+Abschließend zur Klassifizierung der KI ist in der obigen Abblidung, ein anschauliches Beispiel, dass die Künstliche Intelligenz als Bezugspunkt für die verschiedensten Wissenschaften ist und eine Aufteilung in Methoden und Anwendungen, sowie dessen Beziehungen untereinander zeigt. Auch kann man deutlich sehen, dass eine allgemeine Künstliche Intelligenz nicht existiert.
