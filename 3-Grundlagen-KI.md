@@ -16,7 +16,7 @@ Für die Unterteilung der menschlichen Intelligenz wird die Methode nach Wolfgan
 
 **Kognitive Intelligenz**
 
-Kognition beschreibt den Zusammenschluss aller mentalen Vorgängen und Wahrnehmungen, die Informationen mit Hilfe von Fähigkeiten wie Verarbeitungsvermögen, Aufmerksamkeit, Kreativität, Organisation, Erin- nerungs- und Lernvermögen zu einer bestimmten Schlussfolgerung oder Ergebnis führen.
+Kognition beschreibt den Zusammenschluss aller mentalen Vorgängen und Wahrnehmungen, die Informationen mit Hilfe von Fähigkeiten wie Verarbeitungsvermögen, Aufmerksamkeit, Kreativität, Organisation, Erinnerungs- und Lernvermögen zu einer bestimmten Schlussfolgerung oder Ergebnis führen.
 
 _Übertragung auf KI-Lab:_ ToDo
 
