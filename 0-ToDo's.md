@@ -16,7 +16,7 @@ ToDo Wiki (bis 31.07):
 * Kollaboration und Tools (Lea)
 * Wikipage für Rechercheliste (Zusammen)
 * Grundlagen KI (Alessio)
-* (Ausgenommen von der Timeline) UseCase Auswahl und Konkretisierung (Lea)
+* (Ausgenommen von der Timeline) UseCase Auswahl und Konkretisierung (Vermutlich alle)
 
 
 
