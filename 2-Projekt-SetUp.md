@@ -9,8 +9,6 @@ Die Rollenverteilung basiert auf Kenntnissen und Fähigkeiten. Sämtliche Aufgab
 * Lead - Umsetzung & Implementierung: Serkan Ketil
 * Lead - Lektorat & Video (Simple-Show): Nicolai Berger 
 
-#### Alle einverstanden?
-
 # Kollaboration und Tools
 Die zentrale, übersichtliche und strukturierte Organisation von Projektaufgaben ist ein wichtiger Aspekt für die erfolgreiche Durchführung von Projekten. Um dies zu gewährleisten kommen verschiedene Tools zum Einsatz.
 
@@ -18,7 +16,14 @@ Die zentrale, übersichtliche und strukturierte Organisation von Projektaufgaben
 #### TODO
 
 ## Projektorganisation via Trello
-#### TODO
+
+Trello ist eine webbasiertes Projektmanagement-Tool.
+
+Das Tool beruht auf Kanban und dient zur Erstellung von Trello-Boards. 
+
+Trello und ist flexiebel aufgebaut so, dass die Ausgestaltung der Boards dem jeweiligen Team überlassen bleibt. 
+Die Strukturierung der Trello-Boards basiert auf Listen. Tickets stellen Aufgaben bzw. Tätigkeiten dar. Einem Ticket können unter Anderem Mitglieder (Bearbeiter) und eine Frist hinzu gefügt werden.  
+
 
 ## Brainstorming via Mural
 #### TODO
