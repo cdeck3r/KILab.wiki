@@ -17,12 +17,18 @@ Die zentrale, übersichtliche und strukturierte Organisation von Projektaufgaben
 
 ## Projektorganisation via Trello
 
+Auf Grund der überwiegend remoten Arbeitsweise ist es von zentraler Bedeutung, dass alle Teammitglieder stets über den aktuellen Fortschritt informiert sind. Hierfür wurde ein Trello genutzt.
+
 Trello ist eine webbasiertes Projektmanagement-Tool.
 
 Das Tool beruht auf Kanban und dient zur Erstellung von Trello-Boards. 
 
 Trello und ist flexiebel aufgebaut so, dass die Ausgestaltung der Boards dem jeweiligen Team überlassen bleibt. 
 Die Strukturierung der Trello-Boards basiert auf Listen. Tickets stellen Aufgaben bzw. Tätigkeiten dar. Einem Ticket können unter Anderem Mitglieder (Bearbeiter) und eine Frist hinzu gefügt werden.  
+
+Alle Teammitglieder nutzen die Karten im Board um ihre Fortschritte zu kommunizieren. Eine Momentaufnahme des Trelloboards ist nachfolgend abgebildet. 
+
+![Trelloboard](https://github.com/cdeck3r/KILab/blob/master/Trello.png)
 
 
 ## Brainstorming via Mural
