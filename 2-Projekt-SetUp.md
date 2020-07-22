@@ -20,7 +20,12 @@ Die zentrale, übersichtliche und strukturierte Organisation von Projektaufgaben
 ![Kollaborations Tools](https://github.com/cdeck3r/KILab/blob/master/bilder/tools.png)
 
 ## Kommunikation via MS Teams
-#### TODO
+Microsoft Teams ist eine Application welche Chat, Besprechungen, Notizen und Anhänge auf einer Plattform vereint.
+Im Team wird MS Teams sowohl zur langfristigen Planung von Regelterminen, den zwei-wöchigen "Weeklys", als auch zur durchführung von spontanen aad hoc Meetings genutzt. 
+Es dient zudem zum Austausch und zur gemeinsamen Bearbeitung von Dateien im Team, welche noch nicht öffentlich auf GitHub geteilt werden sollen.    
+
+Es wird die Möglichkeit zur gemeinsamen Terminplanung für Meetings bereitgestellt, die Möglichkeit zur Durchführung von remoten Gruppentreffen gegeben und 
+
 
 ## Projektorganisation via Trello
 
