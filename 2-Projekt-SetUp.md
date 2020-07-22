@@ -26,10 +26,11 @@ Das Tool beruht auf Kanban und dient zur Erstellung von Trello-Boards.
 Trello und ist flexiebel aufgebaut so, dass die Ausgestaltung der Boards dem jeweiligen Team überlassen bleibt. 
 Die Strukturierung der Trello-Boards basiert auf Listen. Tickets stellen Aufgaben bzw. Tätigkeiten dar. Einem Ticket können unter Anderem Mitglieder (Bearbeiter) und eine Frist hinzu gefügt werden.  
 
-Alle Teammitglieder nutzen die Karten im Board um ihre Fortschritte zu kommunizieren. Eine Momentaufnahme des Trelloboards ist nachfolgend abgebildet. 
+Eine Momentaufnahme des Trelloboards (21.07.2020) ist nachfolgend abgebildet. 
 
 ![Trelloboard](https://github.com/cdeck3r/KILab/blob/master/Trello.png)
 
+Das Projektteam verteilten Zuständigkeiten und terminierten Aufgaben auf mit Hilfe des Trello-Boards. Alle Teammitglieder nutzen die Karten im Board um ihre Fortschritte zu kommunizieren. Es gelingt so einen Überblick der Tasks, deren Bearbeitungsstatus und der Auslastung der Teammitglieder zu behalten. Diese Vorgehensweise etablierte sich sehr Zeitnah nach dem Projektstart, etablierte und bewährte sich und wurde somit konsequent fortgeführt. 
 
 ## Brainstorming via Mural
 #### TODO
