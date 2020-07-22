@@ -72,6 +72,6 @@ Entwicklung der **Use-Cases**:
 
 QUELLEN:   
 
-Atlassian (2020): Trello, [online] https://trello.com/de [22.07.2020].
-Microsoft Corporation (2020): Microsoft Teams, [online] https://www.microsoft.com/de-de/microsoft-365/microsoft-teams/group-chat-software [22.07.2020].
+Atlassian (2020): Trello, [online] https://trello.com/de [22.07.2020]. <br>
+Microsoft Corporation (2020): Microsoft Teams, [online] https://www.microsoft.com/de-de/microsoft-365/microsoft-teams/group-chat-software [22.07.2020].<br>
 Tactivos Inc DBA MURAL (2020): Put imagination to work, [online] https://www.mural.co/ [22.07.2020].
