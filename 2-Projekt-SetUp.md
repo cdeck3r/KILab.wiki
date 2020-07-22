@@ -30,7 +30,7 @@ Eine Momentaufnahme des Trelloboards (21.07.2020) ist nachfolgend abgebildet.
 
 ![Trelloboard](https://github.com/cdeck3r/KILab/blob/master/Trello.png)
 
-Das Projektteam verteilten Zuständigkeiten und terminierten Aufgaben auf mit Hilfe des Trello-Boards. Alle Teammitglieder nutzen die Karten im Board um ihre Fortschritte zu kommunizieren. Es gelingt so einen Überblick der Tasks, deren Bearbeitungsstatus und der Auslastung der Teammitglieder zu behalten. Diese Vorgehensweise etablierte sich sehr Zeitnah nach dem Projektstart, etablierte und bewährte sich und wurde somit konsequent fortgeführt. 
+Das Projektteam verteilten Zuständigkeiten und terminierten Aufgaben auf mit Hilfe des Trello-Boards. Alle Teammitglieder nutzen die Karten im Board um ihre Fortschritte zu kommunizieren. Es gelingt so einen Überblick der Tasks, deren Bearbeitungsstatus und der Auslastung der Teammitglieder zu behalten. Diese Vorgehensweise etablierte sich sehr Zeitnah nach dem Projektstart, bewährte sich und wurde somit konsequent fortgeführt. 
 
 ## Brainstorming via Mural
 #### TODO
