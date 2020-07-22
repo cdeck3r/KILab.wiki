@@ -3,7 +3,8 @@ Im folgenden werden die Projektoranisation, die Voirgehensweise im Projekt sowei
 # Projektorganisation
 Das Team arbeitet basierend auf agilen Methodiken.
 
-Es finden zweiwöchige Meetings statt, welche überwiegend online abgehalten werden.
+Es finden zweiwöchige Meetings statt, welche überwiegend online abgehalten werden. Live bzw. vor Ort Meetings wurden protokuliert. Die relevanten Meetingprotokolle können hier eingesehen werden: [Meeting Protokolle](https://github.com/cdeck3r/KILab/blob/master/MeetingProtokolle.docx).
+
 Die Rollenverteilung basiert auf Kenntnissen und Fähigkeiten. Sämtliche Aufgaben wurden im Team erledigt die Leads übernehmen jedoch die Verantwortung für das jeweilige Themengebiet. Ihnen obliegt somit das Vorantreiben des Projekts im entsprechenden Themenbereich sowie die abschließende Überprüfung auf Vollständigkeit. 
 * Projektleitung: Evelyn Hettmann
 * Lead - Kreativität & Innovation: Alessio Dal Cero 
