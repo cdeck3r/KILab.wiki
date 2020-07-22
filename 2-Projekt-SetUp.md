@@ -11,10 +11,12 @@ Die Rollenverteilung basiert auf Kenntnissen und Fähigkeiten. Sämtliche Aufgab
 * Lead - Umsetzung & Implementierung: Serkan Ketil
 * Lead - Lektorat & Video (Simple-Show): Nicolai Berger 
 
-Die Aufgabenverteilung und Bearbeitung findet innerhalb der zwei Wöchigen Sprints auf Basis der Kanban Methodik statt, siehe unten **Projektorganisation via Trello**. 
+Die Aufgabenverteilung und Bearbeitung findet innerhalb der zwei-wöchigen Sprints auf Basis der Kanban Methodik statt, siehe unten **Projektorganisation via Trello**. 
 
 # Kollaboration und Tools
 Die zentrale, übersichtliche und strukturierte Organisation von Projektaufgaben ist ein wichtiger Aspekt für die erfolgreiche Durchführung von Projekten. Um dies zu gewährleisten kommen verschiedene Tools zum Einsatz.
+
+![Kollaborations Tools](https://github.com/cdeck3r/KILab/blob/master/bilder/tools.png)
 
 ## Kommunikation via MS Teams
 #### TODO
@@ -32,7 +34,7 @@ Die Strukturierung der Trello-Boards basiert auf Listen. Tickets stellen Aufgabe
 
 Eine Momentaufnahme des Trelloboards (21.07.2020) ist nachfolgend abgebildet. 
 
-![Trelloboard](https://github.com/cdeck3r/KILab/blob/master/Trello.png)
+![Trelloboard](https://github.com/cdeck3r/KILab/blob/master/bilder/Trello.png)
 
 Das Projektteam verteilten Zuständigkeiten und terminierten Aufgaben auf mit Hilfe des Trello-Boards. Alle Teammitglieder nutzen die Karten im Board um ihre Fortschritte zu kommunizieren. Es gelingt so einen Überblick der Tasks, deren Bearbeitungsstatus und der Auslastung der Teammitglieder zu behalten. Diese Vorgehensweise etablierte sich sehr Zeitnah nach dem Projektstart, bewährte sich und wurde somit konsequent fortgeführt. 
 
