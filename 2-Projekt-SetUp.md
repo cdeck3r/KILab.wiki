@@ -20,8 +20,9 @@ Die zentrale, übersichtliche und strukturierte Organisation von Projektaufgaben
 ![Kollaborations Tools](https://github.com/cdeck3r/KILab/blob/master/bilder/tools.png)
 
 ## Kommunikation via MS Teams
-Microsoft Teams ist eine Application welche Chat, Besprechungen, Notizen und Anhänge auf einer Plattform vereint.
-Im Team wird MS Teams sowohl zur langfristigen Planung von Regelterminen, den zwei-wöchigen "Weeklys", als auch zur durchführung von spontanen aad hoc Meetings genutzt. 
+Microsoft Teams ist eine Application welche Chat, Besprechungen, Notizen und Anhänge auf einer Plattform vereint. Es ermöglicht die Erstellung von Teams innerhalb welcher Channels für die Teamkommunmikation erstellt werden können. Diese Channels sind Gesprächsthemen, die Teammitglieder befähigen, ohne die Verwendung von E-Mail- oder Gruppen-SMS zu kommunizieren.
+ 
+Im Projekt-Team wird MS Teams sowohl zur langfristigen Planung von Regelterminen, den zwei-wöchigen "Weeklys", als auch zur durchführung von spontanen aad hoc Meetings genutzt. 
 Es dient zudem zum Austausch und zur gemeinsamen Bearbeitung von Dateien im Team, welche noch nicht öffentlich auf GitHub geteilt werden sollen.    
 
 Es wird die Möglichkeit zur gemeinsamen Terminplanung für Meetings bereitgestellt, die Möglichkeit zur Durchführung von remoten Gruppentreffen gegeben und 
