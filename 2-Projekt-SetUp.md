@@ -45,7 +45,12 @@ Eine Momentaufnahme des Trelloboards (21.07.2020) ist nachfolgend abgebildet.
 Das Projektteam verteilten Zuständigkeiten und terminierten Aufgaben auf mit Hilfe des Trello-Boards. Alle Teammitglieder nutzen die Karten im Board um ihre Fortschritte zu kommunizieren. Es gelingt so einen Überblick der Tasks, deren Bearbeitungsstatus und der Auslastung der Teammitglieder zu behalten. Diese Vorgehensweise etablierte sich sehr Zeitnah nach dem Projektstart, bewährte sich und wurde somit konsequent fortgeführt. 
 
 ## Brainstorming via Mural
-#### TODO
+MURAL ist ein Tool für die digitale und visuelle Zusammenarbeit. 
+
+Es stellt Diagramme und Frameworks bereit welche für Design Thinking Prozesse und agile Methodiken genutzt werden. Es ermöglicht eine sehr dynamische und kreative Zusammenarbeit im remoten Modus.  
+
+Im Team wurde das Tool zum Mindmapping genutzt. Es gieng heirbei um das Sammeln möglichst vieler Ideen. Es sollten der Kreativität keine Grenzen gesetzt sein. Die gesammelten Ideeb wurden gerankt, anschließend strukturiert und darauf aufbauend das Projekt voran getrieben. 
+
 
 ## Projektdokumentation via GIT
 #### TODO
