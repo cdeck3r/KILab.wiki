@@ -53,8 +53,8 @@ Es stellt Diagramme und Frameworks bereit welche für Design Thinking Prozesse u
 Im Team wurde das Tool zum Mindmapping genutzt. Es gieng heirbei um das Sammeln möglichst vieler Ideen. Es sollten der Kreativität keine Grenzen gesetzt sein. Die gesammelten Ideeb wurden gerankt, anschließend strukturiert und darauf aufbauend das Projekt voran getrieben. 
 
 
-## Projektdokumentation via GIT
-#### TODO
+## Projektdokumentation via GitHub
+GitHub ist ein netzbasierter Dienst zur Versionsverwaltung für Software-Entwicklungsprojekte. Im Team wird GitHub sowohl zur veröffentlichung findaler Projektergebnisse als auch zur Dokumentation des Projektvorgehens und zur Bereitstellung von Hintergrundinformationenen verwendet. 
 
 # Projektablauf
 Das Projekt gliedert sich in mehrere Abschnitte, für welche jeweils Ergebnistypen definiert sind: 
