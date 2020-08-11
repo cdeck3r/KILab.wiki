@@ -11,7 +11,7 @@
 * Sensorbezogene UseCases und Datenerzeugung
 * Predictive durch?  
  
-ToDo Wiki (bis 31.07): 
+ToDo Wiki (bis 31.08): 
 * Einführung in die Domäne Smart Office anhand präsenten Beispielen (Alessio)
 * Kollaboration und Tools (Lea)
 * Wikipage für Rechercheliste (Zusammen)
