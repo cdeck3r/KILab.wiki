@@ -17,7 +17,7 @@ Für die Unterteilung der menschlichen Intelligenz wird die Methode nach Wolfgan
 **Kognitive Intelligenz**
 
 Kognition beschreibt den Zusammenschluss aller mentalen Vorgängen und Wahrnehmungen, die Informationen mit Hilfe von Fähigkeiten wie Verarbeitungsvermögen, Aufmerksamkeit, Kreativität, Organisation, Erinnerungs- und Lernvermögen zu einer bestimmten Schlussfolgerung oder Ergebnis führen.
-([5] Werner Stangel 2019)
+([1] Werner Stangel 2019)
 
 
 _Übertragung auf KI-Lab:_ ToDo
@@ -174,3 +174,4 @@ QUELLEN:
 [4] Gentsch, Peter (2018): Künstliche Intelligenz für Sales, Marketing und Service. Mit AI und Bots zu einem Algorithmic Business - Konzepte, Technologien und Best Practices. Wies- baden: Springer Gabler. Online verfügbar unter http://dx.doi.org/10.1007/978-3-658- 19147-4.
 
 [5] Stefan Nordhausen (2017): Maschinelle Intelligenz. Hg. v. Humbold-Universität zu Berlin. Online verfügbar unter http://waste.informatik.hu-berlin.de/Lehre/vorherige/ws05- 06/PS_wurzeln/maschinelleIntelligenz.pdf, zuletzt aktualisiert am 23.01.2017, zuletzt ge- prüft am 07.02.2019.
+
