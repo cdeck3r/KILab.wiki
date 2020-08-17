@@ -17,6 +17,8 @@ Für die Unterteilung der menschlichen Intelligenz wird die Methode nach Wolfgan
 **Kognitive Intelligenz**
 
 Kognition beschreibt den Zusammenschluss aller mentalen Vorgängen und Wahrnehmungen, die Informationen mit Hilfe von Fähigkeiten wie Verarbeitungsvermögen, Aufmerksamkeit, Kreativität, Organisation, Erinnerungs- und Lernvermögen zu einer bestimmten Schlussfolgerung oder Ergebnis führen.
+([5] Werner Stangel 2019)
+
 
 _Übertragung auf KI-Lab:_ ToDo
 
@@ -35,6 +37,7 @@ Vergleichen wir einzelne Sinnesorgane mit den heutigen Möglichkeiten, wird deut
 * Riechen & Schmecken: Sogenannte „Elektronische Nasen“ liefern durch mikroelektronische Gassensoren elektronische Daten zur Messung der Gaskonzentration geruchloser und auch geruchsaktiven Gase. Durch thermische und elektrische Impedanz-Spektroskopie können durch elektronische Leitfähigkeits- und thermische Prüfung aussagekräftige Daten zur Eigenschaft von Flüssigkeiten in Speisen gewonnen werden. 
 
 * Fühlen: Durch Druck-, Temperatur-, und Tastsensoren lässt sich die menschliche Fähigkeit des Fühlens durch sogenannte „Elektronische Haut“ nachahmen.
+
 
 **Emotionale Intelligenz**
 
@@ -58,9 +61,13 @@ _Übertragung auf KI-Lab:_ ToDo
 
 ![](https://github.com/AlessioDalCero/-new/blob/master/Bildschirmfoto%202020-07-19%20um%2016.51.05.png?raw=true)
 
+([4] Buxmann und Schmidt 2019)
+
 **Entwicklung und Verbreitung:**
 
 ![](https://github.com/AlessioDalCero/-new/blob/master/Bildschirmfoto%202020-07-19%20um%2016.53.19.png?raw=true)
+
+([3] Ertel 2016, S. 8)
 
 In der obigen Abbildung ist die Entwicklung der KI unter der Berücksichtigung von Chronologie, Methodik, und Verbreitung gut ersichtlich. Unterschieden wird zwischen Symbolischen und numerischen (neuronalen) Methoden. Verzweigungen zwischen einzelnen Bereichen bedeuten den Zusammenschluss zu Hybridsystemen.
 
@@ -68,9 +75,13 @@ In der obigen Abbildung ist die Entwicklung der KI unter der Berücksichtigung v
 
 Eine einheitlich klar voneinander abgegrenzte Klassifizierung der KI gestaltet sich aufgrund der hohen Komplexität, Interdisziplin und der Überlappung der verschiedenen Teilgebiete sehr schwierig. 
 
+([4] Gentsch 2018, S. 30)
+
 **Unterscheidung Schwache und Starke KI**
 
 Um eine Unterscheidung der Künstlichen Intelligenz in Schwache und Starke Intelligenz vorzunehmen, eignet sich der in Unterteilung Menschlicher Intelligenz gewählte Ansatz gut. So beschäftigt sich die Schwache Intelligenz in der Regel mit konkreten Anwendungsproblemen, die sich meist auf die Unterstützung einer „Kategorie“ von Intelligenz beschränkt. Also eine Imitation von intelligentem Verhalten ohne bewusstseinsähnliches Verhalten. Wobei die Starke KI sich mit der Anwendung aller einzeln beschriebenen Intelligenzen und dem daraus resultierenden Verhalten in Form von nachdenken und Problemlösung, sprich der „Generellen Intelligenz“ inklusive eines Bewusstseins beschäftigt. 
+
+([5] Stefan Nordhausen 2017)
 
 * _Schwache KI:_
 
@@ -79,6 +90,7 @@ Konkrete Beispiele für Schwache Intelligenz sind:
 * Korrekturvorschläge
 * Spracherkennung, wie Natural Language processing (NLP)
 
+([4] Gentsch 2018, S. 31)
 
 
 * _Starke KI:_
@@ -102,6 +114,8 @@ _Symbolische KI:_
 
 Unter Symbolische KI werden Systeme verstanden, die mit Algorithmen und Methoden arbeiten, die auf einer für den Menschen verständlichen Symbolsprache basieren, sprich für dessen Vorgänge für den Menschen nachvollziehbar sind. Grundlage hierfür ist lediglich die Simulation von be- obachtetem intelligentem Verhalten. Eigene Denkprozesse sind nicht angestrebt.
 
+([4] Gentsch 2018, S. 31)
+
 Beispiel:
 * Regelbasierte Expertensysteme
 
@@ -111,6 +125,8 @@ Im Gegensatz zur Symbolischen KI versucht man in der Subsymbolischen KI, unter d
 
 Beispiele:
 * Künstliche Neuronale Netze
+
+([4] Gentsch 2018, S. 35–37)
 
 **Methodische Unterteilung der KI**
 
@@ -144,5 +160,17 @@ Dessen aktueller Erfolg und Fortschritt im Bereich KI grundlegend auf folgende 3
 
 ![](https://github.com/AlessioDalCero/-new/blob/master/Bildschirmfoto%202020-07-19%20um%2017.46.57.png?raw=true)
 
+([2] Buxmann und Schmidt 2019, S. 120)
+
 ***
 QUELLEN: 
+
+[1] Werner Stangel (2019): Lexikon für Psychologie und Pädagogik. Linz. Online verfüg- bar unter http://lexikon.stangl.eu/240/kognition/.
+
+[2] Buxmann, Peter; Schmidt, Holger (Hg.) (2019): Künstliche Intelligenz. Mit Algorith- men zum wirtschaftlichen Erfolg. Berlin, Heidelberg: Springer Berlin Heidelberg. Online ver- fügbar unter http://dx.doi.org/10.1007/978-3-662-57568-0.
+
+[3] Ertel, Wolfgang (2016): Grundkurs Künstliche Intelligenz. Eine praxisorientierte Einführung. 4., überarbeitete Auflage. Wiesbaden: Springer Vieweg (Computational Intelli- gence). Online verfügbar unter http://dx.doi.org/10.1007/978-3-658-13549-2.
+
+[4] Gentsch, Peter (2018): Künstliche Intelligenz für Sales, Marketing und Service. Mit AI und Bots zu einem Algorithmic Business - Konzepte, Technologien und Best Practices. Wies- baden: Springer Gabler. Online verfügbar unter http://dx.doi.org/10.1007/978-3-658- 19147-4.
+
+[5] Stefan Nordhausen (2017): Maschinelle Intelligenz. Hg. v. Humbold-Universität zu Berlin. Online verfügbar unter http://waste.informatik.hu-berlin.de/Lehre/vorherige/ws05- 06/PS_wurzeln/maschinelleIntelligenz.pdf, zuletzt aktualisiert am 23.01.2017, zuletzt ge- prüft am 07.02.2019.
