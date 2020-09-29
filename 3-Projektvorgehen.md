@@ -1,8 +1,18 @@
-Das Projekt gliedert sich in mehrere Abschnitte, für welche jeweils Ergebnistypen definiert sind: 
+**Das Projekt gliedert sich in 2 Projektabschnitte. Jeder Projektabschnitt ist in mehrere Phasen unterteilt, für welche jeweils Ergebnistypen definiert sind:**
+
+# 1. Projetabschnitt 
+
+![Projektphasen grob](https://github.com/cdeck3r/KILab/blob/master/bilder/Timeline_grob.png)
 
 Die **Literaturrecherche**: Zu Beginn steht die Literaturrecherche. Diese hat zum Ziel Künstliche Intelligenz (KI) zu definieren, KI für smat office Spaces einzuordnen sowie einen Überblick der bereits existierenden Lösungen im Bereich KI für Büroautomatisierung bereitzustellen. 
 
-Analyse des **Project-Environments**:  Die Aufnahme der gegebenen Rahmenbedingungen sowie der gegebenen Ausgangssituation und Restriktionen stellt die Basis für eine spätere Umsetzung dar und sollte im Projekt frühzeitig aufgenommen werden, um eine erfolgreiche Umsetzung zu ermöglichen. Zielsetzung dieses Projektabschnitts ist die Erstellung eines 3D-Modells der zur Verfügung gestellten Räumlichkeit und einen ersten Entwurf einer Möglichen Ausstattung dieses Raumes. Zudem soll als Output eine Buying-List bereitgestellt werden, welche für eine erste Kalkulation dienen kann. 
+Analyse des **Project-Environments & 3D Modell**:  Die Aufnahme der gegebenen Rahmenbedingungen sowie der gegebenen Ausgangssituation und Restriktionen stellt die Basis für eine spätere Umsetzung dar und sollte im Projekt frühzeitig aufgenommen werden, um eine erfolgreiche Umsetzung zu ermöglichen. Zielsetzung dieses Projektabschnitts ist die Erstellung eines 3D-Modells der zur Verfügung gestellten Räumlichkeit und einen ersten Entwurf einer Möglichen Ausstattung dieses Raumes. Zudem soll als Output eine Buying-List bereitgestellt werden, welche für eine erste Kalkulation dienen kann. 
 
 Entwicklung der **Use-Cases**:
+
+Priorisierung der **Use-Cases**:
+
+Erstellung des **Git Wiki**:
+
+Erstellung des **Prototyp**: 
 #### TODO
