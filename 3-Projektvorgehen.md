@@ -8,9 +8,7 @@ Die **Literaturrecherche**: Zu Beginn steht die Literaturrecherche. Diese hat zu
 
 Analyse des **Project-Environments & 3D Modell**:  Die Aufnahme der gegebenen Rahmenbedingungen sowie der gegebenen Ausgangssituation und Restriktionen stellt die Basis für eine spätere Umsetzung dar und sollte im Projekt frühzeitig aufgenommen werden, um eine erfolgreiche Umsetzung zu ermöglichen. Zielsetzung dieses Projektabschnitts ist die Erstellung eines 3D-Modells der zur Verfügung gestellten Räumlichkeit und einen ersten Entwurf einer Möglichen Ausstattung dieses Raumes. Zudem soll als Output eine Buying-List bereitgestellt werden, welche für eine erste Kalkulation dienen kann. 
 
-Entwicklung der **Use-Cases**:
-
-Priorisierung der **Use-Cases**:
+Entwicklung und Priorisierung der **Use-Cases**:
 
 Erstellung des **Git Wiki**:
 
