@@ -8,7 +8,7 @@ Die **Literaturrecherche**: Zu Beginn steht die Literaturrecherche. Diese hat zu
 
 Analyse des **Project-Environments & 3D Modell**:  Die Aufnahme der gegebenen Rahmenbedingungen sowie der gegebenen Ausgangssituation und Restriktionen stellt die Basis für eine spätere Umsetzung dar und sollte im Projekt frühzeitig aufgenommen werden, um eine erfolgreiche Umsetzung zu ermöglichen. Zielsetzung dieses Projektabschnitts ist die Erstellung eines 3D-Modells der zur Verfügung gestellten Räumlichkeit und einen ersten Entwurf einer Möglichen Ausstattung dieses Raumes. Zudem soll als Output eine Buying-List bereitgestellt werden, welche für eine erste Kalkulation dienen kann. 
 
-Entwicklung der **Use-Cases**: Im Vordergrund der Use-Case Entwicklung stand zu Beginn der Gedanke, der ganzheitlichen Unterstützung des Arbeitstages im KILab. Anfangs stand das Zusammentragen möglicher Use-Cases. Die gesammelten Use Cases wurden diskutiert und evaluiert. Anschließend wurden die relevanten Use Cases ausgearbeitet und detailliert festgehalten.    
+Entwicklung der **Use-Cases**: Im Vordergrund der Use-Case Entwicklung stand der Gedanke, der ganzheitlichen Unterstützung des Arbeitstages im KILab. Anfangs stand das Zusammentragen möglicher Use-Cases. Die gesammelten Use Cases wurden diskutiert und evaluiert. Anschließend wurden die relevanten Use Cases ausgearbeitet und detailliert festgehalten. 
 
 Erstellung des **Git Wiki**:
 
