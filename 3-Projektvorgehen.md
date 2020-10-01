@@ -1,8 +1,9 @@
-**Das Projekt gliedert sich in 2 Projektabschnitte. Jeder Projektabschnitt ist in mehrere Phasen unterteilt, für welche jeweils Ergebnistypen definiert sind:**
+Das Projekt gliedert sich in zwei Projektabschnitte. Jeder Projektabschnitt ist in mehrere Phasen unterteilt, für welche jeweils Ergebnistypen definiert sind:
+
 
 # 1. Projetabschnitt 
 
-![Projektphasen grob](https://github.com/cdeck3r/KILab/blob/master/bilder/Timeline_grob.png)
+![Projektphasen grob](https://github.com/cdeck3r/KILab/blob/master/bilder/Timeline.png)
 
 Die **Literaturrecherche**: Zu Beginn steht die Literaturrecherche. Diese hat zum Ziel Künstliche Intelligenz (KI) zu definieren, KI für smat office Spaces einzuordnen sowie einen Überblick der bereits existierenden Lösungen im Bereich KI für Büroautomatisierung bereitzustellen. 
 
@@ -10,8 +11,8 @@ Analyse des **Project-Environments & 3D Modell**:  Die Aufnahme der gegebenen Ra
 
 Entwicklung der **Use-Cases**: Im Vordergrund der Use-Case Entwicklung stand der Gedanke, der ganzheitlichen Unterstützung des Arbeitstages im KILab. Anfangs stand das Zusammentragen möglicher Use-Cases. Die gesammelten Use Cases wurden diskutiert und evaluiert. Anschließend wurden die relevanten Use Cases ausgearbeitet und detailliert festgehalten. 
 
-Erstellung des **Git Wiki**: Zielsetzung ist die Aufbereitung und Strukturierung des Projekts sowie des Projektfortschritts in Form einer Dokumentation. Dieser soll für die Zukunft konserviert werden und für alle Interessierten zugänglich gemacht werden. Auf Grund dessen wurde hierfür ein Git Wiki erstellt. Das Git Wiki thematisiert sowohl organisatorische Aspekte des Projekts als auch die finalen deliverables.
+Erstellung des **Git Wiki**: Zielsetzung ist die Aufbereitung und Strukturierung des Projekts sowie des Projektfortschritts in Form einer Dokumentation. Dieser soll für die Zukunft konserviert werden und für alle Interessierten zugänglich gemacht werden. Auf Grund dessen wurde hierfür ein Git Wiki erstellt. Das Git Wiki thematisiert sowohl organisatorische Aspekte des Projekts als auch die finalen Deliverables.
 
-Erstellung der **Bill of Material**: #### TODO
+Erstellung der **Bill of Material**: Die benötigten Materialien zur Einrichtung des KI Labs sowie zur Umsetzung der Use Cases wurden erfasst. Basierend hierauf wurde eine  Preiskalkulation sowie eine Priorisierung vorgenommen. 
 
 Erstellung des **Prototyp**: Es wurden drei Use-Cases ausgewählt welche prototypisch implementiert wurden. Die prototypische Implementierung diente zur ersten Auseinandersetzung mit der folgenden Umsetzung. Die prototypische Implementierung konzentriert sich auf die SW-Aspekte und die Verfeinerung der bereits aufgenommenen Anforderungen an den umzusetzenden Use-Case. Sie dienen als Diskussionsgrundlage und Ausgangsbasis für den Übergang in die Umsetzung der Use Cases im KI Lab.
