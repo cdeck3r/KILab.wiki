@@ -5,7 +5,7 @@ Untenstehende Grafik zeigt das KI Lab. Per Klick auf die Grafik kann eine virtue
 [![Watch the video](https://github.com/cdeck3r/KILab/blob/master/bilder/KILab3d.jpg)](https://www.youtube.com/watch?v=ezGUstDQN3k)
 
 
-Das KI Lab ist in 4 verschiedene Bereiche aufgeteilt:
+Das KI Lab ist in vier Bereiche aufgeteilt:
 
 ## Foyer: 
 
