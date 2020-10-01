@@ -7,10 +7,10 @@ Es finden zweiwöchige Meetings statt, welche überwiegend online abgehalten wer
 
 Die Rollenverteilung basiert auf Kenntnissen und Fähigkeiten. Sämtliche Aufgaben wurden im Team erledigt die Leads übernehmen jedoch die Verantwortung für das jeweilige Themengebiet. Ihnen obliegt somit das Vorantreiben des Projekts im entsprechenden Themenbereich sowie die abschließende Überprüfung auf Vollständigkeit. 
 * Projektleitung: Evelyn Hettmann
-* Lead - Kreativität & Innovation: Alessio Dal Cero 
-* Lead - Konzeption & Dokumentation (Git-Wiki): Lea Oettel
-* Lead - Umsetzung & Implementierung: Serkan Ketil
-* Lead - Lektorat & Video (Simple-Show): Nicolai Berger 
+* Lead - Konzeption: Alessio Dal Cero 
+* Lead - Dokumentation (Git-Wiki): Lea Oettel
+* Lead - Implementierung: Serkan Ketil
+* Lead - Lektorat: Nicolai Berger 
 
 Die Aufgabenverteilung und Bearbeitung findet innerhalb der zwei-wöchigen Sprints auf Basis der Kanban Methodik statt, siehe unten **Projektorganisation via Trello**. 
 
