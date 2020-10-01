@@ -1,4 +1,4 @@
-#### In work
+#### In work / Theoretischer Überblick vorerst ohne Bezug auf UseCases. Bei Fertigstellung Bezug und Anwendungen ergänzen. 
 
 # Definition Künstliche Intelligenz 
 
