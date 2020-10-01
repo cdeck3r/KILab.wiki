@@ -1,11 +1,8 @@
 #### TODO
 
-**Untenstehende Grafik zeigt das KI Lab:** 
+Untenstehende Grafik zeigt das KI Lab. Per Klick auf die Grafik kann eine virtuelle Room Tour vorgenommen werden.
 
-![KILab 3D](https://github.com/cdeck3r/KILab/blob/master/bilder/KILab3d.png)
-
-
-[![Watch the video](https://github.com/cdeck3r/KILab/blob/master/bilder/KILab3d.png)](https://www.youtube.com/watch?v=ezGUstDQN3k)
+[![Watch the video](https://github.com/cdeck3r/KILab/blob/master/bilder/KILab3d.jpg)](https://www.youtube.com/watch?v=ezGUstDQN3k)
 
 
 Das KI Lab ist in 4 verschiedene Bereiche aufgeteilt:
