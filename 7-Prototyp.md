@@ -8,4 +8,4 @@ Die Entwicklung der Prototypen unterstützt dabei einen kritischen Blick auf die
 
 ## Raumklima messen
 
-[Raumfeuchtigkeit](https://github.com/cdeck3r/KILab/blob/master/bilder/PrototypRaumfeuchtigkeit.jpg)
+[test](https://github.com/cdeck3r/KILab/blob/master/bilder/PrototypRaumfeuchtigkeit.jpg)
