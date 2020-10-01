@@ -1,1 +1,39 @@
-#### TODO
+Zur Umsetzung im KI Lab wurden sechs Use Cases spezifiziert. Die Vollständige Beschreibung kann [hier](https://github.com/cdeck3r/KILab/blob/master/UseCases%20KI%20Lab.pptx) eingesehen werden. Nachfolgend wird eine High Level View der Use Cases gegeben. 
+
+## Use Case Diagramm
+Das nachfolgende Use Case Diagram gibt einen Überblick der im KI Lab umzusetzenden Use Cases:
+
+![Use Case](https://github.com/cdeck3r/KILab/blob/master/bilder/UseCase.png)
+
+## High Level View: Use Cases
+
+Die Use Cases bilden eine typischen Arbeitstag im KI Lab ab. Die Use Cases können wie folgt Prozessorientiert abgebildet werden:  
+
+![Prozess Use Case](https://github.com/cdeck3r/KILab/blob/master/bilder/ProzessUseCase.png)
+
+
+### Use Case 1: Login durchführen
+Der Login dient zur Bereichsbelegungserfassung im KI Lab. Die Daten werden mit Use Case 2 zusammen einen genauen Wert über die Frequentierung der Raumbereiche pro bestimmten Zeitraum angeben. 
+Vorhersagen sind damit möglich, primär zu Vorhersage der Dauer von Meetings.
+
+### Use Case 2: Besucher zählen 
+Eine im Raum angebrachte Kamera registriert die Anwesenden und zählt diese. Die Daten werden mit Use Case 1 zusammen einen genauen Wert über die Frequentierung des Raums pro bestimmten Zeitraum angeben. 
+Vorhersagen sind damit möglich.
+
+### Use Case 3: Besucherprognose bereitstellen
+Es werden dem User Prognosen über die Raumbelegung bereitgestellt, welche auf Daten der vergangenen tagen basieren. Es wird somit ermöglicht den Aufenthalt im Voraus besser zu planen.
+
+### Use Case 4: Pausenreminder aktivieren
+Dient dazu nach einer vorgegebenen Zeit dazu, personalisiert daran zu erinnern, eine Pause zu machen.
+
+### Use Case 5: Raumklima messen
+Das Raumklima wird kontrolliert. Ein Sensor misst die Raum-,feuchtigkeit & -temperatur. Ab einem bestimmten Grenzwert leuchtet eine Lampe auf, dass wieder einmal gelüftet werden sollte. Es wird hierbei zwischen Raumfeuchte zu hoch und Raumfeuchte zu niedrig unterschieden.
+
+### Use Case 6: Logout durchführen
+Logout als Bereichsbelegungserfassung im KI Lab. Die Daten werden mit Use Case 2 zusammen einen genauen Wert über die Frequentierung der Raumbereiche pro bestimmten Zeitraum angeben. 
+Vorhersagen sind damit möglich, primär zu Dauer von Meetings.
+
+
+
+
+
