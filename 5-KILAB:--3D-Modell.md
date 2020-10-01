@@ -14,3 +14,4 @@ Das KI Lab ist in 4 verschiedene Bereiche aufgeteilt:
 
 ## Presentation Area:
 
+Adresse: HHZ, Danziger Str. 6, 71034 Böblingen
