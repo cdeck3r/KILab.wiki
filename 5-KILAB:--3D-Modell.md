@@ -1,4 +1,4 @@
-Zur besseren Veranschaulichung der räumlichen Gegebenheiten wurde ein 3D Modell erstellt. Es wurden so möglich, Einbauszenarien bereits in der frühen Planungsphase zu prüfen.
+Zur besseren Veranschaulichung der räumlichen Gegebenheiten wurde ein 3D Modell erstellt. Es entstand so die Möglichkeit, Einbauszenarien bereits in der frühen Planungsphase zu prüfen.
 
 Untenstehende Grafik zeigt das KI Lab. Per Klick auf die Grafik kann eine virtuelle Room Tour vorgenommen werden.
 
