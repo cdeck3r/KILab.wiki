@@ -25,13 +25,13 @@
 
 ## Use Case 5: Raumklima messen  
 **Bill Of Material:**
-*
-
-
-## Use Case : 
-**Bill Of Material:**
-*
-
+* DHT22 Sensor ([Amazon](https://www.amazon.de/AZDelivery-AM2302-Temperatursensor-Luftfeuchtigkeitssensor-Arduino/dp/B06XF4TNT9/ref=pd_vtp_328_2/260-7218747-1877725?_encoding=UTF8&pd_rd_i=B06XF4TNT9&pd_rd_r=5cd9446a-b538-40aa-9a08-5c0046ebde29&pd_rd_w=QOUHK&pd_rd_wg=bDAvn&pf_rd_p=69e0861b-3c38-489a-96c2-122ec4152d31&pf_rd_r=HPVPFT2KQXKDNDR7RZV5&psc=1&refRID=HPVPFT2KQXKDNDR7RZV5)) 7,79€ 
+* Steckbrett (Breadboard) ([Amazon](https://www.amazon.de/gp/product/B009P04XWW/ref=as_li_ss_tl?ie=UTF8&camp=1638&creative=19454&creativeASIN=B009P04XWW&linkCode=as2&tag=test-wetterstation-21)) 6,59€ 
+* Kabel ([Amazon](http://www.amazon.de/gp/product/B008U4ZOLI/ref=as_li_ss_tl?ie=UTF8&camp=1638&creative=19454&creativeASIN=B008U4ZOLI&linkCode=as2&tag=test-wetterstation-21)) 3,99€ 
+* Widerstand ([Amazon](https://www.amazon.de/Widerstand-Stück-Metallschicht-Metallfilm-Widerstände/dp/B00I8NOOEY/ref=sr_1_4?__mk_de_DE=ÅMÅŽÕÑ&dchild=1&keywords=Widerstand+4700+Ohm&qid=1597151859&sr=8-4)) 3,45€ 
+* Raspberry Pi ([Amazon](https://www.amazon.de/LABISTS-Ultimatives-Aus-Schaltnetzteil-Kühlkörper-HDMI-Kabel/dp/B0895S68JQ/ref=sr_1_7_sspa?__mk_de_DE=ÅMÅŽÕÑ&dchild=1&keywords=Raspberry+Pi+4&qid=1597154801&smid=AF86O3ULEWCWE&sr=8-7-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzNDExQjVXVE9CN0NEJmVuY3J5cHRlZElkPUEwMzgwNjIwMThIWTZYU0NJT0JUNCZlbmNyeXB0ZWRBZElkPUEwOTU2OTU0MVpOTjBURk1IUU0wViZ3aWRnZXROYW1lPXNwX210ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=)) 152,99€ 
+* Philips Hue ([Amazon](https://www.amazon.de/Philips-Hue-Außenwandleuchte-Millionen-kompatibel/dp/B082XN7TN1/ref=sr_1_22?__mk_de_DE=ÅMÅŽÕÑ&dchild=1&keywords=Philips+Hue&qid=1597152848&s=ce-de&sr=1-22-catcorr)) 122,61€ 
+* **Gesamt: 297,42**
 
 ## Use Case 6: Logout durchführen
 **Bill Of Material:**
