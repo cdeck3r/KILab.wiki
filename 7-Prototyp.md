@@ -7,5 +7,5 @@ Das Prototyping umfasst die Erstellung dreier Software Prototypen. Eine Integrat
 Die Entwicklung der Prototypen unterstützt dabei einen kritischen Blick auf die ersten Anforderungen zu entwickeln, ein solides Konzept und schlussendlich eine funktionsfähige Anwendung zu entwickeln.
 
 ## Raumklima messen
-
-[test](https://github.com/cdeck3r/KILab/blob/master/bilder/PrototypRaumfeuchtigkeit.jpg)
+##
+##
