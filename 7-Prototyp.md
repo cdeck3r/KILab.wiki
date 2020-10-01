@@ -6,4 +6,4 @@ Software Prototyping hilft dabei, aus den ersten Anforderungen ein solides Konze
 
 ## Raumklima messen
 
-[Raumfeuchte](https://github.com/cdeck3r/KILab/blob/master/bilder/PrototypRaumfeuchte.png)
+[Raumfeuchtigkeit](https://github.com/cdeck3r/KILab/blob/master/bilder/PrototypRaumfeuchtigkeit.jpg)
