@@ -31,7 +31,7 @@
 * Widerstand ([Amazon](https://www.amazon.de/Widerstand-Stück-Metallschicht-Metallfilm-Widerstände/dp/B00I8NOOEY/ref=sr_1_4?__mk_de_DE=ÅMÅŽÕÑ&dchild=1&keywords=Widerstand+4700+Ohm&qid=1597151859&sr=8-4)) 3,45€ 
 * Raspberry Pi ([Amazon](https://www.amazon.de/LABISTS-Ultimatives-Aus-Schaltnetzteil-Kühlkörper-HDMI-Kabel/dp/B0895S68JQ/ref=sr_1_7_sspa?__mk_de_DE=ÅMÅŽÕÑ&dchild=1&keywords=Raspberry+Pi+4&qid=1597154801&smid=AF86O3ULEWCWE&sr=8-7-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzNDExQjVXVE9CN0NEJmVuY3J5cHRlZElkPUEwMzgwNjIwMThIWTZYU0NJT0JUNCZlbmNyeXB0ZWRBZElkPUEwOTU2OTU0MVpOTjBURk1IUU0wViZ3aWRnZXROYW1lPXNwX210ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=)) 152,99€ 
 * Philips Hue ([Amazon](https://www.amazon.de/Philips-Hue-Außenwandleuchte-Millionen-kompatibel/dp/B082XN7TN1/ref=sr_1_22?__mk_de_DE=ÅMÅŽÕÑ&dchild=1&keywords=Philips+Hue&qid=1597152848&s=ce-de&sr=1-22-catcorr)) 122,61€ 
-* **Gesamt: 297,42**
+* **Gesamt: 297,42€**
 
 ## Use Case 6: Logout durchführen
 **Bill Of Material:**
