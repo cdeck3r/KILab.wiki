@@ -5,7 +5,7 @@ Untenstehende Grafik zeigt das KI Lab. Per Klick auf die Grafik kann eine virtue
 [![Watch the video](https://github.com/cdeck3r/KILab/blob/master/bilder/KILab3d.jpg)](https://www.youtube.com/watch?v=ezGUstDQN3k)
 
 
-Das KI Lab ist in vier Bereiche aufgeteilt:
+Das KI Lab befindet sich in im **Herman Hollerith Zentrum (HHZ), Danziger Str. 6, 71034 Böblingen** und ist in vier Bereiche aufgeteilt:
 
 ## Foyer: 
 
@@ -15,4 +15,3 @@ Das KI Lab ist in vier Bereiche aufgeteilt:
 
 ## Presentation Area:
 
-Adresse: HHZ, Danziger Str. 6, 71034 Böblingen
