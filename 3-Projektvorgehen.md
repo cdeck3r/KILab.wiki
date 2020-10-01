@@ -17,4 +17,4 @@ Erstellung der **Bill of Material**: Die benötigten Materialien zur Einrichtung
 
 Erstellung des **Prototyp**: Es wurden drei Use-Cases ausgewählt welche prototypisch implementiert wurden. Die prototypische Implementierung diente zur ersten Auseinandersetzung mit der folgenden Umsetzung. Die prototypische Implementierung konzentriert sich auf die SW-Aspekte und die Verfeinerung der bereits aufgenommenen Anforderungen an den umzusetzenden Use-Case. Sie dienen als Diskussionsgrundlage und Ausgangsbasis für den Übergang in die Umsetzung der Use Cases im KI Lab.
 
-TODO **Ausführung von Protypen**
+TODO **Ausführung von Tooling**
