@@ -18,7 +18,7 @@ Das KI Lab für Smart Office Spaces ist ein Forschungsprojekt welches in Zusamme
 
 # Problemstellung & Zielsetzung
 #### TODO: Problemstellung aus den Vorstellungsfolien des KI Labs übernehmen
-
+-> Eventuell Arbeitsumwelt Theorie
 #### TODO: Zielsetzung aus den Vorstellungsfolien des KI Labs übernehmen. 
 Gegebenenfalls unterteilen in Projektabschnitt 1 & Projektabschnitt 2???
 
