@@ -21,7 +21,7 @@ ToDo Wiki (bis 31.08):
 
 
 Fragen für Montag:
-* Bill of Material in Wiki aufnehmen? Ja
+* Bill of Material in Wiki aufnehmen? Ja -> In Bauanleitung
 * KI Aspekt 
 * Vorstellen von UseCases und Feedback und Ergänzungen einfordern
 * Welches Diagramm für Komponenten und Datenflüsse
