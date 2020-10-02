@@ -11,10 +11,10 @@ Analyse des **Project-Environments & 3D Modell**:  Die Aufnahme der gegebenen Ra
 
 Entwicklung der **Use-Cases**: Im Vordergrund der Use-Case Entwicklung stand der Gedanke, der ganzheitlichen Unterstützung des Arbeitstages im KILab. Anfangs stand das Zusammentragen möglicher Use-Cases. Die gesammelten Use Cases wurden diskutiert und evaluiert. Anschließend wurden die relevanten Use Cases ausgearbeitet und detailliert festgehalten. 
 
+**Tooling** geklärt: Auseinandersetzung mit Software für die interaktive Datenanalyse. Im Fokus stand die Möglichkeiten zur Integration von Verfahren des maschinellen Lernens, die grafische Benutzeroberfläche und die Usability sowie die Input-/Output-Schnittstelle. 
+
 Erstellung des **Git Wiki**: Zielsetzung ist die Aufbereitung und Strukturierung des Projekts sowie des Projektfortschritts in Form einer Dokumentation. Dieser soll für die Zukunft konserviert werden und für alle Interessierten zugänglich gemacht werden. Auf Grund dessen wurde hierfür ein Git Wiki erstellt. Das Git Wiki thematisiert sowohl organisatorische Aspekte des Projekts als auch die finalen Deliverables.
 
 Erstellung der **Bill of Material**: Die benötigten Materialien zur Einrichtung des KI Labs sowie zur Umsetzung der Use Cases wurden erfasst. Basierend hierauf wurde eine  Preiskalkulation sowie eine Priorisierung vorgenommen. 
 
 Erstellung des **Prototyp**: Es wurden drei Use-Cases ausgewählt welche prototypisch implementiert wurden. Die prototypische Implementierung diente zur ersten Auseinandersetzung mit der folgenden Umsetzung. Die prototypische Implementierung konzentriert sich auf die SW-Aspekte und die Verfeinerung der bereits aufgenommenen Anforderungen an den umzusetzenden Use-Case. Sie dienen als Diskussionsgrundlage und Ausgangsbasis für den Übergang in die Umsetzung der Use Cases im KI Lab.
-
-TODO **Ausführung von Tooling**
