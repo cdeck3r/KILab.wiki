@@ -4,8 +4,15 @@
 
 
 Das Prototyping umfasst die Erstellung dreier Software Prototypen. Die Prototypen werden in der Datenanalyse Software KNINE erstellt. Eine Integration von Hardware Komponenten findet nicht statt.
-Die Entwicklung der Prototypen unterstützt dabei einen kritischen Blick auf die ersten Anforderungen zu entwickeln, ein solides Konzept und schlussendlich eine funktionsfähige Anwendung zu entwickeln.
+Die Entwicklung der Prototypen unterstützt dabei einen kritischen Blick auf die ersten Anforderungen zu entwickeln, ein solides Konzept und schlussendlich ein funktionsfähiges System zu entwickeln.
 
 ## Use Case 1: Login durchführen
+
 ## Use Case 2: Besucher zählen
+
 ## Use Case 5: Raumklima messen
+![Raumfeuchtigkeit](https://github.com/cdeck3r/KILab/blob/master/bilder/PrototypRaumfeuchte.png)
+
+Realisiert ist hier die Ermittlung der Raumfeuchtigkeit.
+Es wird eine Verbindung zu der MYSQL Datenbank aufgebaut, in welcher die Raumfeuchtigkeit eingetragen ist. Der _DB Query Reader_ liest die Daten aus der Datenbank aus. Der _Column Filter_ extrahiert die notwendige Spalte und dieser Wert wird per _Table Row to Variable_ umgewandelt und somit für die weitere Verwendung vorbereitet. Die _Rule Engine Variable_ beinhaltet die Logik zur Überprüfung und daraus resultierenden folge Aktivitäten. Der _CASE Switch Data (Start)_ nimmt die Unterscheidung vor und darauf basierend wird der entsprechende _Webpage Retriever_ aktiviert welcher die entsprechende Hardware (Lampe mit Lichtfarbe) aktiviert. 
+
