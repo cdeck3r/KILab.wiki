@@ -7,8 +7,10 @@ Das Prototyping umfasst die Erstellung dreier Software Prototypen. Die Prototype
 Die Entwicklung der Prototypen unterstützt dabei einen kritischen Blick auf die ersten Anforderungen zu entwickeln, ein solides Konzept und schlussendlich ein funktionsfähiges System zu entwickeln.
 
 ## Use Case 1: Login durchführen
+![Login_Logout](https://github.com/cdeck3r/KILab/blob/master/bilder/Login_Logout.png)
 
 ## Use Case 2: Besucher zählen
+
 
 ## Use Case 5: Raumklima messen
 ![Raumfeuchtigkeit](https://github.com/cdeck3r/KILab/blob/master/bilder/PrototypRaumfeuchte.png)
