@@ -23,6 +23,9 @@ Vorhersagen sind damit möglich.
 ### Use Case 3: Besucherprognose bereitstellen
 Es werden dem User Prognosen über die Raumbelegung bereitgestellt, welche auf Daten der vergangenen tagen basieren. Es wird somit ermöglicht den Aufenthalt im Voraus besser zu planen.
 
+### Use Case Diagramm: Use Case 2 & Use Case 3
+
+
 ### Use Case 4: Pausenreminder aktivieren
 Dient dazu nach einer vorgegebenen Zeit dazu, personalisiert daran zu erinnern, eine Pause zu machen.
 
