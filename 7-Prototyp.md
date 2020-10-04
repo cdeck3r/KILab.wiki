@@ -11,7 +11,7 @@ Die Entwicklung der Prototypen unterstützt dabei einen kritischen Blick auf die
 
 ## Use Case 2: Besucher zählen
 ![BesucherZählerKnimeWorkflow](https://github.com/cdeck3r/KILab/blob/master/bilder/BesucherZählerKnimeWorkflow.PNG)
-Der Knime Workflow erstellt anhand der bisherigen Besucherzahlen eine Vorhersage für die nächsten Zeitblöcke. Im Workflow werden die erfassten Daten aus einer CSV Datei gelesen. Die relevanten Daten werden rausgefiltert und in Zeichenketten umgewandelt. In dem Abschnitt _Partionining_ werden mit zufälligen 70 % der Daten der _Naive Bayes Learner_ trainiert. Mit den restlichen 30 % werde die Ergebnisse im _Naive Bayes Predictor_ abgeglichen. Anschließend werden die Ergebnisse in einer CSV-Datei abgelegt.
+Der Knime Workflow erstellt anhand der bisherigen Besucherzahlen eine Vorhersage für die nächsten Zeitblöcke. Im Workflow werden die erfassten Daten aus einer CSV-Datei gelesen. Die relevanten Daten werden rausgefiltert und in Zeichenketten umgewandelt. In dem Abschnitt _Partionining_ werden mit zufälligen 70 % der Daten der _Naive Bayes Learner_ trainiert. Mit den restlichen 30 % werde die Ergebnisse im _Naive Bayes Predictor_ abgeglichen. Anschließend werden die Ergebnisse in einer CSV-Datei abgelegt.
 
 ## Use Case 5: Raumklima messen
 ![Raumfeuchtigkeit](https://github.com/cdeck3r/KILab/blob/master/bilder/PrototypRaumfeuchte.png)
