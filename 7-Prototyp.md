@@ -11,11 +11,11 @@ Die Entwicklung der Prototypen unterstützt dabei einen kritischen Blick auf die
 
 ## Use Case 2: Besucher zählen
 ![BesucherZählerKnimeWorkflow](https://github.com/cdeck3r/KILab/blob/master/bilder/BesucherZählerKnimeWorkflow.PNG)
-![Raumfeuchtigkeit](https://github.com/cdeck3r/KILab/blob/master/bilder/PrototypRaumfeuchte.png)
+
 Der Knime Workflow erstellt anhand der bisherigen Besucherzahlen eine Vorhersage für die nächsten Zeitblöcke. Im Workflow werden die erfassten Daten aus einer CSV Datei gelesen. Die relevanten Daten werden rausgefiltert und in Zeichenketten umgewandelt. In dem Abschnitt _Partionining_ werden mit zufälligen 70 % der Daten der _Naive Bayes Learner_ trainiert. Mit den die restlichen 30 % im _Naive Bayes Predictor“_ die Ergebnisse verglichen. Anschließend werden die Ergebnisse in einer CSV-Datei abgelegt
 
 ## Use Case 5: Raumklima messen
-
+![Raumfeuchtigkeit](https://github.com/cdeck3r/KILab/blob/master/bilder/PrototypRaumfeuchte.png)
 Realisiert ist hier die Ermittlung der Raumfeuchtigkeit.
 Es wird eine Verbindung zu der MYSQL Datenbank aufgebaut, in welcher die Raumfeuchtigkeit eingetragen ist. Der _DB Query Reader_ liest die Daten aus der Datenbank aus. Der _Column Filter_ extrahiert die notwendige Spalte und dieser Wert wird per _Table Row to Variable_ umgewandelt und somit für die weitere Verwendung vorbereitet. Die _Rule Engine Variable_ beinhaltet die Logik zur Überprüfung und daraus resultierenden folge Aktivitäten. Der _CASE Switch Data (Start)_ nimmt die Unterscheidung vor und darauf basierend wird der entsprechende _Webpage Retriever_ aktiviert welcher die entsprechende Hardware (Lampe mit Lichtfarbe) aktiviert. 
 
