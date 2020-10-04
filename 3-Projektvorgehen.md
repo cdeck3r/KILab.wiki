@@ -18,3 +18,7 @@ Erstellung des **Git Wiki**: Zielsetzung ist die Aufbereitung und Strukturierung
 Erstellung der **Bill of Material**: Die benötigten Materialien zur Einrichtung des KI Labs sowie zur Umsetzung der Use Cases wurden erfasst. Basierend hierauf wurde eine  Preiskalkulation sowie eine Priorisierung vorgenommen. 
 
 Erstellung des **Prototyp**: Es wurden drei Use-Cases ausgewählt welche prototypisch implementiert wurden. Die prototypische Implementierung diente zur ersten Auseinandersetzung mit der folgenden Umsetzung. Die prototypische Implementierung konzentriert sich auf die SW-Aspekte und die Verfeinerung der bereits aufgenommenen Anforderungen an den umzusetzenden Use-Case. Sie dienen als Diskussionsgrundlage und Ausgangsbasis für den Übergang in die Umsetzung der Use Cases im KI Lab.
+
+### Soll/Ist-Abgleich:
+
+![Soll Ist Abgleich](https://github.com/cdeck3r/KILab/blob/master/bilder/SollIstZwischenpraesentation.png)
