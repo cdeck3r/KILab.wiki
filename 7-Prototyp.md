@@ -10,7 +10,7 @@ Die Entwicklung der Prototypen unterstützt dabei einen kritischen Blick auf die
 ![Login_Logout](https://github.com/cdeck3r/KILab/blob/master/bilder/Login_Logout.png)
 
 ## Use Case 2: Besucher zählen
-
+![BesucherZählerKnimeWorkflow](https://github.com/cdeck3r/KILab/blob/master/bilder/BesucherZählerKnimeWorkflow.PNG)
 
 ## Use Case 5: Raumklima messen
 ![Raumfeuchtigkeit](https://github.com/cdeck3r/KILab/blob/master/bilder/PrototypRaumfeuchte.png)
