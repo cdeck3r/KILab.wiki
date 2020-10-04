@@ -16,6 +16,9 @@ Die Use Cases bilden eine typischen Arbeitstag im KI Lab ab. Die Use Cases könn
 Der Login dient zur Bereichsbelegungserfassung im KI Lab. Die Daten werden mit Use Case 2 zusammen einen genauen Wert über die Frequentierung der Raumbereiche pro bestimmten Zeitraum angeben. 
 Vorhersagen sind damit möglich, primär zu Vorhersage der Dauer von Meetings.
 
+### Use Case Diagramm: Use Case 1
+![Use Case 1](https://github.com/cdeck3r/KILab/blob/master/UseCase/LoginRegistrationSystem.png)
+
 ### Use Case 2: Besucher zählen 
 Eine im Raum angebrachte Kamera registriert die Anwesenden und zählt diese. Die Daten werden mit Use Case 1 zusammen einen genauen Wert über die Frequentierung des Raums pro bestimmten Zeitraum angeben. 
 Vorhersagen sind damit möglich.
@@ -24,19 +27,25 @@ Vorhersagen sind damit möglich.
 Es werden dem User Prognosen über die Raumbelegung bereitgestellt, welche auf Daten der vergangenen tagen basieren. Es wird somit ermöglicht den Aufenthalt im Voraus besser zu planen.
 
 ### Use Case Diagramm: Use Case 2 & Use Case 3
-
+![Use Case 2 +3 ](https://github.com/cdeck3r/KILab/blob/master/UseCase/FrequentierungsSystem.png)
 
 ### Use Case 4: Pausenreminder aktivieren
 Dient dazu nach einer vorgegebenen Zeit dazu, personalisiert daran zu erinnern, eine Pause zu machen.
 
+### Use Case Diagramm: Use Case 4
+![Use Case 4](https://github.com/cdeck3r/KILab/blob/master/UseCase/ReminderSystem.png)
+
 ### Use Case 5: Raumklima messen
 Das Raumklima wird kontrolliert. Ein Sensor misst die Raum-,feuchtigkeit & -temperatur. Ab einem bestimmten Grenzwert leuchtet eine Lampe auf, dass wieder einmal gelüftet werden sollte. Es wird hierbei zwischen Raumfeuchte zu hoch und Raumfeuchte zu niedrig unterschieden.
+
+### Use Case Diagramm: Use Case 5
+![Use Case 5](https://github.com/cdeck3r/KILab/blob/master/UseCase/TemperaturSystem.png)
 
 ### Use Case 6: Logout durchführen
 Logout als Bereichsbelegungserfassung im KI Lab. Die Daten werden mit Use Case 2 zusammen einen genauen Wert über die Frequentierung der Raumbereiche pro bestimmten Zeitraum angeben. 
 Vorhersagen sind damit möglich, primär zu Dauer von Meetings.
 
+### Use Case Diagramm: Use Case 6
 
-
-
+![Use Case 6](https://github.com/cdeck3r/KILab/blob/master/UseCase/LogoutRegistrationSystem.png)
 
