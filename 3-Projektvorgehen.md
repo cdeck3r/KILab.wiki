@@ -1,7 +1,10 @@
 Das Projekt gliedert sich in zwei Projektabschnitte. Jeder Projektabschnitt ist in mehrere Phasen unterteilt, für welche jeweils Ergebnistypen definiert sind:
 
 
-# 1. Projektabschnitt 
+#  1. Projektabschnitt 
+Im Folgenden wird auf die Projektphasen des ersten Projektabschnittes eingegangen sowie ein Abgleich des Soll/Ist-Standes vorgenommen und abschließend wird ein Fazit gezogen.
+
+## Projektphasen
 
 ![Projektphasen grob](https://github.com/cdeck3r/KILab/blob/master/bilder/TimelineNew.png)
 
@@ -19,6 +22,20 @@ Erstellung der **Bill of Material**: Die benötigten Materialien zur Einrichtung
 
 Erstellung des **Prototypen**: Es wurden drei Use Cases ausgewählt welche prototypisch implementiert wurden. Die prototypische Implementierung diente zur ersten Auseinandersetzung mit der folgenden Umsetzung. Die prototypische Implementierung konzentriert sich auf die Softwareaspekte und die Verfeinerung der bereits aufgenommenen Anforderungen an den umzusetzenden Use Cases. Sie dient als Diskussionsgrundlage und Ausgangsbasis für den Übergang in die Umsetzung der Use Cases im KI Lab.
 
-### Soll/Ist-Abgleich:
+## Soll/Ist-Abgleich:
 
 ![Soll Ist Abgleich](https://github.com/cdeck3r/KILab/blob/master/bilder/SollIstZwischenpraesentation.png)
+
+## Fazit
+
+### Hürden
+* Unpersönlichkeit durch ausschließlich digitaler Arbeit​ (Brainstorming und Ideenfindung/​ Interaktion und Zwischenmenschlichkeit stellten eine Herausforderung dar)
+
+### Well Done
+* Harmonische Teamarbeit ​(gute gegenseitige Unterstützung, keine Streitigkeiten, stehts alle Teammitglieder auf dem selben Stand, alle Teammitglieder waren in jeden Arbeitsschritt eingebunden -> guter Lerneffekt)
+* Kleinere Erfolge haben zur Teammoral beigetragen
+
+### Lessons Learned
+* Zeitmanagement: Weekly musste oftmals aufgrund von parallelen Veranstaltungen verschoben werden​  -> *LL: Abendtermin, ist leichter umsetzbar*​
+
+* Komplexität der einzelnen Arbeitsschritte unterschätzt​ -> *LL: Identifikation des persönlichen Faktors* 
