@@ -6,7 +6,7 @@ Der Begriff „Künstliche Intelligenz“ bietet einen scheinbar unbegrenzten In
 
 Wie auch die Definition der menschlichen Intelligenz vom Gesichtspunkt der jeweilig erforderlichen Anforderung abhängig ist, ist auch deren interdisziplinäre Nachahmung, die künstliche Intelligenz nicht einfach und prägnant zu definieren.
 
-Unter künstlicher Intelligenz wird in diesem Projekt ein Zusammenschluss von Technologien verstanden, der menschliche Fähigkeiten im Sehen, Hören, Analysieren, Entscheiden und Handeln nachahmt/übernimmt und oder ergänzt.
+Unter künstlicher Intelligenz wird in diesem Projekt ein Zusammenschluss von Technologien verstanden, welcher menschliche Fähigkeiten im Sehen, Hören, Analysieren, Entscheiden und Handeln nachahmt/übernimmt und/oder ergänzt.
 
 # Unterteilung menschlicher Intelligenz und Übertragung auf KI-Lab
 
@@ -16,7 +16,7 @@ Für die Unterteilung der menschlichen Intelligenz wird die Methode nach Wolfgan
 
 **Kognitive Intelligenz**
 
-Kognition beschreibt den Zusammenschluss aller mentalen Vorgängen und Wahrnehmungen, die Informationen mit Hilfe von Fähigkeiten wie Verarbeitungsvermögen, Aufmerksamkeit, Kreativität, Organisation, Erinnerungs- und Lernvermögen zu einer bestimmten Schlussfolgerung oder Ergebnis führen.
+Kognition beschreibt den Zusammenschluss aller mentalen Vorgänge und Wahrnehmungen, die Informationen mit Hilfe von Fähigkeiten, wie Verarbeitungsvermögen, Aufmerksamkeit, Kreativität, Organisation, Erinnerungs- und Lernvermögen zu einer bestimmten Schlussfolgerung oder einem bestimmten Ergebnis führen.
 ([1] Werner Stangel 2019)
 
 
@@ -30,9 +30,9 @@ _Übertragung auf KI-Lab:_
 
 Vergleichen wir einzelne Sinnesorgane mit den heutigen Möglichkeiten, wird deutlich, dass die heutige Technik in vielen sensorischen Bereichen überlegen ist:
 
-* Sehen: Kameras sind dem menschlichen Auge in Auflösung und Blickweite überlegen, auch Erfassungen im Infrarot und UV-Bereich sind im Gegensatz zum menschlichen Auge möglich.
+* Sehen: Kameras sind dem menschlichen Auge in Auflösung und Blickweite überlegen, auch Erfassungen im Infrarot und UV-Bereich sind, im Gegensatz zum menschlichen Auge, unter Verwendung von Kameras möglich.
 
-* Hören: Mikrofone können wesentlich geringe Lautstärken und größere Frequenzbereiche erfassen.
+* Hören: Mikrofone können wesentlich geringere Lautstärken und größere Frequenzbereiche als das menschliche Ohr erfassen.
 
 * Riechen & Schmecken: Sogenannte „Elektronische Nasen“ liefern durch mikroelektronische Gassensoren elektronische Daten zur Messung der Gaskonzentration geruchloser und auch geruchsaktiven Gase. Durch thermische und elektrische Impedanz-Spektroskopie können durch elektronische Leitfähigkeits- und thermische Prüfung aussagekräftige Daten zur Eigenschaft von Flüssigkeiten in Speisen gewonnen werden. 
 
@@ -45,7 +45,7 @@ Die Fähigkeit menschliche Gefühle, ganz gleich ob eigen oder fremd wahrzunehme
 
 _Übertragung auf KI-Lab:_
 
-Durch technischen Fortschritt ist eine Sentimentanalyse durch Maschinen möglich. Das bedeutet, die Fähigkeit durch Beobachtung von Gestik, Körpersprache und Gesichtsausdrücken jeweilige Emotionen zuzuordnen.
+Durch technischen Fortschritt ist eine Sentiment Detection durch Maschinen möglich. Das bedeutet, die Fähigkeit durch Beobachtung von Gestik, Körpersprache und Gesichtsausdrücken jeweilige Emotionen zuzuordnen.
 
 Was heutzutage nicht auf Maschinen übertragbar ist, ist die menschliche Fähigkeit ein Bewusstsein zu bilden und Sympathie, Empathie, Freude, Liebe, Angst, Mitleid und andere Gefühle zu empfinden oder sich in andere Menschen einzufühlen sowie emotional zu handeln.
 
@@ -69,7 +69,7 @@ _Übertragung auf KI-Lab:_ ToDo
 
 ([3] Ertel 2016, S. 8)
 
-In der obigen Abbildung ist die Entwicklung der KI unter der Berücksichtigung von Chronologie, Methodik, und Verbreitung gut ersichtlich. Unterschieden wird zwischen Symbolischen und numerischen (neuronalen) Methoden. Verzweigungen zwischen einzelnen Bereichen bedeuten den Zusammenschluss zu Hybridsystemen.
+In der obigen Abbildung ist die Entwicklung der KI unter der Berücksichtigung von Chronologie, Methodik, und Verbreitung gut ersichtlich. Unterschieden wird zwischen symbolischen und numerischen (neuronalen) Methoden. Verzweigungen zwischen einzelnen Bereichen bedeuten den Zusammenschluss zu Hybridsystemen.
 
 # Ansätze möglicher Klassifizierung und Gruppierung der KI
 
@@ -79,7 +79,7 @@ Eine einheitlich klar voneinander abgegrenzte Klassifizierung der KI gestaltet s
 
 **Unterscheidung Schwache und Starke KI**
 
-Um eine Unterscheidung der Künstlichen Intelligenz in Schwache und Starke Intelligenz vorzunehmen, eignet sich der in Unterteilung Menschlicher Intelligenz gewählte Ansatz gut. So beschäftigt sich die Schwache Intelligenz in der Regel mit konkreten Anwendungsproblemen, die sich meist auf die Unterstützung einer „Kategorie“ von Intelligenz beschränkt. Also eine Imitation von intelligentem Verhalten ohne bewusstseinsähnliches Verhalten. Wobei die Starke KI sich mit der Anwendung aller einzeln beschriebenen Intelligenzen und dem daraus resultierenden Verhalten in Form von nachdenken und Problemlösung, sprich der „Generellen Intelligenz“ inklusive eines Bewusstseins beschäftigt. 
+Um eine Unterscheidung der Künstlichen Intelligenz in schwache und starke Intelligenz vorzunehmen, eignet sich der in Unterteilung Menschlicher Intelligenz gewählte Ansatz gut. So beschäftigt sich die schwache Intelligenz in der Regel mit konkreten Anwendungsproblemen, die sich meist auf die Unterstützung einer „Kategorie“ von Intelligenz beschränkt. Also eine Imitation von intelligentem Verhalten ohne bewusstseinsähnliches Verhalten. Wobei die Starke KI sich mit der Anwendung aller einzeln beschriebenen Intelligenzen und dem daraus resultierenden Verhalten in Form von Nachdenken und Problemlösung, sprich der „Generellen Intelligenz“ inklusive eines Bewusstseins beschäftigt. 
 
 ([5] Stefan Nordhausen 2017)
 
@@ -88,7 +88,7 @@ Um eine Unterscheidung der Künstlichen Intelligenz in Schwache und Starke Intel
 Konkrete Beispiele für Schwache Intelligenz sind: 
 * Expertensysteme
 * Korrekturvorschläge
-* Spracherkennung, wie Natural Language processing (NLP)
+* Spracherkennung, wie Natural Language Processing (NLP)
 
 ([4] Gentsch 2018, S. 31)
 
@@ -99,20 +99,20 @@ Ein konkretes Beispiel für eine Starke Intelligenz existiert nach den obigen An
 
 Ein Kriterium für Starke Intelligenz wäre die Vereinigung und Erweiterung aller Fähigkeiten, die der:
 
-* Kognitive Intelligenz
+* Kognitiven Intelligenz
 * Sensomotorischen Intelligenz
 * Emotionalen Intelligenz
-* Soziale Intelligenz
+* Sozialen Intelligenz
 
-zugeschrieben werden.
+zugeschrieben werden können.
 
-**Gruppierung in Symbolische und Subsymbolischer KI**
+**Gruppierung in Symbolischer und Subsymbolischer KI**
 
-Auch wenn heutzutage die strenge Unterscheidung von Symbolischer und Subsymbolischer KI durch Verschmelzung verschiedener Methoden beider Lager obsolet ist, ist es aus geschichtlicher Sicht sinnvoll, um die Entwicklung und Fortschritt zu verstehen.
+Auch wenn heutzutage die strenge Unterscheidung von Symbolischer und Subsymbolischer KI durch Verschmelzung verschiedener Methoden obsolet ist, ist es aus geschichtlicher Sicht sinnvoll, um die Entwicklung und den Fortschritt zu verstehen.
 
 _Symbolische KI:_
 
-Unter Symbolische KI werden Systeme verstanden, die mit Algorithmen und Methoden arbeiten, die auf einer für den Menschen verständlichen Symbolsprache basieren, sprich für dessen Vorgänge für den Menschen nachvollziehbar sind. Grundlage hierfür ist lediglich die Simulation von be- obachtetem intelligentem Verhalten. Eigene Denkprozesse sind nicht angestrebt.
+Unter Symbolische KI werden Systeme verstanden, die mit Algorithmen und Methoden arbeiten, die auf einer für den Menschen verständlichen Symbolsprache basieren. Grundlage hierfür ist lediglich die Simulation von beobachtetem intelligenten Verhalten. Eigene Denkprozesse sind nicht angestrebt.
 
 ([4] Gentsch 2018, S. 31)
 
@@ -121,7 +121,7 @@ Beispiel:
 
 _Subsymbolische KI:_
 
-Im Gegensatz zur Symbolischen KI versucht man in der Subsymbolischen KI, unter die die neuronale KI fällt, mithilfe von artifiziellen neuronalen Netzwerken Strukturen zu erschaffen, die intelligentes Verhalten mit biologieinspirierten Informationsverarbeitungsmechanismen lernen. Deren Vorgänge für den Menschen nicht gänzlich nachvollziehbar sind.
+Im Gegensatz zur Symbolischen KI versucht man in der Subsymbolischen KI, unter die auch die neuronale KI fällt, mithilfe von artifiziellen neuronalen Netzwerken Strukturen zu erschaffen, die intelligentes Verhalten mit biologieinspirierten Informationsverarbeitungsmechanismen lernen. Deren Vorgänge sind für den Menschen nicht gänzlich nachvollziehbar.
 
 Beispiele:
 * Künstliche Neuronale Netze
@@ -132,13 +132,13 @@ Beispiele:
 
 ![](https://github.com/AlessioDalCero/-new/blob/master/Bildschirmfoto%202020-07-19%20um%2017.33.30.png?raw=true)
 
-Wie in der obigen Abbildung dargestellt, lässt sich KI in zwei Dimensionen einteilen. Zum einen die erklärten Symbolischen und Neuronalen Systeme und zum anderen in Simulationsmethoden und phänomenologische Methoden, deren Relation in der Abblidung veranschaulicht wird.
+Wie in der obigen Abbildung dargestellt, lässt sich KI in zwei Dimensionen einteilen. Zum einen die erklärten Symbolischen und Neuronalen Systeme und zum anderen in Simulationsmethoden und phänomenologische Methoden, deren Relation in der Abbildung veranschaulicht wird.
 
 Die Simulationsmethode orientiert sich so nah wie möglich an den tatsächlichen kognitiven Prozessen des Menschen. Dagegen kommt es dem phänomenologischen Ansatz nur auf das Ergebnis an.
 
 ![](https://github.com/AlessioDalCero/-new/blob/master/Bildschirmfoto%202020-07-19%20um%2017.05.03.png?raw=true)
 
-Abschließend zur Klassifizierung der KI ist in der obigen Abblidung, ein anschauliches Beispiel, dass die Künstliche Intelligenz als Bezugspunkt für die verschiedensten Wissenschaften ist und eine Aufteilung in Methoden und Anwendungen, sowie dessen Beziehungen untereinander zeigt. Auch kann man deutlich sehen, dass eine allgemeine Künstliche Intelligenz nicht existiert.
+Abschließend zur Klassifizierung der KI ist in der obigen Abbildung ein anschauliches Beispiel, dass die Künstliche Intelligenz als Bezugspunkt für die verschiedensten Wissenschaften dient und eine Aufteilung in Methoden und Anwendungen, sowie dessen Beziehungen untereinander zeigt. Auch kann man deutlich sehen, dass eine allgemeine Künstliche Intelligenz nicht existiert.
 
 
 # Anwendung der KI
@@ -152,7 +152,7 @@ Betrachten wir die Künstliche Intelligenz unter der Definition dieses Projektes
 * Autonom agierende Maschinen (Roboter, selbstfahrende Autos)
 * Selbstlernende Systeme
 
-Dessen aktueller Erfolg und Fortschritt im Bereich KI grundlegend auf folgende 3 Faktoren zurückzuführen ist:
+Der aktueller Erfolg und Fortschritt im Bereich KI ist grundlegend auf folgende 3 Faktoren zurückzuführen:
 
 * Technischer Fortschritt (Moore’s Law)
 * Ausreichend verfügbare digitale Daten (Big Data, Clouds)
