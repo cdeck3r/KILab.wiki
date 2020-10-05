@@ -5,7 +5,7 @@ Das nachfolgende Use Case Diagram gibt einen Überblick der im KI Lab umzusetzen
 
 ![Use Case](https://github.com/cdeck3r/KILab/blob/master/bilder/UseCase.png)
 
-## High Level View: Use Cases
+## Use Cases
 
 Die Use Cases bilden eine typischen Arbeitstag im KI Lab ab. Die Use Cases können wie folgt prozessorientiert abgebildet werden:  
 
@@ -49,3 +49,5 @@ Vorhersagen sind damit möglich, primär zu Dauer von Meetings.
 
 ![Use Case 6](https://github.com/cdeck3r/KILab/blob/master/UseCase/LogoutRegistrationSystem.png)
 
+## Scenes
+Zur Veranschaulichung der Use Cases wurden Scenes erstellt. Die Vollständigen Scenes können hier eingesehen werden. 
