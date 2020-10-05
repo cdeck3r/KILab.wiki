@@ -17,7 +17,7 @@ Der Login dient zur Bereichsbelegungserfassung im KI Lab. Die Daten werden mit U
 Vorhersagen sind damit möglich, primär zu Vorhersage der Dauer von Meetings.
 
 ### Use Case Diagramm: Use Case 1
-![Use Case 1](https://github.com/cdeck3r/KILab/blob/master/UseCase/LoginRegistrationSystem.png)
+![Use Case 1](https://github.com/cdeck3r/KILab/blob/master/UseCase/Login_RegistrationSystem.png)
 
 ### Use Case 2: Besucher zählen 
 Eine im Raum angebrachte Kamera registriert die Anwesenden und zählt diese. Die Daten werden mit Use Case 1 zusammen einen genauen Wert über die Frequentierung des Raums pro bestimmten Zeitraum angeben. 
