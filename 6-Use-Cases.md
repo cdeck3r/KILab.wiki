@@ -1,5 +1,8 @@
 Zur Umsetzung im KI Lab wurden sechs Use Cases spezifiziert. Die Vollständige Beschreibung kann [hier](https://github.com/cdeck3r/KILab/blob/master/UseCases%20KI%20Lab.pptx) eingesehen werden. Nachfolgend wird eine High Level View der Use Cases gegeben. 
 
+## Intro Video 
+
+https://www.youtube.com/watch?v=-Z7fsvrbScs&feature=youtu.be
 ## Use Case Diagramm
 Das nachfolgende Use Case Diagram gibt einen Überblick der im KI Lab umzusetzenden Use Cases:
 
