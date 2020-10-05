@@ -1,8 +1,10 @@
-Zur Umsetzung im KI Lab wurden sechs Use Cases spezifiziert. Die Vollständige Beschreibung kann [hier](https://github.com/cdeck3r/KILab/blob/master/UseCases%20KI%20Lab.pptx) eingesehen werden. Nachfolgend wird eine High Level View der Use Cases gegeben. 
+Zur Umsetzung im KI Lab wurden sechs Use Cases spezifiziert. Die Vollständige Beschreibung kann [hier](https://github.com/cdeck3r/KILab/blob/master/UseCases%20KI%20Lab.pptx) eingesehen werden. Zur Veranschaulichung der Use Cases erstellte Scenes sind hier einzusehen. <br>
+Nachfolgend wird eine High Level View der Use Cases gegeben. 
 
 ## Intro Video 
+[![Watch the video](https://github.com/cdeck3r/KILab/blob/master/bilder/UseCaseClip.png)](https://www.youtube.com/watch?v=-Z7fsvrbScs&feature=youtu.be)
 
-https://www.youtube.com/watch?v=-Z7fsvrbScs&feature=youtu.be
+
 ## Use Case Diagramm
 Das nachfolgende Use Case Diagram gibt einen Überblick der im KI Lab umzusetzenden Use Cases:
 
@@ -52,5 +54,3 @@ Vorhersagen sind damit möglich, primär zu Dauer von Meetings.
 
 ![Use Case 6](https://github.com/cdeck3r/KILab/blob/master/UseCase/LogoutRegistrationSystem.png)
 
-## Scenes
-Zur Veranschaulichung der Use Cases wurden Scenes erstellt. Die Vollständigen Scenes können hier eingesehen werden. 
