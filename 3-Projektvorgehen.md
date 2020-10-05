@@ -24,7 +24,7 @@ Erstellung des **Prototypen**: Es wurden drei Use Cases ausgewählt welche proto
 
 ## Soll/Ist-Abgleich:
 
-![Soll Ist Abgleich](https://github.com/cdeck3r/KILab/blob/master/bilder/SollIstZwischenpraesentation.PNG)
+![Soll Ist Abgleich](https://github.com/cdeck3r/KILab/blob/master/bilder/SollIstZwischenpräsentation.PNG)
 
 ## Fazit
 
