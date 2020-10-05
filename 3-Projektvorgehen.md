@@ -1,7 +1,7 @@
 Das Projekt gliedert sich in zwei Projektabschnitte. Jeder Projektabschnitt ist in mehrere Phasen unterteilt, für welche jeweils Ergebnistypen definiert sind:
 
 
-# 1. Projetabschnitt 
+# 1. Projektabschnitt 
 
 ![Projektphasen grob](https://github.com/cdeck3r/KILab/blob/master/bilder/Timeline.png)
 
