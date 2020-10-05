@@ -3,7 +3,7 @@ Das Projekt gliedert sich in zwei Projektabschnitte. Jeder Projektabschnitt ist 
 
 # 1. Projektabschnitt 
 
-![Projektphasen grob](https://github.com/cdeck3r/KILab/blob/master/bilder/Timeline.png)
+![Projektphasen grob](https://github.com/cdeck3r/KILab/blob/master/bilder/TimelineNew.png)
 
 Die **Literaturrecherche**: Zu Beginn steht die Literaturrecherche. Diese hat zum Ziel Künstliche Intelligenz (KI) zu definieren, KI für smat office Spaces einzuordnen sowie einen Überblick der bereits existierenden Lösungen im Bereich KI für Büroautomatisierung bereitzustellen. 
 
