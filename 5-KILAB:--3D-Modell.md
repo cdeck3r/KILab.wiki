@@ -11,7 +11,7 @@ Das KI Lab befindet sich in im **Herman Hollerith Zentrum (HHZ), Danziger Str. 6
 Das Foyer stellt den Startpunkt der Journey durch das KI Lab dar. Es sind hier drei Monitore platziert welche die Bereiche und Features des KI Labs vorstellen und somit Orientierung bieten. 
 
 ## Meeting Area:
-Die Meeting Area bietet eine entspannte und angenehme Umgebung zum Durchführen von Meetings. Es können hier sowohl Meetings zwischen Studenten sowie Meetings mit externen interessensgruppen (z.B. interessierte KMUs) abgehalten werden. 
+Die Meeting Area bietet eine entspannte und angenehme Umgebung zum Durchführen von Meetings. Es können hier sowohl Meetings zwischen Studenten sowie Meetings mit externen Interessenten (z.B. KMUs) abgehalten werden. 
 
 ## Working Area:
 **TODO**
