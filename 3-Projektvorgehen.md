@@ -24,7 +24,7 @@ Erstellung des **Prototypen**: Es wurden drei Use Cases für die prototypisch im
 
 ## Soll/Ist-Abgleich:
 
-![Soll Ist Abgleich](https://github.com/cdeck3r/KILab/blob/master/bilder/SollIstZwischenpräsentation.PNG)
+![Soll Ist Abgleich](https://github.com/cdeck3r/KILab/blob/master/bilder/Bildschirmfoto%202020-10-05%20um%2016.21.36.png)
 
 ## Fazit
 
