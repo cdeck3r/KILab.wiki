@@ -22,6 +22,8 @@ Das KI Lab für Smart Office Spaces ist ein Forschungsprojekt, welches in Zusamm
 ## Mensch-Umwelt-Beziehung
 Die  Mensch-Umwelt-Beziehung  ist  ein  wesentlicher  Bestandteil  der  Architekturpsychologie.  Das Erleben  von  menschengemachten  Umwelten  gestaltet  sich  facettenreich  und  umfasst  zum  Beispiel Empfindungen,   Wahrnehmungen,  Kognitionen   und   Emotionen.  Das   Erleben   ist   nicht   nur  eine bewusste psychische Reaktion auf bestimmte Architektur, sondern beinhaltet auch teilbewusste oder unbewusste  Vorgänge  biologischer  und  sozialer  Prozesse. Um  bauliche  Entwürfe  und  Lösungen  für gebaute  Umwelten  zu  gestalten,  benötigt  man  eine  auf  ein  theoretisches  Konzept  begründete Vorstellung, warum ein Entwurf gut ist oder die eine Lösung passt(vgl. Flade et al. 2008; Richter 2008).
 
+![](https://github.com/cdeck3r/KILab/blob/master/bilder/Grundmodell%20Mensch-Umwelt-Beziehung.png)
+
 ## Mensch-Arbeitswelt-Beziehungsmodelle
 Einen erfolgreich gestalteten Arbeitsplatz erkennt man an einer guten Arbeitsleistung und dem Wohlbefinden der Mitarbeitenden. Wenn die Arbeitsleistung und die Produktivität durch die Arbeitsumwelt beeinflusst werden können, hat die Gestaltung der Bürowelt eine wirtschaftliche Bedeutung für ein Unternehmen (vgl. Flade et al. 2008).
 
