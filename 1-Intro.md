@@ -38,8 +38,7 @@ Um das Mensch-Arbeitswelt-Modells des KI Lab zu optimieren sind folgende Problem
 * Gibt es Daten, die zusätzlich zu den Sensordaten (bspw. Smartphone) zur Genauigkeit oder Individualisierung der „statischen Sensoren“ beitragen können?
 * Predictive Themen – inwiefern lassen sich mit Sensordaten vorhersagen, ob Meetings überzogen werden oder nicht?
 
-#### TODO: Zielsetzung aus den Vorstellungsfolien des KI Labs übernehmen. 
-Gegebenenfalls unterteilen in Projektabschnitt 1 & Projektabschnitt 2???
+
 
 [Projektsteckbrief](https://github.com/cdeck3r/KILab/blob/master/KILab_Kickoff.pdf)
 
