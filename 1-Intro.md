@@ -27,6 +27,7 @@ Die  Mensch-Umwelt-Beziehung  ist  ein  wesentlicher  Bestandteil  der  Architek
 ## Mensch-Arbeitswelt-Beziehungsmodelle
 Einen erfolgreich gestalteten Arbeitsplatz erkennt man an einer guten Arbeitsleistung und dem Wohlbefinden der Mitarbeitenden. Wenn die Arbeitsleistung und die Produktivität durch die Arbeitsumwelt beeinflusst werden können, hat die Gestaltung der Bürowelt eine wirtschaftliche Bedeutung für ein Unternehmen (vgl. Flade et al. 2008).
 
+![](https://github.com/cdeck3r/KILab/blob/master/bilder/Modell%20der%20Mensch-Arbeitsumwelt-Beziehung.png)
 
 #### TODO: Zielsetzung aus den Vorstellungsfolien des KI Labs übernehmen. 
 Gegebenenfalls unterteilen in Projektabschnitt 1 & Projektabschnitt 2???
