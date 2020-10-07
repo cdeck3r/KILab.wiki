@@ -29,6 +29,8 @@ Einen erfolgreich gestalteten Arbeitsplatz erkennt man an einer guten Arbeitslei
 
 ![](https://github.com/cdeck3r/KILab/blob/master/bilder/Modell%20der%20Mensch-Arbeitsumwelt-Beziehung.png)
 
+![](https://github.com/cdeck3r/KILab/blob/master/bilder/Stress-Modell.png)
+
 #### TODO: Zielsetzung aus den Vorstellungsfolien des KI Labs übernehmen. 
 Gegebenenfalls unterteilen in Projektabschnitt 1 & Projektabschnitt 2???
 
