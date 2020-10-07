@@ -1,4 +1,4 @@
-# Das Jahresprojekt des Projekts KI Lab für Smart Office Spaces des Master-Studiengangs Digital Business Engineering am Herman Hollerith Zentrum in Böblingen stellt sich vor. 
+Das Jahresprojekt des Projekts KI Lab für Smart Office Spaces des Master-Studiengangs Digital Business Engineering am Herman Hollerith Zentrum in Böblingen stellt sich vor. 
 
 [Projektsteckbrief](https://github.com/cdeck3r/KILab/blob/master/KILab_Kickoff.pdf)
 
