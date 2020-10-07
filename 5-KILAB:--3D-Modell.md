@@ -14,7 +14,7 @@ Das Foyer stellt den Startpunkt der Journey durch das KI Lab dar. Es sind hier d
 Die Meeting Area bietet eine entspannte und angenehme Umgebung zum Durchführen von Meetings. Es können hier sowohl Meetings zwischen Studenten sowie Meetings mit externen Interessenten (z.B. KMUs) abgehalten werden. 
 
 ## Working Area:
-**TODO**
+Die Working Area ist dazu konzipiert einen intelligenten Arbeitsplatz zu bieten, der dem Arbeiter mit modernsten Technologien ein prodoktives arbeiten ermöglicht. 
 
 ## Präsentation Area:
 Die Präsentation Area wird durch das Forschungsprojekt KI Lab gestaltet.
