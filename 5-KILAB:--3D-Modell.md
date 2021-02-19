@@ -2,7 +2,7 @@ Zur besseren Veranschaulichung der räumlichen Gegebenheiten wurde ein 3D Modell
 
 Untenstehende Grafik zeigt das KI Lab. Per Klick auf die Grafik kann eine virtuelle Room Tour vorgenommen werden.
 
-[![Watch the video](https://github.com/cdeck3r/KILab/blob/master/bilder/KILab3d.jpg)](https://www.youtube.com/watch?v=ezGUstDQN3k)
+[![Watch the video](https://github.com/cdeck3r/KILab/blob/master/bilder/KILab3d.jpg)](https://www.youtube.com/watch?v=-XJCqfeEqU4)
 
 
 Das KI Lab befindet sich in im **Herman Hollerith Zentrum (HHZ), Danziger Str. 6, 71034 Böblingen** und ist in vier Bereiche aufgeteilt:
