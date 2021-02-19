@@ -4,6 +4,7 @@
 
 
 Das Prototyping umfasst die Erstellung dreier Software Prototypen. Die Prototypen werden in der Datenanalyse Software KNIME erstellt. Eine Integration von Hardwarekomponenten findet nicht statt. Die Entwicklung der Prototypen unterstützt dabei, einen kritischen Blick auf die ersten Anforderungen darzulegen, ein solides Konzept und schlussendlich ein funktionsfähiges System zu entwickeln. 
+
 Im Fokus des Prototypings liegen alle Use Cases, welche in _X Use Cases_ beschrieben wurden. Da einige Anwendungsfälle miteinander zusammenhängen und/oder nacheinander ablaufen, sind diese in KNIME zusammengeführt worden. 
 
 
