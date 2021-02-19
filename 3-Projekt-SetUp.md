@@ -56,6 +56,8 @@ Im Team wurde das Tool zum Mindmapping genutzt. Es ging hierbei um das Sammeln m
 ## Projektdokumentation via GitHub
 GitHub ist ein netzbasierter Dienst zur Versionsverwaltung für Softwareentwicklungsprojekte. Im Team wird GitHub sowohl zur Veröffentlichung finaler Projektergebnisse, als auch zur Dokumentation des Projektvorgehens und zur Bereitstellung von Hintergrundinformationen verwendet. 
 
+## Video Bereitstellung via YouTube
+Die in GitHub eingebundenen Videos werden über YouTube bereitgestellt. YouTube ist ein Videoportal, über welches Benutzer kostenlos Videoclips ansehen, bewerten, kommentieren sowie bereitstellen können.  
 
 
 ***
