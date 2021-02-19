@@ -39,3 +39,8 @@ Erstellung des **Prototypen**: Es wurden drei Use Cases für die prototypisch im
 * Zeitmanagement: Weekly musste oftmals aufgrund von parallelen Veranstaltungen verschoben werden​  -> *LL: Abendtermin, ist leichter umsetzbar*​
 
 * Komplexität der einzelnen Arbeitsschritte unterschätzt​ -> *LL: Identifikation des persönlichen Faktors* 
+
+#  2. Projektabschnitt 
+Im Folgenden wird auf die Projektphasen des zweitenProjektabschnittes eingegangen sowie ein Abgleich des Soll/Ist-Standes vorgenommen und abschließend wird ein Fazit gezogen.
+
+## Projektphasen
