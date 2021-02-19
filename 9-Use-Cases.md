@@ -17,9 +17,11 @@ Die Use Cases bilden eine typischen Arbeitstag im KI Lab ab. Die Use Cases könn
 ![Prozess Use Case](https://github.com/cdeck3r/KILab/blob/master/bilder/ProzessUseCase.png)
 
 
-### Use Case 1: Login durchführen
+### Use Case 1: Login vornehmen
 Der Login dient zur Bereichsbelegungserfassung im KI Lab. Die Daten werden mit Use Case 2 zusammen einen genauen Wert über die Frequentierung der Raumbereiche pro bestimmten Zeitraum angeben. 
 Vorhersagen sind damit möglich, primär zu Vorhersage der Dauer von Meetings.
+
+
 
 ### Use Case Diagramm: Use Case 1
 ![Use Case 1](https://github.com/cdeck3r/KILab/blob/master/UseCase/UseCase1.png)
