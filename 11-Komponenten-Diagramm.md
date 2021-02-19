@@ -1,0 +1,1 @@
+Beschreibung der technischen Komponenten mit der dazugehörigen Software. 
