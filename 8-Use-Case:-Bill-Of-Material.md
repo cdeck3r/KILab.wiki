@@ -1,6 +1,3 @@
-**In work**
-
-
 ## Use Case 1: Login durchführen
 **Bill Of Material:**
 * NFC Tags ([Amazon](https://www.amazon.de/amazon-echo-3-generation-smarter-lautsprecher-mit-alexa/dp/B08125GGT8/ref=sr_1_8?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=echo&qid=1597663374&sr=8-8&th=1)) 6,95€ 
