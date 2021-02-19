@@ -44,3 +44,5 @@ Erstellung des **Prototypen**: Es wurden drei Use Cases für die prototypisch im
 Im Folgenden wird auf die Projektphasen des zweitenProjektabschnittes eingegangen sowie ein Abgleich des Soll/Ist-Standes vorgenommen und abschließend wird ein Fazit gezogen.
 
 ## Projektphasen
+![Projektphasen grob](https://github.com/cdeck3r/KILab/blob/master/Timeline2.png)
+
