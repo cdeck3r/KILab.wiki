@@ -47,11 +47,17 @@ Im Folgenden wird auf die Projektphasen des zweitenProjektabschnittes eingegange
 ![Projektphasen grob](https://github.com/cdeck3r/KILab/blob/master/Timeline2.png)
 
 Zu Beginn stand die **Überarbeitung der Projektergebnisse** aus Projektphase 1 auf Basis der Verbesserungsvorschläge. Hierfür fand ein Review der Projektunterlagen statt. Das Review führte zu hauptsächlich zu einer Überarbeitung der Use Case Diagramme und einer Begründung des Prototyping.  Die Lesbarkeit der Use Case Diagramme wurde vereinfacht indem irrelevante include und extend Beziehungen aus der Darstellung entfernt werden auch die Art der verbleibenden Beziehungen wurde überprüft und gegebenenfalls angepasst. Vorbedingungen wurde aus den Use Case Diagrammen entfern und die Grafische Darstellung vereinheitlicht. Lesbarkeit und Verständlichkeit der Use Cases wurde durch die Ergänzung der Use Case Beschreibung weitergehend ergänzt. Die Motivation und Begründung für die Art des Prototyping wurde um die Begründung des Prototyping vervollständigt, warum genau diese drei Use Cases als Prototyp ausgewählt wurden.
-*Integration der Hardware* 
-*Finalisierung des KI-Lab Aufbaus*  (Meilenstein: Eröffnung des KI-Labs im Dezember)
-*Tiefergehende Einarbeitung in die relevanten Implementierungsdetails* der Use Cases sowie Hardware- und Softwareintegration.
-Finaler *Aufbau der Use Cases im KI-Lab* 
-*Erstellung der Dokumentation* im Git Wiki
-*Erstellung der Abschlusspräsentation* 
+
+**Integration der Hardware** 
+
+**Finalisierung des KI-Lab Aufbaus**  (Meilenstein: Eröffnung des KI-Labs im Dezember)
+
+**Tiefergehende Einarbeitung in die relevanten Implementierungsdetails** der Use Cases sowie Hardware- und Softwareintegration.
+
+Finaler **Aufbau der Use Cases im KI-Lab** 
+
+**Erstellung der Dokumentation** im Git Wiki
+
+**Erstellung der Abschlusspräsentation** 
 
 
