@@ -48,16 +48,34 @@ Im Folgenden wird auf die Projektphasen des zweitenProjektabschnittes eingegange
 
 Zu Beginn stand die **Überarbeitung der Projektergebnisse** aus Projektphase 1 auf Basis der Verbesserungsvorschläge. Hierfür fand ein Review der Projektunterlagen statt. Das Review führte zu hauptsächlich zu einer Überarbeitung der Use Case Diagramme und einer Begründung des Prototyping.  Die Lesbarkeit der Use Case Diagramme wurde vereinfacht indem irrelevante include und extend Beziehungen aus der Darstellung entfernt werden auch die Art der verbleibenden Beziehungen wurde überprüft und gegebenenfalls angepasst. Vorbedingungen wurde aus den Use Case Diagrammen entfern und die Grafische Darstellung vereinheitlicht. Lesbarkeit und Verständlichkeit der Use Cases wurde durch die Ergänzung der Use Case Beschreibung weitergehend ergänzt. Die Motivation und Begründung für die Art des Prototyping wurde um die Begründung des Prototyping vervollständigt, warum genau diese drei Use Cases als Prototyp ausgewählt wurden.
 
-**Integration der Hardware** 
+Der **Aufbau der Hardware**, welche in Projektphase 1 bestellt  wurde, stellte den Kick Off für die Implementierung der Use Cases in der Projektphase 2 dar. Die Hardware wurde aufgebaut z.B. Platinen wurden an den Raspberry Pi angelötet und Stecker wurden zusammengebaut. 
+Die **Finalisierung des KI-Lab Aufbaus** fand bis zum Meilenstein, der Eröffnung des KI-Labs im Dezember statt. Dies umfasste den Aufbau aller relevanten Möbel, die Verkabelung des KI-Lab als auch dessen Einrichtung.  
 
-**Finalisierung des KI-Lab Aufbaus**  (Meilenstein: Eröffnung des KI-Labs im Dezember)
-
-**Tiefergehende Einarbeitung in die relevanten Implementierungsdetails** der Use Cases sowie Hardware- und Softwareintegration.
+Für die Implementierung der Use Cases sowie der Hardware- und Softwareintegration war eine **tiefergehende Einarbeitung in die relevanten Implementierungstechniken notwendig**. Es wurden verschiedene Umsetzungsmöglichkeiten ermittelt, deren Vor- sowie Nachteile gegenübergestellt und ausgewählte Umsetzungsmöglichkeit ausprobiert. Final wurden die bestgeeigneten Implementationen gewählt und die Umsetzung finalisiert.
 
 Finaler **Aufbau der Use Cases im KI-Lab** 
 
-**Erstellung der Dokumentation** im Git Wiki
+Die **Erstellung der Dokumentation** fand auch in Projektphase 2 im Git Wiki statt. Die Dokumentation aus Projektphase 1 wurden entsprechend der Überarbeitungen angepasst. Zudem wurde das Vorgehen und die Ergebnisse aus Projektphase 2 ergänzt. Auch wurde die Dokumentation hinsichtlich der Lesbarkeit und Darstellung überarbeitet. 
 
 **Erstellung der Abschlusspräsentation** 
+
+## Soll/Ist-Abgleich:
+
+![Soll Ist Abgleich](https://github.com/cdeck3r/KILab/blob/master/bilder/Bildschirmfoto%202020-10-05%20um%2016.21.36.png)
+
+## Fazit
+
+### Hürden
+* Remotes Arbeiten stellte in Projektphase 2 eine sehr große Hürde dar, da die Implementation vor Ort praxisnäher hätte stattfinden sollen.
+* Das Fehlen der Testdaten führte dazu, dass die Use Cases auf Basis von Dummydaten getestet werden mussten.
+
+### Well Done
+* Harmonische Teamarbeit ​(gute gegenseitige Unterstützung, keine Streitigkeiten, stehts alle Teammitglieder auf dem selben Stand, alle Teammitglieder waren in jeden Arbeitsschritt eingebunden -> guter Lerneffekt)
+* Gute Arbeitsteilung und hierdurch hervoragende Parallelisierung der Arbeit
+* Regelmäßige Treffen fühten zu einer engen Abstimmung innerhalb des Teams
+
+### Lessons Learned
+* Hypothesenprüfung: Zu Beginn der Projektphase 1 aufgestellt Hypothesen wurden zu Beginn der Projektphase 2 überarbeitet 
+-> *Regelmäßige Hypothesenprüfung: Iteratives Prüfen aufgestellter Hypothesen führt zu einer besseren Ergebnissqualität.*​
 
 
