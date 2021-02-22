@@ -51,9 +51,10 @@ Zu Beginn stand die **Überarbeitung der Projektergebnisse** aus Projektphase 1 
 Der **Aufbau der Hardware**, welche in Projektphase 1 bestellt  wurde, stellte den Kick Off für die Implementierung der Use Cases in der Projektphase 2 dar. Die Hardware wurde aufgebaut z.B. Platinen wurden an den Raspberry Pi angelötet und Stecker wurden zusammengebaut. 
 Die **Finalisierung des KI-Lab Aufbaus** fand bis zum Meilenstein, der Eröffnung des KI-Labs im Dezember statt. Dies umfasste den Aufbau aller relevanten Möbel, die Verkabelung des KI-Lab als auch dessen Einrichtung.  
 
-Für die Implementierung der Use Cases sowie der Hardware- und Softwareintegration war eine **tiefergehende Einarbeitung in die relevanten Implementierungstechniken notwendig**. Es wurden verschiedene Umsetzungsmöglichkeiten ermittelt, deren Vor- sowie Nachteile gegenübergestellt und ausgewählte Umsetzungsmöglichkeit ausprobiert. Final wurden die bestgeeigneten Implementationen gewählt und die Umsetzung finalisiert.
+Für die Implementierung der Use Cases sowie der Hardware- und Softwareintegration war eine **tiefergehende Einarbeitung in die relevanten Implementierungstechniken** notwendig. Es wurden verschiedene Umsetzungsmöglichkeiten ermittelt, deren Vor- sowie Nachteile gegenübergestellt und ausgewählte Umsetzungsmöglichkeit ausprobiert. Final wurden die bestgeeigneten Implementationen gewählt und die Umsetzung finalisiert.
 
 Finaler **Aufbau der Use Cases im KI-Lab** 
+TBD
 
 Die **Erstellung der Dokumentation** fand auch in Projektphase 2 im Git Wiki statt. Die Dokumentation aus Projektphase 1 wurden entsprechend der Überarbeitungen angepasst. Zudem wurde das Vorgehen und die Ergebnisse aus Projektphase 2 ergänzt. Auch wurde die Dokumentation hinsichtlich der Lesbarkeit und Darstellung überarbeitet. 
 
