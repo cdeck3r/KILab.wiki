@@ -14,7 +14,7 @@ Prof. Dr. Christian Decker, Christian.Decker@Reutlingen-University.DE
 
 
 # Hintergrund 
-Am Herman Hollerith Zentrum wird in Kooperation der Studierenden des Studiengangs Digital Business Engineering und der ZD.BB GmbH ein Labor für die Vorstellung und Entwicklung von KI-Anwendungen für KMU aufgebaut. Weitere Informationen zu den allgemeinen Hintergründen des KI-Labs sind unter https://www.zd-bb.de/ki-lab/ zu finden. Das Projektteam agierte insbesondere in der Working-Area und in der Meeting-Area des Labors (siehe  und bearbeitete die Fragen: 
+Am Herman Hollerith Zentrum wird in Kooperation der Studierenden des Studiengangs Digital Business Engineering und der ZD.BB GmbH ein Labor für die Vorstellung und Entwicklung von KI-Anwendungen für KMU aufgebaut. Weitere Informationen zu den allgemeinen Hintergründen des KI-Labs sind unter https://www.zd-bb.de/ki-lab/ zu finden. Das Projektteam agierte insbesondere in der Working-Area und in der Meeting-Area des Labors (siehe [KI Lab: 3D Modell](https://github.com/cdeck3r/KILab/wiki/05-KILAB:--3D-Modell) ) und bearbeitete die Fragen: 
 * Was ist KI und wie kann sie in einem KMU bestmöglich eingesetzt werden? 
 * Wie kann KI im Kontext von Smart Office Spaces erfasst, abgeleitet, eingesetzt und vernetzt werden? 
  
