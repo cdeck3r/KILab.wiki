@@ -14,7 +14,7 @@ Prof. Dr. Christian Decker, Christian.Decker@Reutlingen-University.DE
 
 
 # Hintergrund 
-TBD
+Am Herman Hollerith Zentrum wird in Kooperation der Studierenden des Studiengangs Digital Business Engineering und der ZD.BB GmbH ein Labor für die Vorstellung und Entwicklung von KI-Anwendungen für KMU aufgebaut. Weitere Informationen zum KI-Lab sind unter https://www.zd-bb.de/ki-lab/ zu finden. 
 
 # Problemstellung & Zielsetzung
 
