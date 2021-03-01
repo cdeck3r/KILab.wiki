@@ -17,7 +17,7 @@ Je nachdem ob es sich um ein Login oder Logout handelt werden verschiedene IFTTT
 
 ![Formatted Row](https://github.com/cdeck3r/KILab/blob/master/bilder/formatted_row_login_logout.png)
 
-Der dreifache Trennstrich ||| wird verwendet um in die nächste Zelle zu schreiben. Die Zeile startet mit der ingredient _EventName_, also entweder Login oder Logout. Die nächsten beiden Zellen filtern das Datum aus der ingredient _OccuredAt_ und innerhalb des Spreadsheets wird das Datum im zweiten Aufruf zum Wochentag umformatiert. Es folgt die Uhrzeit und zuletzt Value1 mit dem Namen des Bereichs im KI-Lab.
+Der dreifache Trennstrich ||| wird verwendet um in die nächste Zelle zu schreiben. Die Zeile startet mit der ingredient _EventName_, also entweder Login oder Logout. Die nächsten beiden Zellen filtern das Datum aus der ingredient _OccuredAt_ und innerhalb des Spreadsheets wird das Datum im zweiten Aufruf zum Wochentag umformatiert. Es folgt die Uhrzeit und zuletzt Value1 mit dem Namen des Bereichs im KI-Lab. Innerhalb des Spreadsheets gibts es eine weitere Zelle, in der die Anzahl Personen im KI-Lab ermittelt wird. Ein Login-Event addiert um eins und ein Logout-Event subtrahiert um eins.
 
 Das aktuelle Spreadsheet kann unter folgendem Link besichtigt werden: [Spreadsheet](https://docs.google.com/spreadsheets/d/1wXj9h3ZxI9VSIFpn3sqrioHuCmiBQAYwFKu3kwjMw1I/edit?usp=sharing)
 
