@@ -13,7 +13,7 @@ https://maker.ifttt.com/trigger/{event}/with/key/{key}?value1={value1}&value2={v
 
 {value1} und {value2}, also alles nach dem __?__, sind optional und hierbei werden Parameter übergeben, die im Anschluss weiterverwendet werden können. In diesem Use Case gibt es nur einen Value der übergeben wird, nämlich den Bereich im KI Lab, in welchem der NFC Tag gescannt wurde und in dem sich der Besucher ein- oder ausloggt. Strings müssen hierbei mit Anführungszeichen umgeben sein.
 
-Je nachdem ob es sich um ein Login oder Logout handelt werden verschiedene IFTTT-Events ausgelöst. Beide Events sorgen dafür, dass eine neue Zeile in ein Google Spreadsheet geschrieben werden. Die Zeile wird in IFTTT formatiert. IFTTT-Webhooks haben einige Variablen in IFTTT werden sie _ingredients_ genannt. Darunter fallen auch die Values (z.B. {value1}). Bei der ingredient OccurredAt handelt es sich um einen Zeitstempel, den man durch Formatierung der Spreadsheet Zeile in seine Einzelteile aufteilen kann:
+Je nachdem ob es sich um ein Login oder Logout handelt werden verschiedene IFTTT-Events ausgelöst. Beide Events sorgen dafür, dass eine neue Zeile in ein Google Spreadsheet geschrieben werden. Die Zeile wird in IFTTT formatiert. IFTTT-Webhooks haben einige Variablen in IFTTT werden sie _ingredients_ genannt. Darunter fallen auch die Values (z.B. {value1}). Bei der ingredient _OccurredAt_ handelt es sich um einen Zeitstempel, den man durch Formatierung der Spreadsheet Zeile in seine Einzelteile aufteilen kann. Es folgt die Formatierung der Spreadsheet-Zeile im "Then-Teil" des IFTTT-Applets:
 
 ![Formatted Row](https://github.com/cdeck3r/KILab/blob/master/bilder/formatted_row_login_logout.png)
 
@@ -21,7 +21,7 @@ Das aktuelle Spreadsheet kann unter folgendem Link besichtigt werden: [Spreadshe
 
 ![Spreadsheet-Ausschnitt](https://github.com/cdeck3r/KILab/blob/master/bilder/ausschnitt_login_logout.png)
 
-Hier wird ein beispielhafter Montag dargestellt. Aus dem Spreadsheet lässt sich entnehmen, dass um 8:00 Uhr ein Meeting in der Meeting Area mit 3 Personen stattfand. Um 11:00 scheint das Meeting zu enden und die Teilnehmer loggen sich aus. Um 14:00 Uhr betritt eine Person das KI Lab und meldet sich in der Office Area an, um dort für zwei Stunden zu arbeiten. Im Anschluss loggt sie sich aus.
+Hier wird ein beispielhafter Montag dargestellt. Aus dem Spreadsheet lässt sich entnehmen, dass um 8:00 Uhr ein Meeting in der Meeting Area mit 3 Personen stattfand. Um 11:00 scheint das Meeting zu enden und die Teilnehmer loggen sich aus. Um 14:00 Uhr betritt eine Person das KI Lab und meldet sich in der Office Area an, um dort für zwei Stunden zu arbeiten. Im Anschluss loggt sich die Person wieder aus.
 
 ## Raumklima messen --> Alessio
 Beschreibung, Bilder und/oder Video hinzufügen.
