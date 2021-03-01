@@ -5,7 +5,7 @@ Der Use Case Login & Logout wird durch das Scannen von NFC Tags gestartet. Für 
 
 Den NFC-Tags sind URLs hinterlegt, die in IFTTT Webhooks genannt werden. Die URL enthält den Schlüssel des IFTTT-Accounts, den Namen des IFTTT Events und weitere optionale Parameter, die aussagen, ob es sich um ein Login oder Logout handelt und in welchem Bereich der Scan stattgefunden hat. Ein solcher Webhook in unserem Use Case sieht dann beispielsweise so aus:
 
-https://maker.ifttt.com/trigger/{event}/with/key/{key}?value1={value1}&value2={value2}
+.https://maker.ifttt.com/trigger/{event}/with/key/{key}?value1={value1}&value2={value2}
 
 {event} ist das IFTTT-Event, welches durch den Aufruf des Webhooks gestartet werden soll. In diesem Use Case entweder _Login_ oder _Logout_
 
