@@ -13,9 +13,11 @@ https://maker.ifttt.com/trigger/{event}/with/key/{key}?value1={value1}&value2={v
 
 {value1} und {value2}, also alles nach dem __?__, sind optional und hierbei werden Parameter übergeben, die im Anschluss weiterverwendet werden können. In diesem Use Case gibt es nur einen Value der übergeben wird, nämlich den Bereich im KI Lab, in welchem der NFC Tag gescannt wurde und in dem sich der Besucher ein- oder ausloggt. Strings müssen hierbei mit Anführungszeichen umgeben sein.
 
-Je nachdem ob es sich um ein Login oder Logout handelt werden verschiedene IFTTT-Events ausgelöst. Beide Events sorgen dafür, dass eine neue Zeile in ein Google Spreadsheet geschrieben werden. Die Zeile wird in IFTTT formatiert. IFTTT-Webhooks haben einige Variablen in IFTTT werden sie _ingredients_ genannt. Darunter fallen auch die Values (z.B. {value1}). Bei der ingredient _OccurredAt_ handelt es sich um einen Zeitstempel, den man durch Formatierung der Spreadsheet Zeile in seine Einzelteile aufteilen kann. Es folgt die Formatierung der Spreadsheet-Zeile im "Then-Teil" des IFTTT-Applets:
+Je nachdem ob es sich um ein Login oder Logout handelt werden verschiedene IFTTT-Events ausgelöst. Beide Events sorgen dafür, dass eine neue Zeile in ein Google Spreadsheet geschrieben werden. Die Zeile wird in IFTTT formatiert. IFTTT-Webhooks haben einige Variablen, in IFTTT werden diese _ingredients_ genannt. Darunter fallen auch die Values (z.B. {value1}). Bei der ingredient _OccurredAt_ handelt es sich um einen Zeitstempel, den man durch Formatierung der Spreadsheet-Zeile in seine Einzelteile aufteilen kann. Es folgt die Formatierung der Spreadsheet-Zeile im "Then-Teil" des IFTTT-Applets:
 
 ![Formatted Row](https://github.com/cdeck3r/KILab/blob/master/bilder/formatted_row_login_logout.png)
+
+Der dreifache Trennstrich ||| wird verwendet um in die nächste Zelle zu schreiben. Die Zeile startet mit der ingredient _EventName_, also entweder Login oder Logout. Die nächsten beiden Zellen filtern das Datum aus der ingredient _OccuredAt_ und innerhalb des Spreadsheets wird das Datum im zweiten Aufruf zum Wochentag umformatiert. Es folgt die Uhrzeit und zuletzt Value1 mit dem Namen des Bereichs im KI-Lab.
 
 Das aktuelle Spreadsheet kann unter folgendem Link besichtigt werden: [Spreadsheet](https://docs.google.com/spreadsheets/d/1wXj9h3ZxI9VSIFpn3sqrioHuCmiBQAYwFKu3kwjMw1I/edit?usp=sharing)
 
