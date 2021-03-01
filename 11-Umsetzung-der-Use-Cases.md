@@ -3,7 +3,7 @@ Beschreibung der Use Cases mit Bauanleitung HW & SW und Ergebnisbilder.
 ## Login & Logout vornehmen & Pausenreminder aktivieren--> Nicolai
 Der Use Case Login & Logout wird durch das Scannen von NFC Tags gestartet. Für jeden Bereich im KI Lab gibt es jeweils zwei NFC Tags - einen für den Login und den anderen für den Logout. Während der Umsetzung gab es die Überlegung ob ein alleiniger NFC-Tag ausreichen würde, falls dieser mit einer Toggle-Funktion versehen ist und somit immer abwechselt beim ersten Scan den Login und beim zweiten Scan den Logout ausführen würde. Jedoch war diese Idee technisch nicht umsetzbar und auch nicht sinnvoll, da mehrere Personen gleichzeitig in demselben Bereich angemeldet sein können.
 
-Den NFC-Tags sind URLs hinterlegt, die in IFTTT Webhooks genannt werden. Die URL enthält den Schlüssel des IFTTT-Accounts, den Namen des IFTTT Events und weitere optionale Parameter, die aussagen, ob es sich um ein Login oder Logout handelt und in welchem Bereich der Scan stattgefunden hat. Ein solcher Webhook in unserem Use Case sieht dann beispielsweise so aus:
+Den NFC-Tags sind URLs hinterlegt, die in IFTTT Webhooks genannt werden. Die URL enthält den Schlüssel des IFTTT-Accounts, den Namen des IFTTT Events und weitere optionale Parameter, die aussagen, ob es sich um ein Login oder Logout handelt und in welchem Bereich der Scan stattgefunden hat. Ein solcher Webhook wird folgendermaßen gestaltet:
 
 https://maker.ifttt.com/trigger/{event}/with/key/{key}?value1={value1}&value2={value2}
 
@@ -13,9 +13,15 @@ https://maker.ifttt.com/trigger/{event}/with/key/{key}?value1={value1}&value2={v
 
 {value1} und {value2}, also alles nach dem __?__, sind optional und hierbei werden Parameter übergeben, die im Anschluss weiterverwendet werden können. In diesem Use Case gibt es nur einen Value der übergeben wird, nämlich den Bereich im KI Lab, in welchem der NFC Tag gescannt wurde und in dem sich der Besucher ein- oder ausloggt. Strings müssen hierbei mit Anführungszeichen umgeben sein.
 
-Je nachdem ob es sich um ein Login oder Logout handelt werden verschiedene IFTTT-Events ausgelöst. Beide Events sorgen dafür, dass eine neue Zeile in ein Google Spreadsheet geschrieben werden. Das Spreadsheet kann unter folgendem Link besichtigt werden: [Spreadsheet](https://docs.google.com/spreadsheets/d/1wXj9h3ZxI9VSIFpn3sqrioHuCmiBQAYwFKu3kwjMw1I/edit?usp=sharing)
+Je nachdem ob es sich um ein Login oder Logout handelt werden verschiedene IFTTT-Events ausgelöst. Beide Events sorgen dafür, dass eine neue Zeile in ein Google Spreadsheet geschrieben werden. Die Zeile wird in IFTTT formatiert. IFTTT-Webhooks haben einige Variablen in IFTTT werden sie _ingredients_ genannt. Darunter fallen auch die Values (z.B. {value1}). Bei der ingredient OccurredAt handelt es sich um einen Zeitstempel, den man durch Formatierung der Spreadsheet Zeile in seine Einzelteile aufteilen kann:
+
+![Formatted Row](https://github.com/cdeck3r/KILab/blob/master/bilder/formatted_row_login_logout.png)
+
+Das aktuelle Spreadsheet kann unter folgendem Link besichtigt werden: [Spreadsheet](https://docs.google.com/spreadsheets/d/1wXj9h3ZxI9VSIFpn3sqrioHuCmiBQAYwFKu3kwjMw1I/edit?usp=sharing)
 
 ![Spreadsheet-Ausschnitt](https://github.com/cdeck3r/KILab/blob/master/bilder/ausschnitt_login_logout.png)
+
+Hier wird ein beispielhafter Montag dargestellt. Aus dem Spreadsheet lässt sich entnehmen, dass um 8:00 Uhr ein Meeting in der Meeting Area mit 3 Personen stattfand. Um 11:00 scheint das Meeting zu enden und die Teilnehmer loggen sich aus. Um 14:00 Uhr betritt eine Person das KI Lab und meldet sich in der Office Area an, um dort für zwei Stunden zu arbeiten. Im Anschluss loggt sie sich aus.
 
 ## Raumklima messen --> Alessio
 Beschreibung, Bilder und/oder Video hinzufügen.
