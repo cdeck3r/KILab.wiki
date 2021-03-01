@@ -10,6 +10,7 @@ Im Fokus des Prototypings liegen alle Use Cases, welche in _X Use Cases_ beschri
 
 ## Use Case 1: Login durchführen
 ![Login_Logout](https://github.com/cdeck3r/KILab/blob/master/bilder/Login_Logout.png)
+
 Dieses KNIME-Projekt behandelt den Login beziehungsweise Logout der Besucher des KI Labs für die jeweiligen Bereiche. Per NFC Tag können sich die Besucher in die Bereiche einloggen und mit jedem Scan eines NFC Tags wird mithilfe von IFTTT eine neue Zeile in ein Google Spreadsheet eingefügt. Dieses Spreadsheet wird dann in eine CSV Datei umgewandelt und durch den CSV-Reader in den KNIME Workflow eingespeist. Die Daten werden gefiltert, sodass lediglich für die vorhersage relevante Spalten  verbleiben. Im Anschluss werden die Daten mit einem 80/20 Split aufgeteilt. Mit einem _Decision Tree Modell_ werden vorhersagen über die Anzahl der Besucher des KI Labs zu verschiedenen Zeitpunkten getroffen. Die Ergebnisse werden im Anschluss in eine CSV-Datei geschrieben und gespeichert.
 
 ## Use Case 2: Besucher zählen
