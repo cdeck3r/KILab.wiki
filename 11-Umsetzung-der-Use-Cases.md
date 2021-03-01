@@ -3,7 +3,7 @@ Beschreibung der Use Cases mit Bauanleitung HW & SW und Ergebnisbilder.
 ## Login & Logout vornehmen & Pausenreminder aktivieren--> Nicolai
 Der Use Case Login & Logout wird durch das Scannen von NFC Tags gestartet. Für jeden Bereich im KI Lab gibt es jeweils zwei NFC Tags - einen für den Login und den anderen für den Logout. Während der Umsetzung gab es die Überlegung ob ein alleiniger NFC-Tag ausreichen würde, falls dieser mit einer Toggle-Funktion versehen ist und somit immer abwechselt beim ersten Scan den Login und beim zweiten Scan den Logout ausführen würde. Jedoch war diese Idee technisch nicht umsetzbar und auch nicht sinnvoll, da mehrere Personen gleichzeitig in demselben Bereich angemeldet sein können.
 
-Den NFC-Tags sind URLs hinterlegt, die in IFTTT Webhooks genannt werden. Die URL enthält den Schlüssel des IFTTT-Accounts, den Namen des IFTTT Events und weitere optionale Parameter, die aussagen, ob es sich um ein Login oder Logout handelt und in welchem Bereich der Scan stattgefunden hat. Ein solcher Webhook in unserem Use Case sieht dann beispielsweise so aus: https://maker.ifttt.com/trigger/**login**/with/key/**key**?value1="Office Area"
+Den NFC-Tags sind URLs hinterlegt, die in IFTTT Webhooks genannt werden. Die URL enthält den Schlüssel des IFTTT-Accounts, den Namen des IFTTT Events und weitere optionale Parameter, die aussagen, ob es sich um ein Login oder Logout handelt und in welchem Bereich der Scan stattgefunden hat. Ein solcher Webhook in unserem Use Case sieht dann beispielsweise so aus:
 
 
 
