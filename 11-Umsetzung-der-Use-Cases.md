@@ -8,7 +8,9 @@ Den NFC-Tags sind URLs hinterlegt, die in IFTTT Webhooks genannt werden. Die URL
 https://maker.ifttt.com/trigger/{event}/with/key/{key}?value1={value1}&value2={value2}
 
 {event} ist das IFTTT-Event, welches durch den Aufruf des Webhooks gestartet werden soll. In diesem Use Case entweder _Login_ oder _Logout_
+
 {key} ist der Schlüssel des IFTTT-Accounts, über den der Prozess läuft. Dieser Key ist zu finden unter https://ifttt.com/maker_webhooks -> Documentation
+
 {value1} und {value2}, also alles nach dem __?__, sind optional und hierbei werden Parameter übergeben, die im Anschluss weiterverwendet werden können. In diesem Use Case gibt es nur einen Value der übergeben wird, nämlich den Bereich im KI Lab, in welchem der NFC Tag gescannt wurde und in dem sich der Besucher ein- oder ausloggt.
 
 Je nachdem ob es sich um ein Login oder Logout handelt werden verschiedene IFTTT-Events ausgelöst. Beide Events sorgen dafür, dass eine neue Zeile in ein Google Spreadsheet geschrieben werden. Das Spreadsheet kann unter folgendem Link besichtigt werden: [Spreadsheet](https://docs.google.com/spreadsheets/d/1wXj9h3ZxI9VSIFpn3sqrioHuCmiBQAYwFKu3kwjMw1I/edit?usp=sharing)
