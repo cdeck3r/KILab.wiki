@@ -11,7 +11,7 @@ https://maker.ifttt.com/trigger/{event}/with/key/{key}?value1={value1}&value2={v
 
 {key} ist der Schlüssel des IFTTT-Accounts, über den der Prozess läuft. Dieser Key ist zu finden unter https://ifttt.com/maker_webhooks -> Documentation
 
-{value1} und {value2}, also alles nach dem __?__, sind optional und hierbei werden Parameter übergeben, die im Anschluss weiterverwendet werden können. In diesem Use Case gibt es nur einen Value der übergeben wird, nämlich den Bereich im KI Lab, in welchem der NFC Tag gescannt wurde und in dem sich der Besucher ein- oder ausloggt. Strings müssen hierbei mit Anführungszeichen umgeben sein.
+{value1} und {value2}, also alles nach dem __?__, sind optional und hierbei werden Parameter übergeben, die im Anschluss weiterverwendet werden können. In diesem Use Case gibt es nur einen Value der übergeben wird, nämlich den Bereich im KI Lab, in welchem der NFC Tag gescannt wurde und in dem sich der Besucher ein- oder ausloggt.
 
 Je nachdem ob es sich um ein Login oder Logout handelt werden verschiedene IFTTT-Events ausgelöst. Beide Events sorgen dafür, dass eine neue Zeile in ein Google Spreadsheet geschrieben werden. Die Zeile wird in IFTTT formatiert. IFTTT-Webhooks haben einige Variablen, in IFTTT werden diese _ingredients_ genannt. Darunter fallen auch die Values (z.B. {value1}). Bei der ingredient _OccurredAt_ handelt es sich um einen Zeitstempel, den man durch Formatierung der Spreadsheet-Zeile in seine Einzelteile aufteilen kann. Es folgt die Formatierung der Spreadsheet-Zeile im "Then-Teil" des IFTTT-Applets:
 
