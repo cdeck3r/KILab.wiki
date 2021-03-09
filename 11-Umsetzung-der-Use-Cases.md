@@ -27,6 +27,8 @@ Das aktuelle Spreadsheet kann unter folgendem Link besichtigt werden: [Spreadshe
 
 Hier wird ein beispielhafter Montag dargestellt. Aus dem Spreadsheet lässt sich entnehmen, dass um 8:00 Uhr ein Meeting in der Meeting Area mit 3 Personen stattfand. Um 11:00 scheint das Meeting zu enden und die Teilnehmer loggen sich aus. Um 14:00 Uhr betritt eine Person das KI Lab und meldet sich in der Office Area an, um dort für zwei Stunden zu arbeiten. Im Anschluss loggt sich die Person wieder aus. Am Ende des Tages ist die Zelle mit der Anzahl der Gesamtbesucher wieder leer und nimmt deshalb den Wert Null an.
 
+Der Use Case läuft komplett über das Web und benötigt keine lokalen Server und ist kostenfrei. Der komplette Prozess wird mithilfe eines kostenlosen  IFTTT-Accounts (3 Applets) gesteuert und ist persistent erhalten, also läuft er 24/7.
+
 ### Ausblick
 
 Das Daten, die im Spreadsheet gesammelt werden können für Prognosen der Raumbelegung verwendet werden. Zusammen mit dem Use Case "Besucher zählen" sollten sich über die Zeit genügend Daten ansammeln, um erfolgreiche Vorhersagen zu treffen. Die Daten können jedoch nur erfasst werden, wenn die Besucher auch gewillt sind, die vorgesehenen NFC Tags regelmäßig zu scannen. Falls die Besucher die Funktion nicht Nutzen sollten zusätzliche Anreize geschaffen werden, um die Besucher dazu zu bewegen die Funktionen zu verwenden. Ein solcher Anreiz wäre beispielsweise der Blogeintrag, der stündlich veröffentlicht wird. Somit kann beispielsweise auch von zu Hause oder unterwegs überprüft werden, ob sich viele Besucher im KI Lab aufhalten oder eher weniger Personen anzutreffen sind und sich der Weg ins KI Lab lohnt oder nicht.
