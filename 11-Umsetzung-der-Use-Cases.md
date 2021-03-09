@@ -17,7 +17,11 @@ Je nachdem ob es sich um ein Login oder Logout handelt werden verschiedene IFTTT
 
 ![Formatted Row](https://github.com/cdeck3r/KILab/blob/master/bilder/formatted_row_login_logout.png)
 
-Der dreifache Trennstrich ||| wird verwendet um in die nächste Zelle zu schreiben. Die Zeile startet mit der ingredient _EventName_, also entweder Login oder Logout. Die nächsten beiden Zellen filtern das Datum aus der ingredient _OccuredAt_ und innerhalb des Spreadsheets wird das Datum im zweiten Aufruf zum Wochentag umformatiert. Es folgt die Uhrzeit und zuletzt Value1 mit dem Namen des Bereichs im KI-Lab. Innerhalb des Spreadsheets gibts es eine weitere Zelle, in der die Anzahl Personen im KI-Lab ermittelt wird. Ein Login-Event addiert um eins und ein Logout-Event subtrahiert um eins.
+Der dreifache Trennstrich ||| wird verwendet um in die nächste Zelle zu schreiben. Die Zeile startet mit der ingredient _EventName_, also entweder Login oder Logout. Die nächsten beiden Zellen filtern das Datum aus der ingredient _OccuredAt_ und innerhalb des Spreadsheets wird das Datum im zweiten Aufruf zum Wochentag umformatiert. Es folgt die Uhrzeit und zuletzt Value1 mit dem Namen des Bereichs im KI-Lab sowie Value 2, der ebenfalls den Status Login oder Logout beinhaltet. Ein Login erhält den Wert 1 und ein Logout den Wert -1. Innerhalb des Spreadsheets gibts es eine weitere Zelle, in der die Anzahl Personen im KI-Lab durch das Summieren der Werte (1 & -1) ermittelt wird. Ein Login-Event (1) addiert um eins und ein Logout-Event (-1) subtrahiert um eins.
+
+Die daraus errechnete Spalte wird wiederum durch ein weiteres IFTTT-Applet mit einem Wordpress-Blog verknüpft. Somit wird stündlich ein neuer Blogeintrag mit der aktuellen Besucherzahl des KI-Labs veröffentlicht. Dieser Blog ist unter [https://kilabvisitors.wordpress.com/blog/](https://kilabvisitors.wordpress.com/blog/) zu finden und ein beispielhafter Blogeintrag sieht wie folgt aus:
+
+
 
 Das aktuelle Spreadsheet kann unter folgendem Link besichtigt werden: [Spreadsheet](https://docs.google.com/spreadsheets/d/1wXj9h3ZxI9VSIFpn3sqrioHuCmiBQAYwFKu3kwjMw1I/edit?usp=sharing)
 
