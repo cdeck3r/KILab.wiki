@@ -9,7 +9,7 @@ Im Fokus des Prototypings liegen alle Use Cases, welche in _X Use Cases_ beschri
 
 
 ## Use Case 1: Login durchführen
-![Login_Logout](https://github.com/cdeck3r/KILab/blob/master/bilder/Login_Logout.png)
+[![Login_Logout](https://github.com/cdeck3r/KILab/blob/master/bilder/Login_Logout.png)](https://youtu.be/N_vnmyvO9Ls)
 
 **Click to play** (TBD)
 
