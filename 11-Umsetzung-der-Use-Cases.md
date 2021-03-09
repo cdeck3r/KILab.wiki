@@ -1,9 +1,7 @@
 Beschreibung der Use Cases mit Bauanleitung HW & SW und Ergebnisbilder. 
 
 ## Login & Logout vornehmen & Pausenreminder aktivieren--> Nicolai
-Der Use Case Login & Logout wird durch das Scannen von NFC Tags gestartet. Für jeden Bereich im KI Lab gibt es jeweils zwei NFC Tags - einen für den Login und den anderen für den Logout. Während der Umsetzung gab es die Überlegung ob ein alleiniger NFC-Tag ausreichen würde, falls dieser mit einer Toggle-Funktion versehen ist und somit immer abwechselt beim ersten Scan den Login und beim zweiten Scan den Logout ausführen würde. Jedoch war diese Idee technisch nicht umsetzbar und auch nicht sinnvoll, da mehrere Personen gleichzeitig in demselben Bereich angemeldet sein können.
-
-Den NFC-Tags sind URLs hinterlegt, die in IFTTT Webhooks genannt werden. Die URL enthält den Schlüssel des IFTTT-Accounts, den Namen des IFTTT Events und weitere optionale Parameter, die aussagen, ob es sich um ein Login oder Logout handelt und in welchem Bereich der Scan stattgefunden hat. Ein solcher Webhook wird folgendermaßen gestaltet:
+Der Use Case Login & Logout wird durch das Scannen von NFC Tags gestartet. Für jeden Bereich im KI Lab gibt es jeweils zwei NFC Tags - einen für den Login und den anderen für den Logout. Den NFC-Tags sind URLs hinterlegt, die in IFTTT auch Webhooks genannt werden. Die URL enthält den Schlüssel des IFTTT-Accounts, den Namen des IFTTT Events und weitere optionale Parameter, die aussagen, ob es sich um ein Login oder Logout handelt und in welchem Bereich der Scan stattgefunden hat. Ein solcher Webhook wird folgendermaßen gestaltet:
 
 https://maker.ifttt.com/trigger/{event}/with/key/{key}?value1={value1}&value2={value2}
 
@@ -21,7 +19,7 @@ Der dreifache Trennstrich ||| wird verwendet um in die nächste Zelle zu schreib
 
 Die daraus errechnete Spalte wird wiederum durch ein weiteres IFTTT-Applet mit einem Wordpress-Blog verknüpft. Somit wird stündlich ein neuer Blogeintrag mit der aktuellen Besucherzahl des KI-Labs veröffentlicht. Dieser Blog ist unter [https://kilabvisitors.wordpress.com/blog/](https://kilabvisitors.wordpress.com/blog/) zu finden und ein beispielhafter Blogeintrag sieht wie folgt aus:
 
-**Bild von Blogeintrag (TBD)** 
+![Blogeintrag](https://github.com/cdeck3r/KILab/blob/master/bilder/blog.png)
 
 Das aktuelle Spreadsheet kann unter folgendem Link besichtigt werden: [Spreadsheet](https://docs.google.com/spreadsheets/d/1sim0hMaJunkvlcnmc8c2NHRlnVoS7n0ol_xKYufP1o0/edit?usp=sharing)
 
@@ -30,6 +28,8 @@ Das aktuelle Spreadsheet kann unter folgendem Link besichtigt werden: [Spreadshe
 Hier wird ein beispielhafter Montag dargestellt. Aus dem Spreadsheet lässt sich entnehmen, dass um 8:00 Uhr ein Meeting in der Meeting Area mit 3 Personen stattfand. Um 11:00 scheint das Meeting zu enden und die Teilnehmer loggen sich aus. Um 14:00 Uhr betritt eine Person das KI Lab und meldet sich in der Office Area an, um dort für zwei Stunden zu arbeiten. Im Anschluss loggt sich die Person wieder aus.
 
 ### Ausblick
+
+Das Daten, die im Spreadsheet gesammelt werden können für Prognosen der Raumbelegung verwendet werden. Zusammen mit dem Use Case "Besucher zählen" sollten sich über die Zeit genügend Daten ansammeln, um erfolgreiche Vorhersagen zu treffen. Die Daten können jedoch nur erfasst werden, wenn die Besucher auch gewillt sind, die vorgesehenen NFC Tags regelmäßig zu scannen. Falls die Besucher die Funktion nicht Nutzen sollten zusätzliche Anreize geschaffen werden, um die Besucher dazu zu bewegen die Funktionen zu verwenden. Ein solcher Anreiz wäre beispielsweise der Blogeintrag, der stündlich veröffentlicht wird. Somit kann von außerhalb überprüft werden, ob sich viele Besucher im KI Lab aufhalten oder eher weniger
 
 ## Raumklima messen --> Alessio
 Beschreibung, Bilder und/oder Video hinzufügen.
