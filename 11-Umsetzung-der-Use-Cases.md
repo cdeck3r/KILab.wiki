@@ -21,7 +21,7 @@ Der dreifache Trennstrich ||| wird verwendet um in die nächste Zelle zu schreib
 
 Die daraus errechnete Spalte wird wiederum durch ein weiteres IFTTT-Applet mit einem Wordpress-Blog verknüpft. Somit wird stündlich ein neuer Blogeintrag mit der aktuellen Besucherzahl des KI-Labs veröffentlicht. Dieser Blog ist unter [https://kilabvisitors.wordpress.com/blog/](https://kilabvisitors.wordpress.com/blog/) zu finden und ein beispielhafter Blogeintrag sieht wie folgt aus:
 
-
+**Bild von Blogeintrag (TBD)** 
 
 Das aktuelle Spreadsheet kann unter folgendem Link besichtigt werden: [Spreadsheet](https://docs.google.com/spreadsheets/d/1wXj9h3ZxI9VSIFpn3sqrioHuCmiBQAYwFKu3kwjMw1I/edit?usp=sharing)
 
