@@ -23,7 +23,7 @@ Die daraus errechnete Spalte wird wiederum durch ein weiteres IFTTT-Applet mit e
 
 **Bild von Blogeintrag (TBD)** 
 
-Das aktuelle Spreadsheet kann unter folgendem Link besichtigt werden: [Spreadsheet](https://docs.google.com/spreadsheets/d/1wXj9h3ZxI9VSIFpn3sqrioHuCmiBQAYwFKu3kwjMw1I/edit?usp=sharing)
+Das aktuelle Spreadsheet kann unter folgendem Link besichtigt werden: [Spreadsheet](https://docs.google.com/spreadsheets/d/1sim0hMaJunkvlcnmc8c2NHRlnVoS7n0ol_xKYufP1o0/edit?usp=sharing)
 
 ![Spreadsheet-Ausschnitt](https://github.com/cdeck3r/KILab/blob/master/bilder/ausschnitt_login_logout.png)
 
