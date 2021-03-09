@@ -27,7 +27,7 @@ Das aktuelle Spreadsheet kann unter folgendem Link besichtigt werden: [Spreadshe
 
 Hier wird ein beispielhafter Montag dargestellt. Aus dem Spreadsheet lässt sich entnehmen, dass um 8:00 Uhr ein Meeting in der Meeting Area mit 3 Personen stattfand. Um 11:00 scheint das Meeting zu enden und die Teilnehmer loggen sich aus. Um 14:00 Uhr betritt eine Person das KI Lab und meldet sich in der Office Area an, um dort für zwei Stunden zu arbeiten. Im Anschluss loggt sich die Person wieder aus. Am Ende des Tages ist die Zelle mit der Anzahl der Gesamtbesucher wieder leer und nimmt deshalb den Wert Null an.
 
-Der Use Case läuft komplett über das Web und benötigt keine lokalen Server und ist kostenfrei. Der komplette Prozess wird mithilfe eines kostenlosen  IFTTT-Accounts (3 Applets) gesteuert und ist persistent erhalten, also läuft er 24/7.
+Der Use Case läuft komplett über das Web, benötigt keine lokalen Server und ist kostenfrei. Der komplette Prozess wird mithilfe eines kostenlosen  IFTTT-Accounts (3 Applets) gesteuert und ist persistent erhalten, also läuft er 24/7. Die Besucher, die den NFC-Tag scannen, benötigen jedoch einen WLAN-Zugriff, der ebenfalls über einen NFC-Tag am Eingang des KI Labs erlangt werden kann.
 
 ### Ausblick
 
