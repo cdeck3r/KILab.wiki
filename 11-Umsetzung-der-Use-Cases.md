@@ -71,6 +71,18 @@ Nach Start des Rasberrys müsste er im Dashboard der Balena Cloud erscheinen.
 Nach dem man die Applikation Balena Sense hinzugefügt hat, laufen folgende Services auf dem Raspberry:
 
 ![](https://github.com/cdeck3r/KILab/blob/master/bilder/Services.png)
+
+Funktionsweise: 
+Dieses Projekt hat 5 Hauptkomponenten, die in 5 Dienste aufgeteilt sind. Dies sind die Namen der Dienste, die Sie auf Ihrem balenaCloud-Dashboard sehen werden:
+
+* InfluxDB - Eine Datenbank, die für die Speicherung von Sensormesswerten verwendet wird.
+* Sensor - Die Python-Bibliothek und der Code, um auf den Sensor zuzugreifen, Messwerte zu erfassen und sie in der Datenbank zu speichern
+* Grafana - Wird für die Erstellung eines Dashboards mit Graphen und Berichten verwendet
+* MQTT - Mit dem man die Möglichkeit hat die Daten nicht nur in die Datenbank zu schreiben, sondern sie als Schnittstelle für andere Anwendungen nutzten kann. 
+* Telegraf - Telegraf ist der Agent, mit dem Sie Metriken von Ihren Sensoren und Systemen sammeln können.
+
+Der BME680-Sensor von Bosch liefert uns Messwerte für Temperatur, Luftfeuchtigkeit, Druck und einen Gasgehalt, der als Widerstand angegeben wird. 
+
 ## Besucher zählen & Prognose bereitstellen --> Serkan
 
 ### Aufbau: 
