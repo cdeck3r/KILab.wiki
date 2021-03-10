@@ -1,4 +1,7 @@
 # Login & Logout vornehmen & Pausenreminder aktivieren
+
+![Diagramm Login/Logout](https://github.com/cdeck3r/KILab/blob/master/bilder/diagramm_login_logout.png)
+
 Der Use Case Login & Logout wird durch das Scannen von NFC Tags gestartet. Für jeden Bereich im KI Lab gibt es jeweils zwei NFC Tags - einen für den Login und den anderen für den Logout. Den NFC-Tags sind URLs hinterlegt, die in IFTTT auch Webhooks genannt werden. Die URL enthält den Schlüssel des IFTTT-Accounts, den Namen des IFTTT Events und weitere optionale Parameter, die aussagen, ob es sich um ein Login oder Logout handelt und in welchem Bereich der Scan stattgefunden hat. Ein solcher Webhook wird folgendermaßen gestaltet:
 
 https://maker.ifttt.com/trigger/{event}/with/key/{key}?value1={value1}&value2={value2}
@@ -34,6 +37,8 @@ Das Daten, die im Spreadsheet gesammelt werden können für Prognosen der Raumbe
 ## Pausenreminder
 
 Der Pausenreminder wurde nun als Push-Notification implementiert, da eine Implementierung mit Philipps Hue Lampe den Pausentimer lediglich für eine Person tracken würde. Somit würde jeder Besucher eine dedizierte Philipps Hue Lampe benötigen, damit der Use Case wie geplant umgesetzt werden könne. Stattdessen wurde der Use Case so implementiert, dass eine Push-Benachrichtigung an das Handy gesendet wird, welches den NFC-Tag eines Logins gescannt hat.
+
+![Diagramm Login+Pausenreminder](https://github.com/cdeck3r/KILab/blob/master/bilder/diagramm_pausenreminder.png)
 
 ### Funktionsweise
 
