@@ -1,5 +1,3 @@
-#### In work / Theoretischer Überblick vorerst ohne Bezug auf UseCases. Bei Fertigstellung Bezug und Anwendungen ergänzen. 
-
 # Definition Künstliche Intelligenz 
 
 Der Begriff „Künstliche Intelligenz“ bietet einen scheinbar unbegrenzten Interpretationsraum und beherbergt eine immer weiterwachsende und verwirrende Anzahl von Schlagwörtern der Informatik.
