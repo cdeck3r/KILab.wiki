@@ -68,7 +68,9 @@ Nach Start des Rasberrys müsste er im Dashboard der Balena Cloud erscheinen.
 ![](https://www.balena.io/blog/content/images/2018/11/image18.png)
 
 
+Nach dem man die Applikation Balena Sense hinzugefügt hat, laufen folgende Services auf dem Raspberry:
 
+![](https://github.com/cdeck3r/KILab/blob/master/bilder/Services.png)
 ## Besucher zählen & Prognose bereitstellen --> Serkan
 
 ### Aufbau: 
