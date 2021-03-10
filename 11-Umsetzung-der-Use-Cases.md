@@ -79,10 +79,10 @@ Mithilfe von TensorFlow Lite und OpenCV ist die Personenerkennung über die Webc
 
 Mit der Anwendung „KILAB Webserver“ werden die Vorhersagen aus einer Exel Datei für den heutigen Tag ausgelesen. Mit dem Pygal Framework wird ein Diagramm erzeugt und in der KILAB Webanwendung integriert. 
 
-Übersicht Softwarekomponenten:
+Übersicht Softwarekomponenten
+
 Raspberry Pi:
-* KILAB Webserver 
-  * Webserver über das der KILAB Vorhersage Diagram abgerufen wird.
+* KILAB Webserver (Diagramm)
 * Personenerkennung mit Google Coral
 * API zu Abruf der aktuellen Personenzahl
 
