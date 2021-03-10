@@ -65,6 +65,7 @@ Die **Erstellung der Dokumentation** fand auch in Projektphase 2 im Git Wiki sta
 Die **Abschlusspräsentation** dient dazu:
 * Kommilitonen darüber zu informieren welche Fortschritte im Projekt gemacht wurden sowie 
 * dazu, die Übergabe des Projekts an das Folgeteam zu ermöglichen.
+
 Dementsprechend enthält die Präsentation einen kurzen Überblick der Fragestellungen sowie der Use Cases und geht anschließend auf die konkrete Implementierung ein. Noch offene Fragestellungen werden im Ausblick angesprochen. Es soll durch die Präsentation der Nutzungsgrad des GitWikis unterstützt werden 
 
 
