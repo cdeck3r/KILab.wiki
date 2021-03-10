@@ -53,16 +53,24 @@ Die **Finalisierung des KI-Lab Aufbaus** fand bis zum Meilenstein, der Eröffnun
 
 Für die Implementierung der Use Cases sowie der Hardware- und Softwareintegration war eine **tiefergehende Einarbeitung in die relevanten Implementierungstechniken** notwendig. Es wurden verschiedene Umsetzungsmöglichkeiten ermittelt, deren Vor- sowie Nachteile gegenübergestellt und ausgewählte Umsetzungsmöglichkeit ausprobiert. Final wurden die bestgeeigneten Implementationen gewählt und die Umsetzung finalisiert.
 
+Idealerweise findet das **Testing** auf Basis reeller Daten statt. Aufgrund der Pandemielage konnten jedoch keine reellen Daten generiert und auf diesen operiert werden. Auf Grund der mangelhaften Datenlage wurden realitätsnahe, synthetische Schätzdaten (Dummy-Daten) generiert und basierend hierauf die Softwaretests durchgeführt. 
+Im Kontext des Testing sollte auch die __Resilienz der Anwendungen__ betrachtet werden. Reselienz bezeichnet die Stabilität der Anwendungen hinsichtlich Störungen sowie Problemstellungen und Ausfällen einzelner Komponenten robust zu reagieren und den Service ohne Unterbrechung bereitzustellen. Eine Möglichkeit zur Sicherstellung der Resilienz sind redundante, verteilte Systeme sowie ausgereifte redundante Datensicherungen (RAID). Dies übersteigt jedoch den Scope der Projektphase. 
+
+
 Finaler **Aufbau der Use Cases im KI-Lab** 
 TBD
 
 Die **Erstellung der Dokumentation** fand auch in Projektphase 2 im Git Wiki statt. Die Dokumentation aus Projektphase 1 wurden entsprechend der Überarbeitungen angepasst. Zudem wurde das Vorgehen und die Ergebnisse aus Projektphase 2 ergänzt. Auch wurde die Dokumentation hinsichtlich der Lesbarkeit und Darstellung überarbeitet. 
 
-**Erstellung der Abschlusspräsentation** 
+Die **Abschlusspräsentation** dient dazu:
+* Kommilitonen darüber zu informieren welche Fortschritte im Projekt gemacht wurden sowie 
+* dazu, die Übergabe des Projekts an das Folgeteam zu ermöglichen.
+Dementsprechend enthält die Präsentation einen kurzen Überblick der Fragestellungen sowie der Use Cases und geht anschließend auf die konkrete Implementierung ein. Noch offene Fragestellungen werden im Ausblick angesprochen. Es soll durch die Präsentation der Nutzungsgrad des GitWikis unterstützt werden 
+
 
 ## Soll/Ist-Abgleich:
 
-![Soll Ist Abgleich](https://github.com/cdeck3r/KILab/blob/master/bilder/Bildschirmfoto%202020-10-05%20um%2016.21.36.png)
+![Soll Ist Abgleich](https://github.com/cdeck3r/KILab/blob/master/SollIstTwo.png)
 
 ## Fazit
 
