@@ -1,6 +1,4 @@
-Beschreibung der Use Cases mit Bauanleitung HW & SW und Ergebnisbilder. 
-
-## Login & Logout vornehmen & Pausenreminder aktivieren--> Nicolai
+## Login & Logout vornehmen & Pausenreminder aktivieren
 Der Use Case Login & Logout wird durch das Scannen von NFC Tags gestartet. Für jeden Bereich im KI Lab gibt es jeweils zwei NFC Tags - einen für den Login und den anderen für den Logout. Den NFC-Tags sind URLs hinterlegt, die in IFTTT auch Webhooks genannt werden. Die URL enthält den Schlüssel des IFTTT-Accounts, den Namen des IFTTT Events und weitere optionale Parameter, die aussagen, ob es sich um ein Login oder Logout handelt und in welchem Bereich der Scan stattgefunden hat. Ein solcher Webhook wird folgendermaßen gestaltet:
 
 https://maker.ifttt.com/trigger/{event}/with/key/{key}?value1={value1}&value2={value2}
@@ -32,6 +30,23 @@ Der Use Case läuft komplett über das Web, benötigt keine lokalen Server und i
 ### Ausblick
 
 Das Daten, die im Spreadsheet gesammelt werden können für Prognosen der Raumbelegung verwendet werden. Zusammen mit dem Use Case "Besucher zählen" sollten sich über die Zeit genügend Daten ansammeln, um erfolgreiche Vorhersagen zu treffen. Die Daten können jedoch nur erfasst werden, wenn die Besucher auch gewillt sind, die vorgesehenen NFC Tags regelmäßig zu scannen. Falls die Besucher die Funktion nicht Nutzen sollten zusätzliche Anreize geschaffen werden, um die Besucher dazu zu bewegen die Funktionen zu verwenden. Ein solcher Anreiz wäre beispielsweise der Blogeintrag, der stündlich veröffentlicht wird. Somit kann beispielsweise auch von zu Hause oder unterwegs überprüft werden, ob sich viele Besucher im KI Lab aufhalten oder eher weniger Personen anzutreffen sind und sich der Weg ins KI Lab lohnt oder nicht.
+
+## Pausenreminder
+
+Der Pausenreminder wurde nun als Push-Notification implementiert, da eine Implementierung mit Philipps Hue Lampe den Pausentimer lediglich für eine Person tracken würde. Somit würde jeder Besucher eine dedizierte Philipps Hue Lampe benötigen, damit der Use Case wie geplant umgesetzt werden könne. Stattdessen wurde der Use Case so implementiert, dass eine Push-Benachrichtigung an das Handy gesendet wird, welches den NFC-Tag eines Logins gescannt hat.
+
+### Funktionsweise
+
+Eine Person, die den NFC-Tag Login innerhalb der Meeting Area oder Office Area scannt, wird zu einer Webseite weitergeleitet. Auf dieser Webseite kann diese Person nun durch das Aufrufen des Links den Login sowie den Pausenreminder starten. Sobald der Link aufgerufen wird öffnet sich ein neues Browserfenster, mit der Nachricht, dass das Login-Event gestartet hat. Dieses Fenster kann geschlossen werden. Wichtig ist, dass das Fenster mit dem Link nicht geschlossen wird, sodass der Timer aktiv bleibt und nach 90 Minuten eine Push-Benachrichtigung absenden kann. Falls der Pausenreminder abgebrochen werden soll, dann reicht es, das Browserfenster zu schließen. In der folgenden Abbildung ist die Webseite zu sehen:
+
+![Webseite für den Login und den start des Pausenreminders](https://github.com/cdeck3r/KILab/blob/master/bilder/Website_Login_Pausenreminder.png)
+
+Der Webserver für diese Applikation wurde mit [Python Flask](https://flask.palletsprojects.com/en/1.1.x/) implementiert. Dieser startet die HTML-Seiten, die der Besucher, welcher die NFC-Tags scannt aufruft. Für die Push-Benachrichtigungen wird das JavaScript Framework [Push.js](https://pushjs.org/) verwendet. Der Code ist in GitHub als ZIP-Datei zu finden unter: [https://github.com/cdeck3r/KILab/blob/master/Login_Pausenreminder.zip](https://github.com/cdeck3r/KILab/blob/master/Login_Pausenreminder.zip).
+
+### Ausblick
+Der aktuelle Stand des Use Cases verwendet einen lokalen Server mit einer lokalen URL. Um diesen Use Case effektiv einzusetzen, muss eine öffentliche URL verwendet werden. Dafür muss der Webserver am HHZ eingerichtet werden oder durch einen externen Provider gehostet werden. Für die öffentliche URL benötigt man eine Domäne. Dafür könnte die Domäne des HHZs oder des KI Labs verwendet werden, sodass der Server dort eingerichtet wird und über das Netzwerk öffentlich gemacht wird.
+
+Falls der Use Case verändert werden soll, reicht es den Code geringfügig anzupassen. Die Push-Benachrichtigung kann in der Datei _root.js_ angepasst werden, indem dort die Funktion _pushnotif_ umgeschrieben wird. Die Dauer des Pausentimers kann in den jeweiligen HTML-Seiten angepasst werden.
 
 ## Environmental Station
 Unsere Enviromental Station misst neben Raumtemperatur, Luftfeuchtigkeit, barometrischen Druck und dieLuftqualität. 
