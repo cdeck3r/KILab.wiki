@@ -85,6 +85,15 @@ Der BME680-Sensor von Bosch liefert uns Messwerte für Temperatur, Luftfeuchtigk
 
 ![](https://github.com/cdeck3r/KILab/blob/master/bilder/technische%20Komponente.png)
 
+Das Grafanaboard, welches unsere Sensordaten visualisiert zeigt nun folgende Daten an: 
+
+![](https://www.balena.io/blog/content/images/2019/06/Screenshot-2019-06-17-at-11-27-03.png)
+
+In diesem Dashboard ist nun ein Alarm hinterlegt, welcher bei Schwellenwert Überschreitung einen Webhook aufruft. 
+Diese Webhook URL verändert per IFTT die Farbe einer im Labor verbauten Philips Hue Lampe, was die Darstellung der Sensordaten nicht nur auf das Dashboard begrenzt. 
+
+Eine leichte Datenextrahierung ist ebenfalls über das Dashboard in CSV-Format möglich. 
+
 
 ## Besucher zählen & Prognose bereitstellen --> Serkan
 
