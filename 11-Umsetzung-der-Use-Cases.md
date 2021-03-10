@@ -33,8 +33,34 @@ Der Use Case läuft komplett über das Web, benötigt keine lokalen Server und i
 
 Das Daten, die im Spreadsheet gesammelt werden können für Prognosen der Raumbelegung verwendet werden. Zusammen mit dem Use Case "Besucher zählen" sollten sich über die Zeit genügend Daten ansammeln, um erfolgreiche Vorhersagen zu treffen. Die Daten können jedoch nur erfasst werden, wenn die Besucher auch gewillt sind, die vorgesehenen NFC Tags regelmäßig zu scannen. Falls die Besucher die Funktion nicht Nutzen sollten zusätzliche Anreize geschaffen werden, um die Besucher dazu zu bewegen die Funktionen zu verwenden. Ein solcher Anreiz wäre beispielsweise der Blogeintrag, der stündlich veröffentlicht wird. Somit kann beispielsweise auch von zu Hause oder unterwegs überprüft werden, ob sich viele Besucher im KI Lab aufhalten oder eher weniger Personen anzutreffen sind und sich der Weg ins KI Lab lohnt oder nicht.
 
-## Raumklima messen --> Alessio
-Beschreibung, Bilder und/oder Video hinzufügen.
+## Environmental Sataion
+Unsere Enviromental Station misst neben Raumtemperatur, Luftfeuchtigkeit, barometrischen Druck und dieLuftqualität. 
+Dazu wird folgendes benötigt: 
+
+Hardware Komponenten: 
+
+* Raspberry PI 4
+* BME680 Shuttle Board
+* Pin Kabel 
+
+Als erster wird die Sensorplatine, wie folgt an die GPIO-Stiftleiste (General Purpose Input/Output) des Raspberry Pi angeschlossen.
+![](https://github.com/cdeck3r/KILab/blob/master/bilder/PI%20-%20BME680.png)
+
+Der BME680-Sensor kommuniziert mit dem Raspberry Pi über einen Bus namens I2C (eye-squared-see), der 
+ein serieller Kommunikationsbus ist, der 2 Drähte benötigt. Diese beiden Kommunikationsdrähte werden 
+als serieller Takt (SCK) und serielle Daten (SDA) bezeichnet. Zusätzlich 
+zu den beiden Kommunikationsdrähten müssen wir den Sensor auch mit Strom (3,3 V, oder 3V3) und Masse versorgen.
+![](https://github.com/cdeck3r/KILab/blob/master/bilder/Environmental%20Station.jpg)
+
+Nun kommen wir zu den Vorbereitungen im Softwarebereich: 
+
+Wir werden eine SD-Karte mit balenaOS über einen Download aus dem balenaCloud-Dashboard flashen und das Gerät hinzufügen,
+ um das Projekt zu pushen und die Dinge so einzurichten, dass es später leicht aktualisiert werden kann.
+
+Als Erstes müssen Sie ein balenaCloud-Konto einrichten, d. h. Sie müssen sich anmelden, falls Sie das noch nicht getan haben,
+ eine Anwendung hinzufügen und ein Gerät hinzufügen.
+
+![](https://assets.balena.io/blog-common/2018_balenaDash/download_image.gif)
 
 ## Besucher zählen & Prognose bereitstellen --> Serkan
 
