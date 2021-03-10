@@ -31,7 +31,7 @@ Der Use Case läuft komplett über das Web, benötigt keine lokalen Server und i
 
 Das Daten, die im Spreadsheet gesammelt werden können für Prognosen der Raumbelegung verwendet werden. Zusammen mit dem Use Case "Besucher zählen" sollten sich über die Zeit genügend Daten ansammeln, um erfolgreiche Vorhersagen zu treffen. Die Daten können jedoch nur erfasst werden, wenn die Besucher auch gewillt sind, die vorgesehenen NFC Tags regelmäßig zu scannen. Falls die Besucher die Funktion nicht Nutzen sollten zusätzliche Anreize geschaffen werden, um die Besucher dazu zu bewegen die Funktionen zu verwenden. Ein solcher Anreiz wäre beispielsweise der Blogeintrag, der stündlich veröffentlicht wird. Somit kann beispielsweise auch von zu Hause oder unterwegs überprüft werden, ob sich viele Besucher im KI Lab aufhalten oder eher weniger Personen anzutreffen sind und sich der Weg ins KI Lab lohnt oder nicht.
 
-# Pausenreminder
+## Pausenreminder
 
 Der Pausenreminder wurde nun als Push-Notification implementiert, da eine Implementierung mit Philipps Hue Lampe den Pausentimer lediglich für eine Person tracken würde. Somit würde jeder Besucher eine dedizierte Philipps Hue Lampe benötigen, damit der Use Case wie geplant umgesetzt werden könne. Stattdessen wurde der Use Case so implementiert, dass eine Push-Benachrichtigung an das Handy gesendet wird, welches den NFC-Tag eines Logins gescannt hat.
 
