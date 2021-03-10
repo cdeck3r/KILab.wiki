@@ -47,12 +47,13 @@ Beschreibung, Bilder und/oder Video hinzufügen.
 
 ###
 Der Raspberry Pi ist mit dem „KILAB“ WiFi im Netzwerk verbunden. Zusätzlich am Raspberry Pi ist eine Kamera und ein Google Coral (TPU = Tensor Processing Unit) zu Inferenzbeschleunigung angeschlossen.
+
 Auf dem Raspberry Pi werden TensorFlow Lite und OpenCV installiert. TensorFlow Lite ist ein Open-Source Deep Learning Framework, wohingegen der OpenCV eine freie Programmbibliothek mit Algorithmen zum maschinellen Sehen bildet. Nach der Installation wird das sogenannte TensorFlow Lite detection model eingerichtet und am Raspberry Pi ausgeführt. 
 Mithilfe von TensorFlow Lite und OpenCV ist die Personenerkennung über die Webcam ermöglicht. Mit einem selbstgeschriebenen Programm wird die Anzahl der erkannten Personen in eine Datei als Zahl ausgegeben. Diese Zahl kann auch dann mit der <Programmname> Python Flask Applikation im Netz abgefragt werden. Flask ist ein Mikroframework, mit dem sich Web-Apps einfach als Python-Programme aufsetzen lassen
 
 Mit der Anwendung „KILAB Webserver“ werden die Vorhersagen aus einer Exel Datei für den heutigen Tag ausgelesen. Mit dem Pygal Framework wird ein Diagramm erzeugt und in der KILAB Webanwendung integriert. 
 
-Softwarekomponenten der Personenerkennung
+Übersicht Softwarekomponenten:
 Raspberry Pi:
 * KILAB Webserver 
   * Webserver über das der KILAB Vorhersage Diagram abgerufen wird.
@@ -61,7 +62,7 @@ Raspberry Pi:
 
 Sonstiger Rechner:
 * KNIME Analytics Plattform
-* Workflows zu Generierung der Vorhersage Daten.
+  * Workflows zu Generierung der Vorhersage Daten.
 
 Hilfreiche und weiterführende Links:
 * Autostart auf dem Raspberry Pi: <>
