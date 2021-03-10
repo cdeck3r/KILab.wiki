@@ -41,7 +41,9 @@ Beschreibung, Bilder und/oder Video hinzufügen.
 
 Aufbau: 
 ![Aufbau](https://github.com/cdeck3r/KILab/blob/master/bilder/Raumbelegung_Aufbau.PNG)
+
 Unsere Architektur ist wie folgt aufgebaut:
+![Architektur](https://github.com/cdeck3r/KILab/blob/master/bilder/Raumbelegung_Architektur.PNG)
 
 Der Raspberry Pi ist mit dem „KILAB“ WiFi im Netzwerk verbunden. Zusätzlich am Raspberry Pi ist eine Kamera und ein Google Coral TPU (Tensor Processing Unit zu Inferenzbeschleunigung) angeschlossen.
 Auf dem Raspberry Pi werden TensorFlow Lite und OpenCV installiert. TensorFlow Lite ist ein Open-Source Deep Learning Framework, wohingegen der OpenCV eine freie Programmbibliothek mit Algorithmen zum maschinellen Sehen bildet. Nach der Installation wird das sogenannte TensorFlow Lite detection model eingerichtet und am Raspberry Pi ausgeführt. 
