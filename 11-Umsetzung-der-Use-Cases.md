@@ -33,7 +33,7 @@ Der Use Case läuft komplett über das Web, benötigt keine lokalen Server und i
 
 Das Daten, die im Spreadsheet gesammelt werden können für Prognosen der Raumbelegung verwendet werden. Zusammen mit dem Use Case "Besucher zählen" sollten sich über die Zeit genügend Daten ansammeln, um erfolgreiche Vorhersagen zu treffen. Die Daten können jedoch nur erfasst werden, wenn die Besucher auch gewillt sind, die vorgesehenen NFC Tags regelmäßig zu scannen. Falls die Besucher die Funktion nicht Nutzen sollten zusätzliche Anreize geschaffen werden, um die Besucher dazu zu bewegen die Funktionen zu verwenden. Ein solcher Anreiz wäre beispielsweise der Blogeintrag, der stündlich veröffentlicht wird. Somit kann beispielsweise auch von zu Hause oder unterwegs überprüft werden, ob sich viele Besucher im KI Lab aufhalten oder eher weniger Personen anzutreffen sind und sich der Weg ins KI Lab lohnt oder nicht.
 
-## Environmental Sataion
+## Environmental Station
 Unsere Enviromental Station misst neben Raumtemperatur, Luftfeuchtigkeit, barometrischen Druck und dieLuftqualität. 
 Dazu wird folgendes benötigt: 
 
@@ -61,6 +61,13 @@ Als Erstes müssen Sie ein balenaCloud-Konto einrichten, d. h. Sie müssen sich 
  eine Anwendung hinzufügen und ein Gerät hinzufügen.
 
 ![](https://assets.balena.io/blog-common/2018_balenaDash/download_image.gif)
+
+Im Anschluss wird das Image auf die SD Karte des Raspberrys geflasht.
+Nach Start des Rasberrys müsste er im Dashboard der Balena Cloud erscheinen. 
+
+![](https://www.balena.io/blog/content/images/2018/11/image18.png)
+
+
 
 ## Besucher zählen & Prognose bereitstellen --> Serkan
 
