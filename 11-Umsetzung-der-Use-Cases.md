@@ -83,6 +83,9 @@ Dieses Projekt hat 5 Hauptkomponenten, die in 5 Dienste aufgeteilt sind. Dies si
 
 Der BME680-Sensor von Bosch liefert uns Messwerte für Temperatur, Luftfeuchtigkeit, Druck und einen Gasgehalt, der als Widerstand angegeben wird. 
 
+![](https://github.com/cdeck3r/KILab/blob/master/bilder/technische%20Komponente.png)
+
+
 ## Besucher zählen & Prognose bereitstellen --> Serkan
 
 ### Aufbau: 
