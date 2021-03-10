@@ -57,8 +57,8 @@ Idealerweise findet das **Testing** auf Basis reeller Daten statt. Aufgrund der 
 Im Kontext des Testing sollte auch die __Resilienz der Anwendungen__ betrachtet werden. Reselienz bezeichnet die Stabilität der Anwendungen hinsichtlich Störungen sowie Problemstellungen und Ausfällen einzelner Komponenten robust zu reagieren und den Service ohne Unterbrechung bereitzustellen. Eine Möglichkeit zur Sicherstellung der Resilienz sind redundante, verteilte Systeme sowie ausgereifte redundante Datensicherungen (RAID). Dies übersteigt jedoch den Scope der Projektphase. 
 
 
-Finaler **Aufbau der Use Cases im KI-Lab** 
-TBD
+Der finale **Aufbau der Use Cases im KI-Lab** ist der Abschießende Schritt der Use Case Implementierung und ermöglicht eine Anwendung dieser in der Realen Umgebung.
+
 
 Die **Erstellung der Dokumentation** fand auch in Projektphase 2 im Git Wiki statt. Die Dokumentation aus Projektphase 1 wurden entsprechend der Überarbeitungen angepasst. Zudem wurde das Vorgehen und die Ergebnisse aus Projektphase 2 ergänzt. Auch wurde die Dokumentation hinsichtlich der Lesbarkeit und Darstellung überarbeitet. 
 
