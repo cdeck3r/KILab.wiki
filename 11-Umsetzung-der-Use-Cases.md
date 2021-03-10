@@ -1,4 +1,4 @@
-## Login & Logout vornehmen & Pausenreminder aktivieren
+# Login & Logout vornehmen & Pausenreminder aktivieren
 Der Use Case Login & Logout wird durch das Scannen von NFC Tags gestartet. Für jeden Bereich im KI Lab gibt es jeweils zwei NFC Tags - einen für den Login und den anderen für den Logout. Den NFC-Tags sind URLs hinterlegt, die in IFTTT auch Webhooks genannt werden. Die URL enthält den Schlüssel des IFTTT-Accounts, den Namen des IFTTT Events und weitere optionale Parameter, die aussagen, ob es sich um ein Login oder Logout handelt und in welchem Bereich der Scan stattgefunden hat. Ein solcher Webhook wird folgendermaßen gestaltet:
 
 https://maker.ifttt.com/trigger/{event}/with/key/{key}?value1={value1}&value2={value2}
@@ -31,7 +31,7 @@ Der Use Case läuft komplett über das Web, benötigt keine lokalen Server und i
 
 Das Daten, die im Spreadsheet gesammelt werden können für Prognosen der Raumbelegung verwendet werden. Zusammen mit dem Use Case "Besucher zählen" sollten sich über die Zeit genügend Daten ansammeln, um erfolgreiche Vorhersagen zu treffen. Die Daten können jedoch nur erfasst werden, wenn die Besucher auch gewillt sind, die vorgesehenen NFC Tags regelmäßig zu scannen. Falls die Besucher die Funktion nicht Nutzen sollten zusätzliche Anreize geschaffen werden, um die Besucher dazu zu bewegen die Funktionen zu verwenden. Ein solcher Anreiz wäre beispielsweise der Blogeintrag, der stündlich veröffentlicht wird. Somit kann beispielsweise auch von zu Hause oder unterwegs überprüft werden, ob sich viele Besucher im KI Lab aufhalten oder eher weniger Personen anzutreffen sind und sich der Weg ins KI Lab lohnt oder nicht.
 
-## Pausenreminder
+# Pausenreminder
 
 Der Pausenreminder wurde nun als Push-Notification implementiert, da eine Implementierung mit Philipps Hue Lampe den Pausentimer lediglich für eine Person tracken würde. Somit würde jeder Besucher eine dedizierte Philipps Hue Lampe benötigen, damit der Use Case wie geplant umgesetzt werden könne. Stattdessen wurde der Use Case so implementiert, dass eine Push-Benachrichtigung an das Handy gesendet wird, welches den NFC-Tag eines Logins gescannt hat.
 
@@ -48,7 +48,7 @@ Der aktuelle Stand des Use Cases verwendet einen lokalen Server mit einer lokale
 
 Falls der Use Case verändert werden soll, reicht es den Code geringfügig anzupassen. Die Push-Benachrichtigung kann in der Datei _root.js_ angepasst werden, indem dort die Funktion _pushnotif_ umgeschrieben wird. Die Dauer des Pausentimers kann in den jeweiligen HTML-Seiten angepasst werden.
 
-## Environmental Station
+# Environmental Station
 Unsere Enviromental Station misst neben Raumtemperatur, Luftfeuchtigkeit, barometrischen Druck und dieLuftqualität. 
 Dazu wird folgendes benötigt: 
 
@@ -110,7 +110,7 @@ Diese Webhook URL verändert per IFTT die Farbe einer im Labor verbauten Philips
 Eine leichte Datenextrahierung ist ebenfalls über das Dashboard in CSV-Format möglich. 
 
 
-## Besucher zählen & Prognose bereitstellen --> Serkan
+# Besucher zählen & Prognose bereitstellen --> Serkan
 
 ### Aufbau: 
 
