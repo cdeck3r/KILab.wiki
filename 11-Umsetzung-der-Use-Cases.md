@@ -163,6 +163,7 @@ Quelle:
 Bundesministerium für Bildung und Forschung (2020): Richtlinie zur Förderung von Projekten zum Thema „Erzeugung von synthetischen Daten für Künstliche Intelligenz“. Internet: https://www.bmbf.de/foerderungen/bekanntmachung-3068.html, abgerufen am: 24.02.2021.
 
 Diagramm Beispiel:
+
 <img src="https://github.com/cdeck3r/KILab/blob/master/bilder/Raumbelegung_Diagramm.PNG" width="750">
 
 
