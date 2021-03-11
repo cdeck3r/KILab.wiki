@@ -126,10 +126,10 @@ Ferner gibt es sehr Interessante mögliche Anwendungen, der Gassensor kann flüc
 
 ### Aufbau: 
 
-<img src="https://github.com/cdeck3r/KILab/blob/master/bilder/Raumbelegung_Aufbau.PNG" width="750">
+<img src="https://github.com/cdeck3r/KILab/blob/master/bilder/Raumbelegung_Aufbau.PNG" width="850">
 
 ### Architektur:
-<img src="https://github.com/cdeck3r/KILab/blob/master/bilder/Raumbelegung_Architektur.PNG" width="750">
+<img src="https://github.com/cdeck3r/KILab/blob/master/bilder/Raumbelegung_Architektur.PNG" width="850">
 
 ###
 Der Raspberry Pi ist dem KILAB Netzwerk verbunden. Am Raspberry Pi ist eine Kamera und ein Google Coral (TPU = Tensor Processing Unit) zu Inferenzbeschleunigung angeschlossen.
@@ -160,10 +160,14 @@ Aufgrund der aktuellen Pandemielage konnten keine Daten zu den Use Cases "Besuch
 
 Quelle:
 Bundesministerium für Bildung und Forschung (2020): Richtlinie zur Förderung von Projekten zum Thema „Erzeugung von synthetischen Daten für Künstliche Intelligenz“. Internet: https://www.bmbf.de/foerderungen/bekanntmachung-3068.html, abgerufen am: 24.02.2021.
+Lerndaten Beispiel:
+
+<img src="https://github.com/cdeck3r/KILab/blob/master/bilder/Raumbelegung_Beispiel_Lerndaten.PNG" width="850">
+
 
 Diagramm Beispiel:
 
-<img src="https://github.com/cdeck3r/KILab/blob/master/bilder/Raumbelegung_Diagramm.PNG" width="750">
+<img src="https://github.com/cdeck3r/KILab/blob/master/bilder/Raumbelegung_Diagramm.PNG" width="700">
 
 
 ### Ausblick
