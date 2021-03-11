@@ -121,16 +121,16 @@ Eine leichte Datenextrahierung ist ebenfalls über das Dashboard in CSV-Format m
 
 <img src="https://github.com/cdeck3r/KILab/blob/master/bilder/Raumbelegung_Aufbau.PNG" width="750">
 
-### Unsere Architektur ist wie folgt aufgebaut:
+### Architektur:
 <img src="https://github.com/cdeck3r/KILab/blob/master/bilder/Raumbelegung_Architektur.PNG" width="750">
 
 ###
-Der Raspberry Pi ist mit dem „KILAB“ WiFi im Netzwerk verbunden. Zusätzlich am Raspberry Pi ist eine Kamera und ein Google Coral (TPU = Tensor Processing Unit) zu Inferenzbeschleunigung angeschlossen.
+Der Raspberry Pi ist dem KILAB Netzwerk verbunden. Am Raspberry Pi ist eine Kamera und ein Google Coral (TPU = Tensor Processing Unit) zu Inferenzbeschleunigung angeschlossen.
 
-Auf dem Raspberry Pi werden TensorFlow Lite und OpenCV installiert. TensorFlow Lite ist ein Open-Source Deep Learning Framework, wohingegen der OpenCV eine freie Programmbibliothek mit Algorithmen zum maschinellen Sehen bildet. Nach der Installation wird das sogenannte TensorFlow Lite detection model eingerichtet und am Raspberry Pi ausgeführt. 
-Mithilfe von TensorFlow Lite und OpenCV ist die Personenerkennung über die Webcam ermöglicht. Mit einem selbstgeschriebenen Programm wird die Anzahl der erkannten Personen in eine Datei als Zahl ausgegeben. Diese Zahl kann auch dann mit der <Programmname> Python Flask Applikation im Netz abgefragt werden. Flask ist ein Mikroframework, mit dem sich Web-Apps einfach als Python-Programme aufsetzen lassen
+Auf dem Raspberry Pi werden TensorFlow Lite und OpenCV installiert. TensorFlow Lite ist ein Open-Source Deep Learning Framework, wohingegen der OpenCV eine freie Programmbibliothek mit Algorithmen zum maschinellen Sehen bildet. 
+Mithilfe von TensorFlow Lite und OpenCV ist die Personenerkennung über die Webcam ermöglicht. Mit einem selbstgeschriebenen Programm wird die Anzahl der erkannten Personen in eine Datei als Zahl ausgegeben. Diese Zahl kann auch dann mit der im Netz abgefragt werden. Flask ist ein Mikroframework, mit dem sich Web-Apps als Python-Programme aufsetzen lassen.
 
-Mit der Anwendung „KILAB Webserver“ werden die Vorhersagen aus einer Exel Datei für den heutigen Tag ausgelesen. Mit dem Pygal Framework wird ein Diagramm erzeugt und in der KILAB Webanwendung integriert. 
+Mit der Anwendung „KILAB Webserver“ wird das Prediction Diagram bereitgestellt. Dabei liest die Anwendung aus einer manuell breitgestellten Exeldatei die Vorhersagen für den heuten Tag aus. Mit dem Pygal Framework wird anschließend ein Diagramm erzeugt und in die KILAB Webanwendung integriert. 
 
 Übersicht Softwarekomponenten
 
@@ -149,9 +149,10 @@ Hilfreiche und weiterführende Links:
 * https://github.com/giaru/IoT
 
 
-
+### Daten aus dem KILAB
 Aufgrund der aktuellen Pandemielage konnten keine Daten zu den Use Cases "Besucher zählen" und "Besucherprognose bereitstellen" erfasst werden. Daher wurden realitätsnahe, synthetische Schätzdaten generiert, um das Einlernen und Testen der Anwendung zu ermöglichen. Dieses Vorgehen ist insbesondere bei der Entwicklung von KI-Anwendungsfällen von KMU verbreitet. Oftmals haben kleine und mittelständische Unternehmen keine ausreichend große Datengrundlage, um KI-Anwendungen auszuprobieren und damit den Wettbewerbsvorteil der innovativen Technologien ins Unternehmen zu integrieren. Um dies trotzdem zu gewährleisten, fördert das Bundesministeriums für Bildung und Forschung Projekte zum Thema „Erzeugung von synthetischen Daten für Künstliche Intelligenz“. (Bundesministerium für Bildung und Forschung, 2020).
-
 
 Quelle:
 Bundesministerium für Bildung und Forschung (2020): Richtlinie zur Förderung von Projekten zum Thema „Erzeugung von synthetischen Daten für Künstliche Intelligenz“. Internet: https://www.bmbf.de/foerderungen/bekanntmachung-3068.html, abgerufen am: 24.02.2021.
+
+### Ausblick
