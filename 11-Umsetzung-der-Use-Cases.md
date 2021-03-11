@@ -168,10 +168,10 @@ Diagramm Beispiel:
 
 ### Ausblick
 
-Die Besucher Zählung hat ein großes Automatisierungspotenzial. Dies beginnt mit der Datenerfassung der aktuellen Personenanzahl im KILAB. Ein Beispiel Knime-Worfklow zu API-Abfrage existiert bereits. Dieser kann erweitert und mittels eins Scripts in regelmäßigen Abständen abgerufen werden. Die Prediction-Workflows lassen sich auch auf dieser Weise automatisieren. Eine automatisierte Übertragung der Prediction daten auf den RasPi ist auch denkbar.
+Die Besucher Zählung hat ein großes Automatisierungspotenzial. Dies beginnt mit der Datenerfassung der aktuellen Personenanzahl im KILAB. Ein Beispiel Knime-Worfklow zu API-Abfrage existiert bereits. Dieser kann erweitert und mittels eines Scripts in regelmäßigen Abständen abgerufen werden. Die Prediction-Workflows lassen sich auch auf dieser Weise automatisieren. Eine automatisierte Übertragung der Prediction daten auf den RasPi ist auch denkbar.
 
 Des Weiteren kann man die Vorhersagen optimieren. Beispielweise mit weiterem Parameter oder durch das Anpassen des Naive Bayes Learner.
 
 Weiter Features für die Webanwendung wie die Vorhersagen für die nächsten Tage oder Wochen sind auch sinnvolle Ergänzungen.
 
-Zuletzt kann den Webserver öffentlich stellen oder das Diagramm in eine andere Anwendung integrieren.
+Zuletzt kann den Webserver öffentlich gestellt werden oder in eine bereits öffentlich existierenden Webanwendung integrieren.
