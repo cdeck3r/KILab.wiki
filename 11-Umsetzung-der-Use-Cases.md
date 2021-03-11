@@ -116,6 +116,11 @@ Diese Webhook URL verändert per IFTT die Farbe einer im Labor verbauten Philips
 
 Eine leichte Datenextrahierung ist ebenfalls über das Dashboard in CSV-Format möglich. 
 
+###Ausblick: 
+
+Den zur Verfügung stehenden Daten können eine Vielzahl an Möglichen Anwendungen aus dem Bereich Maschine Learning zugeschrieben werden. Es können Unterschiedlichste Szenarien untersucht werden z.B. wie sich die Luftqualität verändert wenn eine bestimmte Anzahl von Leuten in einer bestimmten Zeitspanne im Raum ist. 
+
+Ferner gibt es sehr Interessante mögliche Anwendungen, der Gassensor kann flüchtige organische Verbindungen (VOCs), flüchtige Schwefelverbindungen (VSCs) und andere Gase wie Kohlenmonoxid und Wasserstoff im ppb-Bereich (parts per billion) erkennen. Was dem Anwender die Möglichkeit gibt, Modelle zu entwickeln und diese auf ihre spezifische Anwendung zu trainieren wie zum Beispiel unterschiedliche Kaffesorten zu erkennen. 
 
 # Besucher zählen & Prognose bereitstellen --> Serkan
 
