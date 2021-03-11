@@ -53,7 +53,7 @@ Der aktuelle Stand des Use Cases verwendet einen lokalen Server mit einer lokale
 
 Falls der Use Case verändert werden soll, reicht es den Code geringfügig anzupassen. Die Push-Benachrichtigung kann in der Datei _root.js_ angepasst werden, indem dort die Funktion _pushnotif_ umgeschrieben wird. Die Dauer des Pausentimers kann in den jeweiligen HTML-Seiten angepasst werden.
 
-# Environmental Station
+# Raumklima messen - Die Environmental Station
 Unsere Enviromental Station misst neben Raumtemperatur, Luftfeuchtigkeit, barometrischen Druck und dieLuftqualität. 
 Dazu wird folgendes benötigt: 
 
