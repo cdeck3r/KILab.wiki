@@ -122,7 +122,7 @@ Den zur Verfügung stehenden Daten können eine Vielzahl an Möglichen Anwendung
 
 Ferner gibt es sehr Interessante mögliche Anwendungen, der Gassensor kann flüchtige organische Verbindungen (VOCs), flüchtige Schwefelverbindungen (VSCs) und andere Gase wie Kohlenmonoxid und Wasserstoff im ppb-Bereich (parts per billion) erkennen. Was dem Anwender die Möglichkeit gibt, Modelle zu entwickeln und diese auf ihre spezifische Anwendung zu trainieren wie zum Beispiel unterschiedliche Kaffesorten zu erkennen. 
 
-# Besucher zählen & Prognose bereitstellen --> Serkan
+# Besucher zählen & Prognose bereitstellen
 
 ### Aufbau: 
 
@@ -163,6 +163,7 @@ Bundesministerium für Bildung und Forschung (2020): Richtlinie zur Förderung v
 Lerndaten Beispiel:
 
 <img src="https://github.com/cdeck3r/KILab/blob/master/bilder/Raumbelegung_Beispiel_Lerndaten.PNG" width="850">
+
 
 
 Diagramm Beispiel:
