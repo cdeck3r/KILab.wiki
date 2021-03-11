@@ -112,6 +112,8 @@ Das Grafanaboard, welches unsere Sensordaten visualisiert zeigt nun folgende Dat
 In diesem Dashboard ist nun ein Alarm hinterlegt, welcher bei Schwellenwert Überschreitung einen Webhook aufruft. 
 Diese Webhook URL verändert per IFTT die Farbe einer im Labor verbauten Philips Hue Lampe, was die Darstellung der Sensordaten nicht nur auf das Dashboard begrenzt. 
 
+![](https://github.com/cdeck3r/KILab/blob/master/bilder/HUE.png)
+
 Eine leichte Datenextrahierung ist ebenfalls über das Dashboard in CSV-Format möglich. 
 
 
