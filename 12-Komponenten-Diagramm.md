@@ -2,7 +2,7 @@ Beschreibung der technischen Komponenten mit der dazugehörigen Software.
 
 ## Login & Logout durchführen 
 
-![Login Logout durchfuehren KomponentenDiagramm](https://github.com/cdeck3r/KILab/blob/master/bilder/LoginLogoutKD)
+![Login Logout durchfuehren KomponentenDiagramm](https://github.com/cdeck3r/KILab/blob/master/bilder/LoginLogoutKD.PNG)
 
 
 ## Raumklima messen
