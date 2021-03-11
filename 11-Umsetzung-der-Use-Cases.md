@@ -144,7 +144,9 @@ Sonstiger Rechner:
   * Workflows zu Generierung der Vorhersage Daten.
 
 Hilfreiche und weiterführende Links:
-* Autostart auf dem Raspberry Pi: <>
+* Autostart auf dem Raspberry Pi: http://raspberry.tips/raspberrypi-einsteiger/raspberry-pi-autostart-von-skripten-und-programmen-einrichten
+
+* https://github.com/giaru/IoT
 
 
 
