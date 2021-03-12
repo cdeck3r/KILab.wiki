@@ -1,8 +1,3 @@
-###ToDo
-
--> Youtube Video einbetten 
-
-
 Das Prototyping umfasst die Erstellung dreier Software Prototypen. Die Prototypen werden in der Datenanalyse Software KNIME erstellt. Eine Integration von Hardwarekomponenten findet nicht statt. Die Entwicklung der Prototypen unterstützt dabei, einen kritischen Blick auf die ersten Anforderungen darzulegen, ein solides Konzept und schlussendlich ein funktionsfähiges System zu entwickeln. 
 
 Im Fokus des Prototypings liegen alle Use Cases, welche in _X Use Cases_ beschrieben wurden. Da einige Anwendungsfälle miteinander zusammenhängen und/oder nacheinander ablaufen, sind diese in KNIME zusammengeführt worden. 
@@ -16,8 +11,14 @@ Im Fokus des Prototypings liegen alle Use Cases, welche in _X Use Cases_ beschri
 Dieses KNIME-Projekt behandelt den Login beziehungsweise Logout der Besucher des KI Labs für die jeweiligen Bereiche. Per NFC Tag können sich die Besucher in die Bereiche einloggen und mit jedem Scan eines NFC Tags wird mithilfe von IFTTT eine neue Zeile in ein Google Spreadsheet eingefügt. Dieses Spreadsheet wird dann in eine CSV Datei umgewandelt und durch den CSV-Reader in den KNIME Workflow eingespeist. Die Daten werden gefiltert, sodass lediglich für die vorhersage relevante Spalten  verbleiben. Im Anschluss werden die Daten mit einem 80/20 Split aufgeteilt. Mit einem _Decision Tree Modell_ werden vorhersagen über die Anzahl der Besucher des KI Labs zu verschiedenen Zeitpunkten getroffen. Die Ergebnisse werden im Anschluss in eine CSV-Datei geschrieben und gespeichert.
 
 ## Use Case 2: Besucher zählen
-![BesucherZählerKnimeWorkflow](https://github.com/cdeck3r/KILab/blob/master/bilder/BesucherZählerKnimeWorkflow.PNG)
-Der Knime Workflow erstellt anhand der bisherigen Besucherzahlen eine Vorhersage für die nächsten Zeitblöcke. Im Workflow werden die erfassten Daten aus einer CSV-Datei gelesen. Die relevanten Daten werden herausgefiltert und in Zeichenketten umgewandelt. In dem Abschnitt _Partitioning_ werden mit zufälligen 70 % der Daten der _Naive Bayes Learner_ trainiert. Mit den restlichen 30 % werde die Ergebnisse im _Naive Bayes Predictor_ abgeglichen. Anschließend werden die Ergebnisse in einer CSV-Datei abgelegt und gespeichert.
+
+
+[![BesucherZählerKnimeWorkflow](https://github.com/cdeck3r/KILab/blob/master/bilder/BesucherZählerKnimeWorkflow.PNG)](https://youtu.be/0cJSWabIYgM)
+
+**Click to play**
+
+
+Der Knime Workflow erstellt anhand der bisherigen Besucherzahlen eine Vorhersage für die nächsten Zeitblöcke. Im Workflow werden die erfassten Daten aus einer CSV-Datei gelesen. Die relevanten Daten werden herausgefiltert und in Zeichenketten umgewandelt. In dem Abschnitt _Partitioning_ werden mit den zufälligen 70 % der Daten der _Naive Bayes Learner_ trainiert. Mit den restlichen 30 % werde die Ergebnisse im _Naive Bayes Predictor_ abgeglichen. Anschließend werden die Ergebnisse in einer CSV-Datei abgelegt und gespeichert.
 
 ## Use Case 5: Raumklima messen
 [![Willkommen im KI Lab](https://github.com/cdeck3r/KILab/blob/master/bilder/prototypKlima.png)](https://www.youtube.com/watch?v=6ps_x5fRRyM)
