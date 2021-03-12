@@ -13,7 +13,7 @@ Dieses KNIME-Projekt behandelt den Login beziehungsweise Logout der Besucher des
 ## Use Case 2: Besucher zählen
 
 
-[![BesucherZählerKnimeWorkflow](https://github.com/cdeck3r/KILab/blob/master/bilder/BesucherZählerKnimeWorkflow.PNG)](https://youtu.be/0cJSWabIYgM)
+[![BesucherZählerKnimeWorkflow](https://github.com/cdeck3r/KILab/blob/master/bilder/Youtube_Raumbelegung.PNG)](https://youtu.be/0cJSWabIYgM)
 
 **Click to play**
 
