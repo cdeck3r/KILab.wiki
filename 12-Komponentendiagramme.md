@@ -6,7 +6,7 @@ Beschreibung der technischen Komponenten mit der dazugehörigen Software.
 
 ## Pausenreminder aktivieren
 
-![Pausenreminder aktivieren KomponentenDiagramm](https://github.com/cdeck3r/KILab/blob/master/bilder/PausenreminderKD.PNG)
+![Pausenreminder aktivieren KomponentenDiagramm](https://github.com/cdeck3r/KILab/blob/master/bilder/PausenreminderKD.png)
 
 
 ## Raumklima messen
