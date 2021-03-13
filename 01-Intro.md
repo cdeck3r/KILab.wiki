@@ -1,4 +1,4 @@
-Das Jahresprojekt des Projekts KI Lab für Smart Office Spaces des Master-Studiengangs Digital Business Engineering am Herman Hollerith Zentrum in Böblingen stellt sich vor. 
+Das Jahresprojekt KI Lab für Smart Office Spaces des Masterstudiengangs Digital Business Engineering am Herman Hollerith Zentrum in Böblingen stellt sich vor. 
 
 [Projektsteckbrief](https://github.com/cdeck3r/KILab/blob/master/KILab_Kickoff.pdf)
 
@@ -14,7 +14,7 @@ Prof. Dr. Christian Decker, Christian.Decker@Reutlingen-University.DE
 
 
 # Hintergrund 
-Am Herman Hollerith Zentrum wird in Kooperation der Studierenden des Studiengangs Digital Business Engineering und der ZD.BB GmbH ein Labor für die Vorstellung und Entwicklung von KI-Anwendungen für KMU aufgebaut. Weitere Informationen zu den allgemeinen Hintergründen des KI-Labs sind unter https://www.zd-bb.de/ki-lab/ zu finden. Das Projektteam agierte insbesondere in der Working-Area und in der Meeting-Area des Labors (siehe [KI Lab: 3D Modell](https://github.com/cdeck3r/KILab/wiki/05-KILAB:--3D-Modell) ) und bearbeitete die Fragen: 
+Am Herman Hollerith Zentrum wird in Kooperation der Studierenden des Studiengangs Digital Business Engineering und der ZD.BB GmbH ein Labor für die Vorstellung und Entwicklung von KI-Anwendungen für KMU aufgebaut. Weitere Informationen zu den allgemeinen Hintergründen des KI Labs sind unter https://www.zd-bb.de/ki-lab/ zu finden. Das Projektteam agierte insbesondere in der Office-Area und in der Meeting-Area des Labors (siehe [KI Lab: 3D Modell](https://github.com/cdeck3r/KILab/wiki/05-KILAB:--3D-Modell) ) und bearbeitete folgende Fragen: 
 * Was ist KI und wie kann sie in einem KMU bestmöglich eingesetzt werden? 
 * Wie kann KI im Kontext von Smart Office Spaces erfasst, abgeleitet, eingesetzt und vernetzt werden? 
  
@@ -23,7 +23,7 @@ Am Herman Hollerith Zentrum wird in Kooperation der Studierenden des Studiengang
 
 
 ### Mensch-Umwelt-Beziehung
-Die  Mensch-Umwelt-Beziehung  ist  ein  wesentlicher  Bestandteil  der  Architekturpsychologie.  Das Erleben  von  menschengemachten  Umwelten  gestaltet  sich  facettenreich  und  umfasst  zum  Beispiel Empfindungen,   Wahrnehmungen,  Kognitionen   und   Emotionen.  Das   Erleben   ist   nicht   nur  eine bewusste psychische Reaktion auf bestimmte Architektur, sondern beinhaltet auch teilbewusste oder unbewusste  Vorgänge  biologischer  und  sozialer  Prozesse. Um  bauliche  Entwürfe  und  Lösungen  für gebaute  Umwelten  zu  gestalten,  benötigt  man  eine  auf  ein  theoretisches  Konzept  begründete Vorstellung, warum ein Entwurf gut ist oder die eine Lösung passt(vgl. Flade et al. 2008; Richter 2008).
+Die  Mensch-Umwelt-Beziehung  ist  ein  wesentlicher  Bestandteil  der  Architekturpsychologie.  Das Erleben  von  menschengemachten  Umwelten  gestaltet  sich  facettenreich  und  umfasst  zum  Beispiel Empfindungen,   Wahrnehmungen,  Kognitionen   und   Emotionen.  Das   Erleben   ist   nicht   nur  eine bewusste psychische Reaktion auf bestimmte Architektur, sondern beinhaltet auch teilbewusste oder unbewusste  Vorgänge  biologischer  und  sozialer  Prozesse. Um  bauliche  Entwürfe  und  Lösungen  für gebaute  Umwelten  zu  gestalten,  benötigt  man  eine  auf  ein  theoretisches  Konzept  begründete Vorstellung, warum ein Entwurf gut ist oder eine bestimmte Lösung passt (vgl. Flade et al. 2008; Richter 2008).
 
 ![](https://github.com/cdeck3r/KILab/blob/master/bilder/Grundmodell%20Mensch-Umwelt-Beziehung.png)
 
@@ -34,10 +34,10 @@ Einen erfolgreich gestalteten Arbeitsplatz erkennt man an einer guten Arbeitslei
 
 ![](https://github.com/cdeck3r/KILab/blob/master/bilder/Stress-Modell.png)
 
-Um das Mensch-Arbeitswelt-Modells des KI Lab zu optimieren sind folgende Problemstellung für relevant: 
+Um das Mensch-Arbeitswelt-Modell des KI Labs zu optimieren sind folgende Problemstellung relevant: 
 
-* Längere Abwesenheiten: Platz besetzt und dann wird dort jedoch nicht gearbeitet. Wie wird das festgestellt? Oder anders ausgedrückt, wie wird ein Platz wieder als frei erkannt?
-* Von welchen Datensätzen muss „gelernt“ (ML) werden? Müssen die Lernalgorithmen min der Zeit angepasst werden (bspw. auf bestimmte Personengruppen oder Arbeitsthemen)?
+* Längere Abwesenheiten: Platz besetzt, doch es wird dort nicht gearbeitet. Wie wird das festgestellt? Oder anders ausgedrückt, wie wird ein Platz wieder als frei erkannt?
+* Von welchen Datensätzen muss „gelernt“ (ML) werden? Müssen die Lernalgorithmen mit der Zeit angepasst werden (bspw. auf bestimmte Personengruppen oder Arbeitsthemen)?
 * Gibt es Daten, die zusätzlich zu den Sensordaten (bspw. Smartphone) zur Genauigkeit oder Individualisierung der „statischen Sensoren“ beitragen können?
 * Predictive Themen – inwiefern lassen sich mit Sensordaten vorhersagen, ob Meetings überzogen werden oder nicht?
 
