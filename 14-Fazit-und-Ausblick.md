@@ -1,5 +1,3 @@
-# Diskussion
-
 # Fazit
 Das KI Lab befindet sich hinsichtlich Prognosen mithilfe von erfassten Daten noch in einer Konzeptionsphase. Die aktuellen Verhältnisse haben zur Folge, dass wenige bis keine Besucher das KI Lab aufsuchen. Aus diesem Grund gibt es keine Möglichkeit keine realen Daten zu erfassen. Ohne reale Daten fällt es schwer, treffende Vorhersagen zu treffen, da sich die Prognosen mit künstlichen Daten vermutlich stark von den Vorhersagen unter Verwendung von Echtdaten unterscheiden würden.
 
