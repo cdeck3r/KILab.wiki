@@ -1,5 +1,7 @@
 Das Jahresprojekt KI Lab für Smart Office Spaces des Masterstudiengangs Digital Business Engineering am Herman Hollerith Zentrum in Böblingen stellt sich vor. 
 
+Im Kontext der Domäne Smart Office Spaces ist die Erfassung von (informellen) Aktivitäten zur Erkennung und Ableitung von Routinen für die Automatisierung ein zentrales Thema. Hierbei stellt die Vernetzung mit KI Services einen relevanten Aspekt dar.
+
 [Projektsteckbrief](https://github.com/cdeck3r/KILab/blob/master/KILab_Kickoff.pdf)
 
 # Betreuer
@@ -14,12 +16,10 @@ Prof. Dr. Christian Decker, Christian.Decker@Reutlingen-University.DE
 
 
 # Hintergrund 
-Am Herman Hollerith Zentrum wird in Kooperation der Studierenden des Studiengangs Digital Business Engineering und der ZD.BB GmbH ein Labor für die Vorstellung und Entwicklung von KI-Anwendungen für KMU aufgebaut. Weitere Informationen zu den allgemeinen Hintergründen des KI Labs sind unter https://www.zd-bb.de/ki-lab/ zu finden. Das Projektteam agierte insbesondere in der Office-Area und in der Meeting-Area des Labors (siehe [KI Lab: 3D Modell](https://github.com/cdeck3r/KILab/wiki/05-KILAB:--3D-Modell) ) und bearbeitete folgende Fragen: 
-* Was ist KI und wie kann sie in einem KMU bestmöglich eingesetzt werden? 
-* Wie kann KI im Kontext von Smart Office Spaces erfasst, abgeleitet, eingesetzt und vernetzt werden? 
+Am Herman Hollerith Zentrum wird in Kooperation der Studierenden des Studiengangs Digital Business Engineering und der ZD.BB GmbH ein Labor für die Vorstellung und Entwicklung von KI-Anwendungen für KMU aufgebaut. Weitere Informationen zu den allgemeinen Hintergründen des KI Labs sind unter https://www.zd-bb.de/ki-lab/ zu finden. Das Projektteam agierte insbesondere in der Office-Area und in der Meeting-Area des Labors (siehe [KI Lab: 3D Modell](https://github.com/cdeck3r/KILab/wiki/05-KILAB:--3D-Modell) ).
  
 
-# Problemstellung & Zielsetzung
+# Problemstellung 
 
 
 ### Mensch-Umwelt-Beziehung
@@ -44,6 +44,16 @@ Um das Mensch-Arbeitswelt-Modell des KI Labs zu optimieren sind folgende Problem
 
 
 [Projektsteckbrief](https://github.com/cdeck3r/KILab/blob/master/KILab_Kickoff.pdf)
+
+# Zielsetzung
+Die Zielsetzung des Gesamtprojekts ist es einen Experimentierraum für KI Anwendungen zur Verfügung zu stellen.
+
+
+# Forschungsfragen
+Aus der oben genannten Zielsetzung ließen sich nach einer ersten Recherche ([Rechercheergebnisse](https://github.com/cdeck3r/KILab/blob/master/Rechercheergebnisse.pdf)) die folgenden drei Zielstellungen ableiten:
+* Was ist KI und wie kann sie in einem KMU bestmöglich eingesetzt werden? 
+* Wie kann KI im Kontext von Smart Office Spaces erfasst, abgeleitet, eingesetzt und vernetzt werden?
+* Wie kann eine konkrete Umsetzung der Use Cases vorgenommen werden?
 
 
 ***
