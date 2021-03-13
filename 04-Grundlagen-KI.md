@@ -18,8 +18,6 @@ Kognition beschreibt den Zusammenschluss aller mentalen Vorgänge und Wahrnehmun
 ([1] Werner Stangel 2019)
 
 
-_Übertragung auf KI-Lab:_ ToDo
-
 **Sensomotorische Intelligenz**
 
 Unter Sensormotorik wird die Interaktion von sensorischen und motorischen Einsätzen verstanden.
@@ -51,7 +49,6 @@ Was heutzutage nicht auf Maschinen übertragbar ist, ist die menschliche Fähigk
 
 Soziale Intelligenz ist die Fähigkeit, in einem sozialen Umfeld situationsgerecht und angemessen zu agieren. 
 
-_Übertragung auf KI-Lab:_ ToDo
 
 # Geschichtliche Entwicklung & Verbreitung der Künstlichen Intelligenz
 
