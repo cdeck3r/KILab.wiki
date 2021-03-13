@@ -1,4 +1,6 @@
-Beschreibung der technischen Komponenten mit der dazugehörigen Software. 
+Das UML Komponentendiagramm dient zur Darstellung der Beziehungen und Struktur der Komponenten in einem System. 
+Hierbei sind Komponenten modulare Teile eines Systems, welche unabhängig sind, sie sind in sichgeschlossen und kapseln komplexe Strukturen. Einzelne Komponenten könnten bei Bedarf durch äquivalente Komponenten ausgetauscht werden. Sie sind in sichgeschlossen und kapseln beliebig komplexe Strukturen
+Beziehungen und Abhängigkeiten in einer Software-Architektur werden durch Schnittstellen realisiert. Komponenten können eigene Schnittstellen zur Verfügung stellen sowie Schnittstellen anderer Komponenten Beanspruchen.
 
 ## Login & Logout durchführen 
 
