@@ -116,6 +116,10 @@ Diese Webhook URL verändert per IFTT die Farbe einer im Labor verbauten Philips
 
 Eine leichte Datenextrahierung ist ebenfalls über das Dashboard in CSV-Format möglich. 
 
+### Erzeugte Daten
+
+Bisher hat die Enivromental Station einige Daten erzeugt, der Heizalgorithmus des Raumes ist deutlich durch Temperatur- und Luftfeutchtigkeitskurven zu erkennen. Aufgrund der niedrigen Frequentierung des Raumes durch die COVID-19 Pandemie haben sich noch keine Relationen zwischen Besuchern und Veränderung der Luftqualität aufzeigen lassen.  
+
 ### Ausblick 
 
 Den zur Verfügung stehenden Daten können eine Vielzahl an Möglichen Anwendungen aus dem Bereich Maschine Learning zugeschrieben werden. Es können Unterschiedlichste Szenarien untersucht werden z.B. wie sich die Luftqualität verändert wenn eine bestimmte Anzahl von Leuten in einer bestimmten Zeitspanne im Raum ist. 
