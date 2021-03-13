@@ -1,5 +1,5 @@
 Referenzierend auf die zu Projektbeginn festgelegten Forschungsfragen:
-* Was ist KI und wie kann sie in einem KMU bestmöglich eingesetzt werden?**
+* Was ist KI und wie kann sie in einem KMU bestmöglich eingesetzt werden?
 * Wie kann KI im Kontext von Smart Office Spaces erfasst, abgeleitet, eingesetzt und vernetzt werden?
 * Wie kann eine konkrete Umsetzung der Use Cases vorgenommen werden?
 
