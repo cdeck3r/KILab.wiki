@@ -1,25 +1,25 @@
 Zur Umsetzung im KI Lab wurden sechs Use Cases spezifiziert, welche nachfolgend beschrieben werden. 
 
-Nachfolgend im Intro Video wird eine High Level View der Use Cases, basierend auf erstellten Scenes, gegeben. 
+Im folgenden Intro Video wird eine High Level View der Use Cases, basierend auf erstellten Scenes, gezeigt. 
 
 ## Intro Video 
 [![Watch the video](https://github.com/cdeck3r/KILab/blob/master/bilder/UseCaseClip.png)](https://www.youtube.com/watch?v=-Z7fsvrbScs&feature=youtu.be)
 
 
 ## Use Case Diagramm
-Das nachfolgende Use Case Diagram gibt einen Überblick der im KI Lab umzusetzenden Use Cases:
+Das nachfolgende Use Case Diagramm gibt einen Überblick der im KI Lab umzusetzenden Use Cases:
 
 ![Use Case](https://github.com/cdeck3r/KILab/blob/master/UseCase/Uebersicht.png)
 
 ## Use Cases
 
-Die Use Cases bilden eine typischen Arbeitstag im KI Lab ab. Die Use Cases können wie folgt prozessorientiert abgebildet werden:  
+Die Use Cases bilden einen typischen Arbeitstag im KI Lab ab. Die Use Cases können wie folgt prozessorientiert abgebildet werden:  
 
 ![Prozess Use Case](https://github.com/cdeck3r/KILab/blob/master/bilder/ProzessUseCase.png)
 
 
 ### Use Case 1: Login vornehmen
-Der Login dient zur Bereichsbelegungserfassung im KI Lab. Die Daten werden mit Use Case 2 zusammen einen genauen Wert über die Frequentierung der Raumbereiche pro bestimmten Zeitraum angeben. 
+Der Login dient zur Bereichsbelegungserfassung im KI Lab. Die Daten werden mit Use Case 2 zusammen einen genauen Wert über die Frequentierung der Raumbereiche für einen bestimmten Zeitraum angeben. 
 Vorhersagen sind damit möglich, primär zu Vorhersage der Dauer von Meetings.
 
 ![Use Case 1 Beschreibung](https://github.com/cdeck3r/KILab/blob/master/UseCase/UC1_LoginVornehmen.png)
@@ -50,7 +50,7 @@ Dient dazu nach einer vorgegebenen Zeit, personalisiert daran zu erinnern, eine 
 ![Use Case 4](https://github.com/cdeck3r/KILab/blob/master/UseCase/UseCase4.png)
 
 ### Use Case 5: Raumklima messen
-Das Raumklima wird kontrolliert. Ein Sensor misst die Raumfeuchtigkeit & -temperatur. Ab einem bestimmten Grenzwert leuchtet eine Lampe auf, dass wieder einmal gelüftet werden sollte. Es wird hierbei zwischen "Raumfeuchte zu hoch" und "Raumfeuchte zu niedrig" unterschieden.
+Das Raumklima wird kontrolliert. Ein Sensor misst die Raumfeuchtigkeit & -temperatur. Ab einem bestimmten Grenzwert leuchtet eine Lampe auf, dass der Raum gelüftet werden sollte. Es wird hierbei zwischen "Raumfeuchte zu hoch" und "Raumfeuchte zu niedrig" unterschieden.
 
 ![Use Case 5 Beschreibung](https://github.com/cdeck3r/KILab/blob/master/UseCase/UC5_RaumklimaMessen.png)
 
@@ -58,8 +58,8 @@ Das Raumklima wird kontrolliert. Ein Sensor misst die Raumfeuchtigkeit & -temper
 ![Use Case 5](https://github.com/cdeck3r/KILab/blob/master/UseCase/UseCase5.png)
 
 ### Use Case 6: Logout durchführen
-Logout als Bereichsbelegungserfassung im KI Lab. Die Daten werden mit Use Case 2 zusammen einen genauen Wert über die Frequentierung der Raumbereiche pro bestimmten Zeitraum angeben. 
-Vorhersagen sind damit möglich, primär zu Dauer von Meetings.
+Logout als Bereichsbelegungserfassung im KI Lab. Die Daten werden mit Use Case 2 zusammen einen genauen Wert über die Frequentierung der Raumbereiche für einen bestimmten Zeitraum angeben. 
+Vorhersagen sind damit möglich, primär zur Dauer von Meetings.
 
 ![Use Case 6 Beschreibung](https://github.com/cdeck3r/KILab/blob/master/UseCase/UC6_LogoutVornehmen.png)
 
