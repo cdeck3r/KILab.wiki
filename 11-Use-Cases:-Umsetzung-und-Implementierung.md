@@ -183,4 +183,4 @@ Des Weiteren kann die Vorhersage weiter optimiert werden. Beispielweise mit weit
 
 Die aktuelle Webanwendung zeigt die vorhersage für den heutigen Tag an. Dies kann erweitert werden mit der Vorhersage für die nächsten Tage oder Wochen.
 
-Zuletzt kann den Webserver öffentlich gestellt werden und auch in eine bereits veröffentlichte Webseite integriert werden.
+Zuletzt kann der Webserver öffentlich gestellt werden und auch in eine bereits veröffentlichte Webseite integriert werden.
