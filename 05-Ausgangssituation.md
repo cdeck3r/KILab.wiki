@@ -5,7 +5,7 @@ Aus der gegebenen Problemstellung ([Quelle](https://github.com/cdeck3r/KILab/blo
 * Wie werden längere Abwesenheiten an einem Arbeitsplatz erfasst?
 * Von welchen Datensätzen muss „gelernt“ (ML) werden?
 * Wie müssen die Lernalgorithmen strukturiert sein?
-* Gibt es Daten, welche zusätzlich zu den erfassten Sensordaten zur Genauigkeit oder Individualisierung der „statischen Sensoren“ beitragen können.
+* Gibt es Daten, welche zusätzlich zu den erfassten Sensordaten zur Genauigkeit oder Individualisierung der „statischen Sensoren“ beitragen können?
 * Inwiefern lassen sich Vorhersagen treffen?
 
 # Zielsetzung
