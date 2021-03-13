@@ -12,7 +12,7 @@ Aus der gegebenen Problemstellung ([Quelle](https://github.com/cdeck3r/KILab/blo
 Die Zielsetzung des Gesamtprojekts ist es einen **Experimentierraum für KI Anwendungen** zur Verfügung zu stellen. 
 
 # Forschungsfragen
-Aus der oben genannten Zielsetzung ließen sich nach einer ersten Recherche (siehe: https://github.com/cdeck3r/KILab/blob/master/Rechercheergebnisse.pdf ) die folgenden drei Forschungsfragen ableiten:
+Aus der oben genannten Zielsetzung ließen sich nach einer ersten Recherche ([Rechercheergebnisse](https://github.com/cdeck3r/KILab/blob/master/Rechercheergebnisse.pdf) ) die folgenden drei Forschungsfragen ableiten:
 * Was ist KI und wie kann sie in einem KMU bestmöglich eingesetzt werden? 
 * Wie kann KI im Kontext von Smart Office Spaces erfasst, abgeleitet, eingesetzt und vernetzt werden?
 * Wie kann eine konkrete Umsetzung der Use Cases vorgenommen werden?
