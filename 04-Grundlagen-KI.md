@@ -28,7 +28,7 @@ _Übertragung auf KI-Lab:_
 
 Vergleichen wir einzelne Sinnesorgane mit den heutigen Möglichkeiten, wird deutlich, dass die heutige Technik in vielen sensorischen Bereichen überlegen ist:
 
-* Sehen: Kameras sind dem menschlichen Auge in Auflösung und Blickweite überlegen, auch Erfassungen im Infrarot und UV-Bereich sind, im Gegensatz zum menschlichen Auge, unter Verwendung von Kameras möglich.
+* Sehen: Kameras sind dem menschlichen Auge in Auflösung und Blickweite überlegen. Auch Erfassungen im Infrarot und UV-Bereich sind, im Gegensatz zum menschlichen Auge, unter Verwendung von Kameras möglich.
 
 * Hören: Mikrofone können wesentlich geringere Lautstärken und größere Frequenzbereiche als das menschliche Ohr erfassen.
 
@@ -77,7 +77,7 @@ Eine einheitlich klar voneinander abgegrenzte Klassifizierung der KI gestaltet s
 
 **Unterscheidung Schwache und Starke KI**
 
-Um eine Unterscheidung der Künstlichen Intelligenz in schwache und starke Intelligenz vorzunehmen, eignet sich der in Unterteilung Menschlicher Intelligenz gewählte Ansatz gut. So beschäftigt sich die schwache Intelligenz in der Regel mit konkreten Anwendungsproblemen, die sich meist auf die Unterstützung einer „Kategorie“ von Intelligenz beschränkt. Also eine Imitation von intelligentem Verhalten ohne bewusstseinsähnliches Verhalten. Wobei die Starke KI sich mit der Anwendung aller einzeln beschriebenen Intelligenzen und dem daraus resultierenden Verhalten in Form von Nachdenken und Problemlösung, sprich der „Generellen Intelligenz“ inklusive eines Bewusstseins beschäftigt. 
+Um eine Unterscheidung der Künstlichen Intelligenz in schwache und starke KI vorzunehmen, eignet sich ebenfalls der Ansatz von Wolfgang Wahlster aus dem Kapitel "Unterteilung Menschlicher Intelligenz und Übertragung auf KI-Lab". So beschäftigt sich die Schwache KI in der Regel mit konkreten Anwendungsproblemen, die sich meist auf die Unterstützung einer „Kategorie“ von Intelligenz beschränkt. Also eine Imitation von intelligentem Verhalten ohne bewusstseinsähnliches Verhalten. Wobei sich die Starke KI mit der Anwendung aller einzeln beschriebenen Intelligenzen und dem daraus resultierenden Verhalten in Form von Nachdenken und Problemlösung, sprich der Generellen KI inklusive eines Bewusstseins beschäftigt. 
 
 ([5] Stefan Nordhausen 2017)
 
@@ -106,11 +106,11 @@ zugeschrieben werden können.
 
 **Gruppierung in Symbolischer und Subsymbolischer KI**
 
-Auch wenn heutzutage die strenge Unterscheidung von Symbolischer und Subsymbolischer KI durch Verschmelzung verschiedener Methoden obsolet ist, ist es aus geschichtlicher Sicht sinnvoll, um die Entwicklung und den Fortschritt zu verstehen.
+Auch wenn heutzutage die strenge Unterscheidung von Symbolischer und Subsymbolischer Intelligenz durch Verschmelzung verschiedener Methoden obsolet ist, ist es aus geschichtlicher Sicht sinnvoll, um die Entwicklung und den Fortschritt zu verstehen.
 
 _Symbolische KI:_
 
-Unter Symbolische KI werden Systeme verstanden, die mit Algorithmen und Methoden arbeiten, die auf einer für den Menschen verständlichen Symbolsprache basieren. Grundlage hierfür ist lediglich die Simulation von beobachtetem intelligenten Verhalten. Eigene Denkprozesse sind nicht angestrebt.
+Unter Symbolischer Intelligenz werden Systeme verstanden, die mit Algorithmen und Methoden arbeiten, die auf einer für den Menschen verständlichen Symbolsprache basieren. Grundlage hierfür ist lediglich die Simulation von beobachtetem intelligenten Verhalten. Eigene Denkprozesse sind nicht angestrebt.
 
 ([4] Gentsch 2018, S. 31)
 
@@ -119,7 +119,7 @@ Beispiel:
 
 _Subsymbolische KI:_
 
-Im Gegensatz zur Symbolischen KI versucht man in der Subsymbolischen KI, unter die auch die neuronale KI fällt, mithilfe von artifiziellen neuronalen Netzwerken Strukturen zu erschaffen, die intelligentes Verhalten mit biologieinspirierten Informationsverarbeitungsmechanismen lernen. Deren Vorgänge sind für den Menschen nicht gänzlich nachvollziehbar.
+Im Gegensatz zur Symbolischen Intelligenz versucht man in der Subsymbolischen KI, unter die auch die neuronale KI fällt, mithilfe von artifiziellen neuronalen Netzwerken Strukturen zu erschaffen, die intelligentes Verhalten mit biologieinspirierten Informationsverarbeitungsmechanismen lernen. Deren Vorgänge sind für den Menschen nicht gänzlich nachvollziehbar.
 
 Beispiele:
 * Künstliche Neuronale Netze
@@ -136,7 +136,7 @@ Die Simulationsmethode orientiert sich so nah wie möglich an den tatsächlichen
 
 ![](https://github.com/AlessioDalCero/-new/blob/master/Bildschirmfoto%202020-07-19%20um%2017.05.03.png?raw=true)
 
-Abschließend zur Klassifizierung der KI ist in der obigen Abbildung ein anschauliches Beispiel, dass die Künstliche Intelligenz als Bezugspunkt für die verschiedensten Wissenschaften dient und eine Aufteilung in Methoden und Anwendungen, sowie dessen Beziehungen untereinander zeigt. Auch kann man deutlich sehen, dass eine allgemeine Künstliche Intelligenz nicht existiert.
+Abschließend zur Klassifizierung der KI befindet sich ist in der obigen Abbildung ein anschauliches Beispiel, dass die Künstliche Intelligenz als Bezugspunkt für die verschiedensten Wissenschaften dient und eine Aufteilung in Methoden und Anwendungen, sowie dessen Beziehungen untereinander aufzeigt. Auch deutlich wird, dass eine allgemeine Künstliche Intelligenz nicht existiert.
 
 
 # Anwendung der KI
