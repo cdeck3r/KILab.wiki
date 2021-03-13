@@ -1,4 +1,4 @@
-Im Kontext der Domäne Smart Office Spaces ist die Erfassung von (informellen) Aktivitäten zur Erkennung und Ableitung von Routinen für die Automatisierung ein zentrales Thema. Hierbei stellt die Vernetzung mit KI Services einen relevante Relevanten Aspekt dar.
+Im Kontext der Domäne Smart Office Spaces ist die Erfassung von (informellen) Aktivitäten zur Erkennung und Ableitung von Routinen für die Automatisierung ein zentrales Thema. Hierbei stellt die Vernetzung mit KI Services einen relevanten Aspekt dar.
 
 # Problemstellung und Ausgangsbetrachtung
 Aus der gegebenen Problemstellung ([Quelle](https://github.com/cdeck3r/KILab/blob/master/KILab_Kickoff.pdf)) ergaben sich für die Ausgangsbetrachtung des Projektes folgende Fragestellungen:
