@@ -46,7 +46,18 @@ Um das Mensch-Arbeitswelt-Modell des KI Labs zu optimieren sind folgende Problem
 [Projektsteckbrief](https://github.com/cdeck3r/KILab/blob/master/KILab_Kickoff.pdf)
 
 ## Zielsetzung
-Die Zielsetzung des Gesamtprojekts ist es einen Experimentierraum für KI Anwendungen zur Verfügung zu stellen.
+**Die Zielsetzung des Gesamtprojekts ist es einen Experimentierraum für KI Anwendungen zur Verfügung zu stellen.**
+
+Aus der Zielsetzung des Gesamtprojekts lassen sich Zielsetzungen für Projektphase 1 und Projektphase 2 ableiten.
+
+### Zielsetzung: Projektphase 1
+* Systematisches Erkunden der Domäne Smart Office Spaces​
+* Verständnis und Vorstellung verschiedener Anwendungen ermöglichen von KI im Büroumfeld
+
+### Zielsetzung: Projektphase 2
+* Finalisierung des KI Lab Aufbaus
+* Implementieren der Use Cases aus Projekt1
+* Dokumentation von Projekt 2 
 
 
 ## Forschungsfragen
