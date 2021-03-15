@@ -137,11 +137,11 @@ Ferner gibt es sehr interessante mögliche Anwendungen. Der Gassensor kann flüc
 <img src="https://github.com/cdeck3r/KILab/blob/master/bilder/Raumbelegung_Architektur.PNG" width="850">
 
 ###
-Der Raspberry Pi ist mit dem KI Lab Netzwerk verbunden. Am Raspberry Pi ist eine Kamera und ein Google Coral (TPU = Tensor Processing Unit) zu Inferenzbeschleunigung angeschlossen.
+Der Raspberry Pi ist mit dem KI Lab Netzwerk verbunden. Am Raspberry Pi ist eine Kamera und ein Google Coral (TPU = Tensor Processing Unit) zu Inferenz Beschleunigung angeschlossen.
 
 Auf dem Raspberry Pi werden TensorFlow Lite und OpenCV installiert. TensorFlow Lite ist ein Open-Source Deep Learning Framework, wohingegen der OpenCV eine freie Programmbibliothek mit Algorithmen zum maschinellen Sehen bildet. Mithilfe von TensorFlow Lite und OpenCV ist die Personenerkennung über die Webcam möglich. Mit einem selbstgeschriebenen Programm wird die Anzahl der erkannten Personen in eine Datei als Zahl ausgegeben. Diese Zahl kann dann mittels Python Flask abgefragt werden. Flask ist ein Mikroframework, mit dem sich Web-Apps als Python-Programme aufsetzen lassen.
 
-Mit der Anwendung „KILAB Webserver“ wird das Prediction Diagram bereitgestellt. Dabei liest die Anwendung aus einer manuell bereitgestellten Exceldatei die Vorhersagen für den heutigen Tag aus. Mit dem Pygal Framework wird anschließend ein Diagramm erzeugt und in die KILAB Webanwendung integriert.
+Mit der Anwendung „KILAB Webserver“ wird das Prediction Diagramm bereitgestellt. Dabei liest die Anwendung aus einer manuell bereitgestellten Exceldatei die Vorhersagen für den heutigen Tag aus. Mit dem Pygal Framework wird anschließend ein Diagramm erzeugt und in die KILAB Webanwendung integriert.
 
 Übersicht Softwarekomponenten
 
@@ -178,10 +178,10 @@ Diagramm Beispiel:
 
 ### Ausblick
 
-Der Use Case hat ein großes Automatisierungspotenzial. Dies beginnt mit der Datenerfassung der aktuellen Personenanzahl im KILAB. Zu Abfrage der aktuellen Besucheranzahl besteht bereits ein Beispiel Knime-Worfklow. Dieser kann erweitert und mittels eines Scripts in regelmäßigen Abständen abgerufen werden. Die Prediction-Workflows lassen sich auch auf dieser Weise automatisieren. Eine automatisierte Übertragung der Vorhersagedaten auf den Rasberry Pi ist auch denkbar.
+Der Use Case hat ein großes Automatisierungspotenzial. Dies beginnt mit der Datenerfassung der aktuellen Personenanzahl im KILAB. Zu Abfrage der aktuellen Besucheranzahl besteht bereits ein Beispiel Knime Workflow. Dieser kann erweitert und mittels eines Scripts in regelmäßigen Abständen abgerufen werden. Die Prediction Workflows lassen sich auch auf dieser Weise automatisieren. Eine automatisierte Übertragung der Prediction Datei auf den Raspberry Pi ist auch denkbar.
 
 Des Weiteren kann die Vorhersage weiter optimiert werden. Beispielweise mit weiteren Parameter oder durch das Anpassen des Naive Bayes Learner.
 
-Die aktuelle Webanwendung zeigt die vorhersage für den heutigen Tag an. Dies kann erweitert werden mit der Vorhersage für die nächsten Tage oder Wochen.
+Die aktuelle Webanwendung zeigt, die vorhersage für den heutigen Tag an. Dies kann erweitert werden mit der Vorhersage für die nächsten Tage oder Wochen.
 
 Zuletzt kann der Webserver öffentlich gestellt werden und auch in eine bereits veröffentlichte Webseite integriert werden.
