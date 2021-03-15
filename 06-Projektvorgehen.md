@@ -87,6 +87,6 @@ Dementsprechend enthält die Präsentation einen kurzen Überblick der Fragestel
 
 ### Lessons Learned
 * Hypothesenprüfung: Zu Beginn der Projektphase 1 aufgestellt Hypothesen wurden zu Beginn der Projektphase 2 überarbeitet 
--> *Regelmäßige Hypothesenprüfung: Iteratives Prüfen aufgestellter Hypothesen führt zu einer besseren Ergebnisqualität.*​
+-> **Regelmäßige Hypothesenprüfung: Iteratives Prüfen aufgestellter Hypothesen führt zu einer besseren Ergebnisqualität.**​
 
 
