@@ -86,7 +86,7 @@ Dementsprechend enthält die Präsentation einen kurzen Überblick der Fragestel
 * Regelmäßige Treffen führten zu einer engen Abstimmung innerhalb des Teams
 
 ### Lessons Learned
-* Hypothesenprüfung: Zu Beginn der Projektphase 1 aufgestellt Hypothesen wurden zu Beginn der Projektphase 2 überarbeitet 
--> **Regelmäßige Hypothesenprüfung: Iteratives Prüfen aufgestellter Hypothesen führt zu einer besseren Ergebnisqualität.**​
+* Hypothesenprüfung: Zu Beginn der Projektphase 1 aufgestellt Hypothesen wurden zu Beginn der Projektphase 2 überarbeitet <br/>
+  **-> Regelmäßige Hypothesenprüfung: Iteratives Prüfen aufgestellter Hypothesen führt zu einer besseren Ergebnisqualität.**
 
 
