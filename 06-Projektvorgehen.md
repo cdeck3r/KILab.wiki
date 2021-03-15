@@ -76,7 +76,9 @@ Dementsprechend enthält die Präsentation einen kurzen Überblick der Fragestel
 
 ### Hürden
 * Verteiltes Arbeiten stellte in Projektphase 2 eine sehr große Hürde dar, denn die Implementation vor Ort hätte praxisnäher stattfinden sollen.
-* Das Fehlen der Testdaten führte dazu, dass die Use Cases auf Basis von Dummydaten getestet werden mussten.
+* Das Fehlen der Testdaten führte dazu, dass die Use Cases auf Basis von synthetische Daten getestet werden mussten.
+
+
 
 ### Well Done
 * Harmonische Teamarbeit ​(gute gegenseitige Unterstützung, keine Streitigkeiten, stehts alle Teammitglieder auf dem selben Stand, alle Teammitglieder waren in jeden Arbeitsschritt eingebunden -> guter Lerneffekt)
