@@ -54,10 +54,10 @@ Der aktuelle Stand des Use Cases verwendet einen lokalen Server mit einer lokale
 Falls der Use Case verändert werden soll, reicht es den Code geringfügig anzupassen. Die Push-Benachrichtigung kann in der Datei _root.js_ angepasst werden, indem dort die Funktion _pushnotif_ umgeschrieben wird. Die Dauer des Pausentimers kann in den jeweiligen HTML-Seiten angepasst werden.
 
 # Raumklima messen - Die Environmental Station
-Unsere Enviromental Station misst neben Raumtemperatur, Luftfeuchtigkeit, barometrischen Druck und dieLuftqualität. 
+Unsere Enviromental Station misst Raumtemperatur, Luftfeuchtigkeit, barometrischer Druck sowie Luftqualität. 
 Dazu wird folgendes benötigt: 
 
-Hardware Komponenten: 
+Hardwarekomponenten: 
 
 * Raspberry PI 4
 * BME680 Shuttle Board
@@ -66,8 +66,8 @@ Hardware Komponenten:
 Als erster wird die Sensorplatine, wie folgt an die GPIO-Stiftleiste (General Purpose Input/Output) des Raspberry Pi angeschlossen.
 ![](https://github.com/cdeck3r/KILab/blob/master/bilder/PI%20-%20BME680.png)
 
-Der BME680-Sensor kommuniziert mit dem Raspberry Pi über einen Bus namens I2C (eye-squared-see), der 
-ein serieller Kommunikationsbus ist, der 2 Drähte benötigt. Diese beiden Kommunikationsdrähte werden 
+Der BME680-Sensor kommuniziert mit dem Raspberry Pi über einen Bus namens I2C (eye-squared-see), hbei dem es sich um einen 
+ein seriellen Kommunikationsbus handelt, welcher zwei Drähte benötigt. Diese beiden Kommunikationsdrähte werden 
 als serieller Takt (SCK) und serielle Daten (SDA) bezeichnet. Zusätzlich 
 zu den beiden Kommunikationsdrähten müssen wir den Sensor auch mit Strom (3,3 V, oder 3V3) und Masse versorgen.
 ![](https://github.com/cdeck3r/KILab/blob/master/bilder/Environmental%20Station.jpg)
@@ -83,48 +83,49 @@ Als Erstes müssen Sie ein balenaCloud-Konto einrichten, d. h. Sie müssen sich 
 ![](https://assets.balena.io/blog-common/2018_balenaDash/download_image.gif)
 
 Im Anschluss wird das Image auf die SD Karte des Raspberrys geflasht.
-Nach Start des Rasberrys müsste er im Dashboard der Balena Cloud erscheinen. 
+Nach Start des Raspberrys müsste er im Dashboard der Balena Cloud erscheinen. 
 
 ![](https://www.balena.io/blog/content/images/2018/11/image18.png)
 
 
-Nach dem man die Applikation Balena Sense hinzugefügt hat, laufen folgende Services auf dem Raspberry:
+Nachdem man die Applikation Balena Sense hinzugefügt hat, laufen folgende Services auf dem Raspberry:
 
 ![](https://github.com/cdeck3r/KILab/blob/master/bilder/Services.png)
 
-Funktionsweise: 
+### Funktionsweise
+
 Dieses Projekt hat 5 Hauptkomponenten, die in 5 Dienste aufgeteilt sind. Dies sind die Namen der Dienste, die Sie auf Ihrem balenaCloud-Dashboard sehen werden:
 
 * InfluxDB - Eine Datenbank, die für die Speicherung von Sensormesswerten verwendet wird.
 * Sensor - Die Python-Bibliothek und der Code, um auf den Sensor zuzugreifen, Messwerte zu erfassen und sie in der Datenbank zu speichern
 * Grafana - Wird für die Erstellung eines Dashboards mit Graphen und Berichten verwendet
-* MQTT - Mit dem man die Möglichkeit hat die Daten nicht nur in die Datenbank zu schreiben, sondern sie als Schnittstelle für andere Anwendungen nutzten kann. 
+* MQTT - Mit dem man nicht nur die Möglichkeit hat, die Daten in die Datenbank zu schreiben, sondern diese auch als Schnittstelle für andere Anwendungen verwenden kann. 
 * Telegraf - Telegraf ist der Agent, mit dem Sie Metriken von Ihren Sensoren und Systemen sammeln können.
 
 Der BME680-Sensor von Bosch liefert uns Messwerte für Temperatur, Luftfeuchtigkeit, Druck und einen Gasgehalt, der als Widerstand angegeben wird. 
 
 ![](https://github.com/cdeck3r/KILab/blob/master/bilder/technische%20Komponente.png)
 
-Das Grafanaboard, welches unsere Sensordaten visualisiert zeigt nun folgende Daten an: 
+Das Grafanaboard, welches unsere Sensordaten visualisiert, zeigt nun folgende Daten an: 
 
 ![](https://www.balena.io/blog/content/images/2019/06/Screenshot-2019-06-17-at-11-27-03.png)
 
-In diesem Dashboard ist nun ein Alarm hinterlegt, welcher bei Schwellenwert Überschreitung einen Webhook aufruft. 
-Diese Webhook URL verändert per IFTT die Farbe einer im Labor verbauten Philips Hue Lampe, was die Darstellung der Sensordaten nicht nur auf das Dashboard begrenzt. 
+In diesem Dashboard ist nun ein Alarm hinterlegt, welcher beim Überschreiten eines Schwellenwertes einen Webhook aufruft. 
+Diese Webhook-URL verändert per IFTTT die Farbe einer im Labor verbauten Philips Hue Lampe, was die Darstellung der Sensordaten nicht nur auf das Dashboard begrenzt. 
 
 ![](https://github.com/cdeck3r/KILab/blob/master/bilder/HUE.png)
 
-Eine leichte Datenextrahierung ist ebenfalls über das Dashboard in CSV-Format möglich. 
+Eine leichte Datenextrahierung ist ebenfalls über das Dashboard im CSV-Format möglich. 
 
 ### Erzeugte Daten
 
-Bisher hat die Enivromental Station einige Daten erzeugt, der Heizalgorithmus des Raumes ist deutlich durch Temperatur- und Luftfeutchtigkeitskurven zu erkennen. Aufgrund der niedrigen Frequentierung des Raumes durch die COVID-19 Pandemie haben sich noch keine Relationen zwischen Besuchern und Veränderung der Luftqualität aufzeigen lassen.  
+Bisher hat die Environmental Station einige Daten erzeugt, der Heizalgorithmus des Raumes ist deutlich durch Temperatur- und Luftfeuchtigkeitskurven zu erkennen. Aufgrund der niedrigen Frequentierung des Raumes durch die COVID-19 Pandemie haben sich noch keine Relationen zwischen Besuchern und Veränderung der Luftqualität aufzeigen lassen.  
 
 ### Ausblick 
 
-Den zur Verfügung stehenden Daten können eine Vielzahl an Möglichen Anwendungen aus dem Bereich Maschine Learning zugeschrieben werden. Es können Unterschiedlichste Szenarien untersucht werden z.B. wie sich die Luftqualität verändert wenn eine bestimmte Anzahl von Leuten in einer bestimmten Zeitspanne im Raum ist. 
+Den zur Verfügung stehenden Daten können eine Vielzahl an Möglichen Anwendungen aus dem Bereich Machine Learning zugeschrieben werden. Es können unterschiedlichste Szenarien untersucht werden, z.B. wie sich die Luftqualität verändert, wenn sich eine bestimmte Anzahl von Leuten in einer bestimmten Zeitspanne im Raum aufhalten. 
 
-Ferner gibt es sehr Interessante mögliche Anwendungen, der Gassensor kann flüchtige organische Verbindungen (VOCs), flüchtige Schwefelverbindungen (VSCs) und andere Gase wie Kohlenmonoxid und Wasserstoff im ppb-Bereich (parts per billion) erkennen. Was dem Anwender die Möglichkeit gibt, Modelle zu entwickeln und diese auf ihre spezifische Anwendung zu trainieren wie zum Beispiel unterschiedliche Kaffesorten zu erkennen. 
+Ferner gibt es sehr interessante mögliche Anwendungen. Der Gassensor kann flüchtige organische Verbindungen (VOCs), flüchtige Schwefelverbindungen (VSCs) und andere Gase wie Kohlenmonoxid und Wasserstoff im ppb-Bereich (parts per billion) erkennen, was dem Anwender die Möglichkeit gibt, Modelle zu entwickeln und diese auf ihre spezifische Anwendung zu trainieren, um damit zum Beispiel unterschiedliche Kaffeesorten zu erkennen. 
 
 # Besucher zählen & Prognose bereitstellen
 
@@ -136,11 +137,11 @@ Ferner gibt es sehr Interessante mögliche Anwendungen, der Gassensor kann flüc
 <img src="https://github.com/cdeck3r/KILab/blob/master/bilder/Raumbelegung_Architektur.PNG" width="850">
 
 ###
-Der Raspberry Pi ist dem KILAB Netzwerk verbunden. Am Raspberry Pi ist eine Kamera und ein Google Coral (TPU = Tensor Processing Unit) zu Inferenzbeschleunigung angeschlossen.
+Der Raspberry Pi ist mit dem KI Lab Netzwerk verbunden. Am Raspberry Pi ist eine Kamera und ein Google Coral (TPU = Tensor Processing Unit) zu Inferenzbeschleunigung angeschlossen.
 
 Auf dem Raspberry Pi werden TensorFlow Lite und OpenCV installiert. TensorFlow Lite ist ein Open-Source Deep Learning Framework, wohingegen der OpenCV eine freie Programmbibliothek mit Algorithmen zum maschinellen Sehen bildet. Mithilfe von TensorFlow Lite und OpenCV ist die Personenerkennung über die Webcam möglich. Mit einem selbstgeschriebenen Programm wird die Anzahl der erkannten Personen in eine Datei als Zahl ausgegeben. Diese Zahl kann dann mittels Python Flask abgefragt werden. Flask ist ein Mikroframework, mit dem sich Web-Apps als Python-Programme aufsetzen lassen.
 
-Mit der Anwendung „KILAB Webserver“ wird das Prediction Diagram bereitgestellt. Dabei liest die Anwendung aus einer manuell bereitgestellten Exeldatei die Vorhersagen für den heutigen Tag aus. Mit dem Pygal Framework wird anschließend ein Diagramm erzeugt und in die KILAB Webanwendung integriert.
+Mit der Anwendung „KILAB Webserver“ wird das Prediction Diagram bereitgestellt. Dabei liest die Anwendung aus einer manuell bereitgestellten Exceldatei die Vorhersagen für den heutigen Tag aus. Mit dem Pygal Framework wird anschließend ein Diagramm erzeugt und in die KILAB Webanwendung integriert.
 
 Übersicht Softwarekomponenten
 
@@ -149,14 +150,14 @@ Mit der Anwendung „KILAB Webserver“ wird das Prediction Diagram bereitgestel
 * [Personenerkennung mit Google Coral](https://github.com/cdeck3r/KILab/tree/master/Besucher%20z%C3%A4hlen%20%26%20Prognose%20bereitstellen/Rasspberry%20Pi/coral)
 * API zum Abrufen der aktuellen Personenzahl
 
-Auf einem seperatem Rechner:
+Auf einem separatem Rechner:
 * [KNIME Analytics Plattform](https://www.knime.com/knime-analytics-platform)
   * [Workflows zu Generierung der Vorhersage Daten](https://github.com/cdeck3r/KILab/tree/master/Besucher%20z%C3%A4hlen%20%26%20Prognose%20bereitstellen/Knime%20Workflows)
 
 Hilfreiche und weiterführende Links:
-* [Autostart mit .desktop Dateienauf dem Raspberry Pi](http://raspberry.tips/raspberrypi-einsteiger/raspberry-pi-autostart-von-skripten-und-programmen-einrichten)
+* [Autostart mit .desktop Dateien auf dem Raspberry Pi](http://raspberry.tips/raspberrypi-einsteiger/raspberry-pi-autostart-von-skripten-und-programmen-einrichten)
 
-* [Personnenzählung](https://github.com/giaru/IoT)
+* [Personenzählung](https://github.com/giaru/IoT)
 
 
 ### Daten aus dem KILAB
