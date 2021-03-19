@@ -121,6 +121,10 @@ Eine leichte Datenextrahierung ist ebenfalls über das Dashboard im CSV-Format m
 
 Bisher hat die Environmental Station einige Daten erzeugt, der Heizalgorithmus des Raumes ist deutlich durch Temperatur- und Luftfeuchtigkeitskurven zu erkennen. Aufgrund der niedrigen Frequentierung des Raumes durch die COVID-19 Pandemie haben sich noch keine Relationen zwischen Besuchern und Veränderung der Luftqualität aufzeigen lassen.  
 
+### Datenexport
+
+![](https://github.com/cdeck3r/KILab/blob/master/bilder/Datenexport.gif)
+
 ### Ausblick 
 
 Den zur Verfügung stehenden Daten können eine Vielzahl an Möglichen Anwendungen aus dem Bereich Machine Learning zugeschrieben werden. Es können unterschiedlichste Szenarien untersucht werden, z.B. wie sich die Luftqualität verändert, wenn sich eine bestimmte Anzahl von Leuten in einer bestimmten Zeitspanne im Raum aufhalten. 
