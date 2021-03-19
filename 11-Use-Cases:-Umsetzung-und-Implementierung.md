@@ -159,6 +159,8 @@ Hilfreiche und weiterführende Links:
 
 * [Personenzählung](https://github.com/giaru/IoT)
 
+* [Einstieg und aktueller Funktionsumfang ](https://github.com/cdeck3r/KILab/blob/master/Besucher%20z%C3%A4hlen%20%26%20Prognose%20bereitstellen/Raspberry%20Pi/Getting%20Start.md)
+
 
 ### Daten aus dem KILAB
 Aufgrund der aktuellen Pandemielage konnten keine Daten zu den Use Cases "Besucher zählen" und "Besucherprognose bereitstellen" erfasst werden. Daher wurden realitätsnahe, synthetische Schätzdaten generiert, um das Einlernen und Testen der Anwendung zu ermöglichen. Dieses Vorgehen ist insbesondere bei der Entwicklung von KI-Anwendungsfällen von KMU verbreitet. Oftmals haben kleine und mittelständische Unternehmen keine ausreichend große Datengrundlage, um KI-Anwendungen auszuprobieren und damit den Wettbewerbsvorteil der innovativen Technologien ins Unternehmen zu integrieren. Um dies trotzdem zu gewährleisten, fördert das Bundesministeriums für Bildung und Forschung Projekte zum Thema „Erzeugung von synthetischen Daten für Künstliche Intelligenz“. (Bundesministerium für Bildung und Forschung, 2020).
