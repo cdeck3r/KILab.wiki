@@ -26,6 +26,11 @@ Erstellung des **Prototypen**: Es wurden drei Use Cases für die prototypische I
 
 ![Soll Ist Abgleich](https://github.com/cdeck3r/KILab/blob/master/bilder/Bildschirmfoto%202020-10-05%20um%2016.21.36.png)
 
+## Abschlusspräsentation
+Hier kann die
+[Abschlusspräsentation Projektphase 1](https://github.com/cdeck3r/KILab/blob/master/Praesentation_Projekt1.pdf)
+aufgerufen werden.
+
 ## Fazit
 
 ### Hürden
@@ -71,6 +76,12 @@ Dementsprechend enthält die Präsentation einen kurzen Überblick der Fragestel
 ## Soll/Ist-Abgleich:
 
 ![Soll Ist Abgleich](https://github.com/cdeck3r/KILab/blob/master/SollIstTwo.png)
+
+
+## Abschlusspräsentation
+Hier kann die
+[Abschlusspräsentation Projektphase 2](https://github.com/cdeck3r/KILab/blob/master/Praesentation_Projekt2.pdf)
+aufgerufen werden.
 
 ## Fazit
 
