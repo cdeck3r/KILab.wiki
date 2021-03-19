@@ -143,7 +143,7 @@ Auf dem Raspberry Pi werden TensorFlow Lite und OpenCV installiert. TensorFlow L
 
 Mit der Anwendung „KILAB Webserver“ wird das Prediction Diagramm bereitgestellt. Dabei liest die Anwendung aus einer manuell bereitgestellten Exceldatei die Vorhersagen für den heutigen Tag aus. Mit dem Pygal Framework wird anschließend ein Diagramm erzeugt und in die KILAB Webanwendung integriert.
 
-Übersicht Softwarekomponenten
+### Übersicht Softwarekomponenten
 
 [Raspberry Pi:](https://github.com/cdeck3r/KILab/tree/master/Besucher%20z%C3%A4hlen%20%26%20Prognose%20bereitstellen/Rasspberry%20Pi)
 * [KILAB Webserver (Diagramm)](https://github.com/cdeck3r/KILab/tree/master/Besucher%20z%C3%A4hlen%20%26%20Prognose%20bereitstellen/Rasspberry%20Pi/KILAB_Webserver)
