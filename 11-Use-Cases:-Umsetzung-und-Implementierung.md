@@ -136,8 +136,9 @@ Ferner gibt es sehr interessante mögliche Anwendungen. Der Gassensor kann flüc
 ### Architektur:
 <img src="https://github.com/cdeck3r/KILab/blob/master/bilder/Raumbelegung_Architektur.PNG" width="850">
 
-###
-Der Raspberry Pi ist mit dem KI Lab Netzwerk verbunden. Am Raspberry Pi ist eine Kamera und ein Google Coral (TPU = Tensor Processing Unit) zu Inferenz Beschleunigung angeschlossen.
+### Beschreibung 
+
+Der Raspberry Pi ist mit dem KI Lab Netzwerk verbunden. Am Raspberry Pi ist eine Kamera und ein Google Coral (TPU = Tensor Processing Unit) zur Inferenz Beschleunigung angeschlossen.
 
 Auf dem Raspberry Pi werden TensorFlow Lite und OpenCV installiert. TensorFlow Lite ist ein Open-Source Deep Learning Framework, wohingegen der OpenCV eine freie Programmbibliothek mit Algorithmen zum maschinellen Sehen bildet. Mithilfe von TensorFlow Lite und OpenCV ist die Personenerkennung über die Webcam möglich. Mit einem selbstgeschriebenen Programm wird die Anzahl der erkannten Personen in eine Datei als Zahl ausgegeben. Diese Zahl kann dann mittels Python Flask abgefragt werden. Flask ist ein Mikroframework, mit dem sich Web-Apps als Python-Programme aufsetzen lassen.
 
@@ -165,12 +166,7 @@ Hilfreiche und weiterführende Links:
 ### Daten aus dem KILAB
 Aufgrund der aktuellen Pandemielage konnten keine Daten zu den Use Cases "Besucher zählen" und "Besucherprognose bereitstellen" erfasst werden. Daher wurden realitätsnahe, synthetische Schätzdaten generiert, um das Einlernen und Testen der Anwendung zu ermöglichen. Dieses Vorgehen ist insbesondere bei der Entwicklung von KI-Anwendungsfällen von KMU verbreitet. Oftmals haben kleine und mittelständische Unternehmen keine ausreichend große Datengrundlage, um KI-Anwendungen auszuprobieren und damit den Wettbewerbsvorteil der innovativen Technologien ins Unternehmen zu integrieren. Um dies trotzdem zu gewährleisten, fördert das Bundesministeriums für Bildung und Forschung Projekte zum Thema „Erzeugung von synthetischen Daten für Künstliche Intelligenz“. (Bundesministerium für Bildung und Forschung, 2020).
 
-Quelle:
-Bundesministerium für Bildung und Forschung (2020): Richtlinie zur Förderung von Projekten zum Thema „Erzeugung von synthetischen Daten für Künstliche Intelligenz“. Internet: https://www.bmbf.de/foerderungen/bekanntmachung-3068.html, abgerufen am: 24.02.2021.
-Lerndaten Beispiel:
-
 <img src="https://github.com/cdeck3r/KILab/blob/master/bilder/Raumbelegung_Beispiel_Lerndaten.PNG" width="850">
-
 
 
 Diagramm Beispiel:
@@ -180,10 +176,14 @@ Diagramm Beispiel:
 
 ### Ausblick
 
-Der Use Case hat ein großes Automatisierungspotenzial. Dies beginnt mit der Datenerfassung der aktuellen Personenanzahl im KILAB. Zu Abfrage der aktuellen Besucheranzahl besteht bereits ein Beispiel Knime Workflow. Dieser kann erweitert und mittels eines Scripts in regelmäßigen Abständen abgerufen werden. Die Prediction Workflows lassen sich auch auf dieser Weise automatisieren. Eine automatisierte Übertragung der Prediction Datei auf den Raspberry Pi ist auch denkbar.
+Der Use Case hat ein großes Automatisierungspotenzial. Dies beginnt mit der Datenerfassung der aktuellen Personenanzahl im KILAB. Zur Abfrage der aktuellen Besucheranzahl besteht bereits ein Beispiel Knime Workflow. Dieser kann erweitert und mittels eines Scripts in regelmäßigen Abständen abgerufen werden. Die Prediction Workflows lassen sich auch auf diese Weise automatisieren. Eine automatisierte Übertragung der Prediction Datei auf den Raspberry Pi ist auch denkbar.
 
-Des Weiteren kann die Vorhersage weiter optimiert werden. Beispielweise mit weiteren Parameter oder durch das Anpassen des Naive Bayes Learner.
+Des Weiteren kann die Vorhersage weiter optimiert werden, beispielweise mit weiteren Parametern oder durch das Anpassen des Naive Bayes Learner.
 
-Die aktuelle Webanwendung zeigt, die vorhersage für den heutigen Tag an. Dies kann erweitert werden mit der Vorhersage für die nächsten Tage oder Wochen.
+Die aktuelle Webanwendung zeigt die Vorhersage für den heutigen Tag an. Dies kann erweitert werden mit der Vorhersage für die nächsten Tage oder Wochen.
 
 Zuletzt kann der Webserver öffentlich gestellt werden und auch in eine bereits veröffentlichte Webseite integriert werden.
+
+Quelle:
+Bundesministerium für Bildung und Forschung (2020): Richtlinie zur Förderung von Projekten zum Thema „Erzeugung von synthetischen Daten für Künstliche Intelligenz“. Internet: https://www.bmbf.de/foerderungen/bekanntmachung-3068.html, abgerufen am: 24.02.2021.
+Lerndaten Beispiel:
