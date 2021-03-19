@@ -146,9 +146,9 @@ Mit der Anwendung „KILAB Webserver“ wird das Prediction Diagramm bereitgeste
 
 ### Übersicht Softwarekomponenten
 
-[Raspberry Pi:](https://github.com/cdeck3r/KILab/tree/master/Besucher%20z%C3%A4hlen%20%26%20Prognose%20bereitstellen/Rasspberry%20Pi)
+[Raspberry Pi:](https://github.com/cdeck3r/KILab/tree/master/Besucher%20z%C3%A4hlen%20%26%20Prognose%20bereitstellen/Raspberry%20Pi/KILAB_Webserver)
 * [KILAB Webserver (Diagramm)](https://github.com/cdeck3r/KILab/tree/master/Besucher%20z%C3%A4hlen%20%26%20Prognose%20bereitstellen/Rasspberry%20Pi/KILAB_Webserver)
-* [Personenerkennung mit Google Coral](https://github.com/cdeck3r/KILab/tree/master/Besucher%20z%C3%A4hlen%20%26%20Prognose%20bereitstellen/Rasspberry%20Pi/coral)
+* [Personenerkennung mit Google Coral](https://github.com/cdeck3r/KILab/tree/master/Besucher%20z%C3%A4hlen%20%26%20Prognose%20bereitstellen/Raspberry%20Pi)
 * API zum Abrufen der aktuellen Personenzahl
 
 Auf einem separatem Rechner:
