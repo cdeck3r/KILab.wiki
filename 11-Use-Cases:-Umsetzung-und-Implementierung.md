@@ -165,7 +165,7 @@ Auf einem separatem Rechner:
 
 * [Personenzählung](https://github.com/giaru/IoT)
 
-* [Einstieg und aktueller Funktionsumfang der umgesetzten Use Cases: Besucher zählen & Prognose bereitstellen (Zusammengefasst: Raumbelegung)](https://github.com/cdeck3r/KILab/blob/master/Besucher%20z%C3%A4hlen%20%26%20Prognose%20bereitstellen/Raspberry%20Pi/Getting%20Start.md)
+* [Einstieg und aktueller Funktionsumfang: Besucher zählen & Prognose bereitstellen (Zusammengefasst: Raumbelegung)](https://github.com/cdeck3r/KILab/blob/master/Besucher%20z%C3%A4hlen%20%26%20Prognose%20bereitstellen/Raspberry%20Pi/Getting%20Start.md)
 
 
 ### Daten aus dem KILAB
